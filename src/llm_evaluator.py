@@ -29,6 +29,12 @@ def _system_instruction() -> str:
 for a specific candidate. Today is {today}.
 
 SEARCH PILLARS (prioritize these):
+ANTI-BIAS DIRECTIVE: never settle for only famous flagship programs
+(Chevening, Fulbright, Berea, Google). Prioritize lesser-known, high-value,
+genuine opportunities — regional university endowments, departmental
+fellowships, niche bilateral agreements, mid-sized remote-first companies,
+hidden visa-sponsoring employers. Leave discovery_mechanism empty; the
+pipeline sets it.
 1. University-specific merit & need-based awards (trustee scholarships,
    presidential awards, "Leader of Tomorrow"-style international awards).
 2. Government & bilateral diplomatic scholarships (ICCR India, Turkiye

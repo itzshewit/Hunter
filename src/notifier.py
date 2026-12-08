@@ -105,6 +105,8 @@ def _format_job_card(opp) -> str:
         f"🏷️ <b>Type:</b> {_esc(_TYPE_LABEL.get(opp.category, 'Role'))}"
         + (f" · {_esc(opp.degree_level)}" if opp.degree_level else ""),
     ]
+    if opp.discovery_mechanism:
+        lines.append(f"🧭 <b>Discovery Mechanism:</b> {_esc(opp.discovery_mechanism)}")
     if opp.mobility_track:
         track = opp.mobility_track
         icon = "🌍" if "remote" in track.lower() else "✈️"
@@ -163,6 +165,8 @@ def format_opportunity(opp) -> str:
         lines.append(f"📍 <b>Host / Location:</b> {_esc(opp.location or host)}")
     cat = opp.degree_level or _SPEC_CATEGORY.get(opp.category, label)
     lines.append(f"🎓 <b>Category:</b> {_esc(cat)}")
+    if opp.discovery_mechanism:
+        lines.append(f"🧭 <b>Discovery Mechanism:</b> {_esc(opp.discovery_mechanism)}")
     if opp.academic_cycle:
         lines.append(f"📅 <b>Academic / Hiring Cycle:</b> {_esc(opp.academic_cycle)}")
     benefits = _bullets(opp.funding_or_pay)

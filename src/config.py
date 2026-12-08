@@ -117,6 +117,7 @@ RSS_FEEDS = [
     "https://jobicy.com/api/v2/remote-jobs?count=50&tag=android",
     "https://himalayas.app/jobs/api?limit=50",
     "https://remoteok.com/api",
+    "https://www.arbeitnow.com/api/job-board-api",
     # Scholarships & fellowships
     "https://www.scholars4dev.com/feed/",
     "https://opportunitydesk.org/feed/",
@@ -216,6 +217,29 @@ INSTITUTION_SEED_URLS = [
     "https://www.novonordisk.com/careers",            # graduate programme, visa sponsorship
     "https://www.unhcr.org/careers.html",             # UNHCR internships/JPO, G-4/diplomatic
     "https://www.worldbank.org/en/about/careers",     # YPP / internships
+    # M1 TLD dorking — regional universities w/ generous intl aid
+    "https://www.rug.nl/education/scholarships/",                    # Groningen ERB
+    "https://www.uu.se/en/education/scholarships",                   # Uppsala
+    "https://www.aalto.fi/en/study-at-aalto/tuition-and-scholarships",
+    "https://www.nus.edu.sg/oam/scholarships",                       # NUS
+    "https://www.sutd.edu.sg/admissions/financial-aid/",             # SUTD
+    "https://www.kyoto-u.ac.jp/en/education/admissions/financial-aid/",
+    "https://study.unimelb.edu.au/how-to-apply/scholarships",        # Melbourne
+    "https://www.unsw.edu.au/study/international-students/scholarships",
+    "https://www.iisc.ac.in/admissions/",                            # IISc India
+    "https://www.postech.ac.kr/eng/admissions/",                     # POSTECH
+    "https://www.unist.ac.kr/en/admission/",                         # UNIST
+    # M5 bilateral & development agency portals (beyond the Big 5)
+    "https://www.koica.go.kr/",                                      # KOICA Korea
+    "https://www.jica.go.jp/english/",                               # JICA Japan
+    "https://www.icdf.org.tw/english/",                              # TaiwanICDF
+    "https://nus.edu.sg/oam/singa",                                  # SINGA Singapore
+    "https://www.vliruos.be/",                                       # VLIR-UOS Belgium
+    "https://www.nuffic.nl/en/scholarships",                         # NL Scholarship
+    "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+    "https://nawa.gov.pl/en/",                                       # NAWA Poland
+    "https://www.isdb.org/scholarship-programmes",                   # IsDB
+    "https://the.akdn/en/resources/",                                # Aga Khan Foundation
 ]
 
 # Link/text patterns treated as scholarship-ish when crawling official sites
@@ -246,4 +270,10 @@ GITHUB_SEARCH_QUERIES = [
     "remote internship worldwide stipend",
     "linux foundation mentorship",
     "new grad visa sponsorship relocation",
+    "fully funded masters developing countries",
+    "need based scholarship international students",
+    "departmental fellowship computer science",
+    "summer research program undergraduate stipend",
+    "young professionals program 2027",
+    "government scholarship 2028 application",
 ]

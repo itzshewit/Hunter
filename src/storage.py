@@ -15,7 +15,8 @@ CSV_FIELDS = [
     "deadline", "degree_level", "academic_cycle", "mobility_track",
     "location", "summary",
     "eligibility_summary", "what_they_re_looking_for",
-    "key_requirements", "tailored_pitch_draft", "direct_url", "found_at",
+    "key_requirements", "tailored_pitch_draft", "discovery_mechanism",
+    "direct_url", "found_at",
 ]
 
 
@@ -85,6 +86,7 @@ class Storage:
                                 r for r in (row.get("key_requirements") or "").split(" || ") if r
                             ],
                             tailored_pitch_draft=row.get("tailored_pitch_draft", ""),
+                            discovery_mechanism=row.get("discovery_mechanism", ""),
                             direct_url=row.get("direct_url", ""),
                         ))
                     except Exception:
@@ -146,6 +148,7 @@ class Storage:
                     "what_they_re_looking_for": opp.what_they_re_looking_for,
                     "key_requirements": " || ".join(opp.key_requirements or []),
                     "tailored_pitch_draft": opp.tailored_pitch_draft,
+                    "discovery_mechanism": opp.discovery_mechanism,
                     "direct_url": opp.direct_url,
                     "found_at": datetime.now(timezone.utc).isoformat(),
                 })

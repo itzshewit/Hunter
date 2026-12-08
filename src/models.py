@@ -15,6 +15,7 @@ class RawOpportunity(BaseModel):
     source: str = ""
     description: str = ""
     category_hint: str = ""
+    mechanism: str = ""
     fetched_at: datetime = Field(
         default_factory=lambda: datetime.now(timezone.utc)
     )
@@ -87,6 +88,10 @@ class EvaluatedOpportunity(BaseModel):
         "cover letter / Statement of Purpose opening paragraph leveraging Shewit's "
         "Luwa Academy EdTech founder, Android/React/AI stack, and Ethiopian Math "
         "Olympiad background. Otherwise empty string."
+    )
+    discovery_mechanism: str = Field(
+        default="",
+        description="Leave empty — set by the pipeline from the fetch mechanism."
     )
     direct_url: str
 

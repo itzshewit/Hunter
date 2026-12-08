@@ -24,6 +24,8 @@ def _priority(item) -> int:
     if any(k in text for k in _PRIORITY_INTERN):
         return 1
     return 0
+from .discovery import DiscoveryEngine
+from .fetchers.ddg_fetcher import DdgFetcher
 from .fetchers.github_fetcher import GithubFetcher
 from .fetchers.github_search_fetcher import GithubSearchFetcher
 from .fetchers.institution_fetcher import InstitutionFetcher
@@ -55,6 +57,11 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
 
     # ---- 1. Fetch ----
     fetchers = _build_fetchers(source)
+    if source is None:
+        # Anti-bias discovery matrix: rotated DDG dork queries each run
+        batch = DiscoveryEngine().next_batch()
+        if batch:
+            fetchers.append(DdgFetcher(batch))
     raw_items = []
     for fetcher in fetchers:
         try:
@@ -93,6 +100,8 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
             result = await evaluator.evaluate(item, page_text)
             stats.llm_evaluated += 1
             llm_budget -= 1
+            if result is not None:
+                result.discovery_mechanism = getattr(item, "mechanism", "") or ""
         except Exception as exc:
             stats.llm_errors += 1
             logger.error("evaluation failed for %s: %s", item.url, exc)
@@ -140,6 +149,8 @@ def _build_fetchers(source: str | None):
         return [InstitutionFetcher()]
     if source == "seeds":
         return [SeedFetcher()]
+    if source == "ddg":
+        return [DdgFetcher(DiscoveryEngine().next_batch())]
     return [SeedFetcher(), RssFetcher(), GithubFetcher(), GithubSearchFetcher(),
             InstitutionFetcher(), WebScraper()]
 
@@ -178,7 +189,7 @@ def main() -> None:
     parser.add_argument("--notify-empty", action="store_true",
                         help="Send Telegram summary even when 0 new matches")
     parser.add_argument("--source",
-                        choices=["rss", "github", "web", "institutions", "seeds"],
+                        choices=["rss", "github", "web", "institutions", "seeds", "ddg"],
                         default=None, help="Run only one fetcher source")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
