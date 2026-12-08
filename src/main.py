@@ -26,6 +26,7 @@ def _priority(item) -> int:
     return 0
 from .fetchers.github_fetcher import GithubFetcher
 from .fetchers.github_search_fetcher import GithubSearchFetcher
+from .fetchers.institution_fetcher import InstitutionFetcher
 from .fetchers.rss_fetcher import RssFetcher
 from .fetchers.web_scraper import WebScraper
 from .llm_evaluator import LlmEvaluator, MockEvaluator, enrich_with_page_text
@@ -134,7 +135,10 @@ def _build_fetchers(source: str | None):
         return [GithubFetcher(), GithubSearchFetcher()]
     if source == "web":
         return [WebScraper()]
-    return [RssFetcher(), GithubFetcher(), GithubSearchFetcher(), WebScraper()]
+    if source == "institutions":
+        return [InstitutionFetcher()]
+    return [RssFetcher(), GithubFetcher(), GithubSearchFetcher(),
+            InstitutionFetcher(), WebScraper()]
 
 
 def _print_dry_run(matched, stats: RunStats) -> None:
@@ -170,8 +174,9 @@ def main() -> None:
                         help="Cap LLM calls per run (default 35)")
     parser.add_argument("--notify-empty", action="store_true",
                         help="Send Telegram summary even when 0 new matches")
-    parser.add_argument("--source", choices=["rss", "github", "web"], default=None,
-                        help="Run only one fetcher source")
+    parser.add_argument("--source",
+                        choices=["rss", "github", "web", "institutions"],
+                        default=None, help="Run only one fetcher source")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
 

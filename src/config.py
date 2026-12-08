@@ -153,6 +153,44 @@ PORTAL_URLS = [
     "https://www.internationalscholarships.com/",
 ]
 
+# Official institutional scholarship / financial-aid pages.
+# These are the *primary sources* — generous funders (need-blind/need-aware
+# universities, trustee awards, government scholarships) publish real
+# eligibility fine print here that aggregators never pick up.
+INSTITUTION_SEED_URLS = [
+    # Need-blind / extremely generous US universities (meet full need incl. internationals)
+    "https://financialaid.harvard.edu/",
+    "https://finaid.yale.edu/",
+    "https://finaid.princeton.edu/",
+    "https://sfs.mit.edu/",
+    "https://www.dartmouth.edu/financial-aid/",
+    "https://www.berea.edu/fullyfunded",
+    "https://www.berea.edu/admissions-aid",
+    # Target universities from candidate profile
+    "https://uwaterloo.ca/future-students/financial-aid-scholarships",
+    "https://www.mun.ca/admissions/awards-scholarships/",
+    "https://www.unr.edu/admissions/financial-aid/scholarships",
+    "https://www.uoguelph.ca/future-student/financial-aid-awards",
+    "https://www.tudelft.nl/en/education/scholarships",
+    "https://www.lmu.edu/admission/financialaid/",
+    "https://www.kaist.ac.kr/en/html/admission/02_02_01.php",
+    "https://nyuad.nyu.edu/en/student-life/financial-aid.html",
+    # Other generous institutional funders
+    "https://www.northcentralcollege.edu/admissions-aid/financial-aid",
+    "https://www.amherst.edu/offices/financialaid",
+    "https://www.bowdoin.edu/financial-aid/",
+    "https://www.davidson.edu/admission-aid/financial-aid",
+    "https://www.fulbright.fi/",
+    "https://www.schwarzman.com/scholars/",
+]
+
+# Link/text patterns treated as scholarship-ish when crawling official sites
+INSTITUTION_LINK_RE = (
+    "scholarship", "financial-aid", "financialaid", "grant", "award",
+    "bursary", "fellowship", "assistantship", "funding", "tuition",
+    "endowment", "need-based", "merit",
+)
+
 # GitHub repo-search queries for community-maintained opportunity lists.
 # The search fetcher discovers repos dynamically so newly published lists
 # are picked up without code changes.

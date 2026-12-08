@@ -77,6 +77,49 @@ def test_markdown_lists_skip_closed():
     assert GithubFetcher.parse_markdown_lists(md) == []
 
 
+SAMPLE_UNI_PAGE = """
+<html><head><title>Financial Aid & Scholarships | Example University</title></head>
+<body>
+<nav><a href="/about">About</a></nav>
+<main>
+<h1>Scholarships</h1>
+<ul>
+  <li><a href="/scholarships/trustee">International Trustee Scholarship</a> — full ride, merit + need</li>
+  <li><a href="/scholarships/presidential">International Presidential Scholarship</a></li>
+  <li><a href="/admissions/how-to-apply">How to Apply</a></li>
+  <li><a href="https://other.edu/scholarship">External link</a></li>
+</ul>
+</main><footer>footer</footer></body></html>
+"""
+
+
+class _FakeResp:
+    def __init__(self, text): self.text = text
+    def raise_for_status(self): pass
+
+
+class _FakeClient:
+    def __init__(self, text): self.text = text
+    async def get(self, url): return _FakeResp(self.text)
+    async def aclose(self): pass
+
+
+@pytest.mark.asyncio
+async def test_institution_fetcher_finds_official_scholarships():
+    from src.fetchers.institution_fetcher import InstitutionFetcher
+    f = InstitutionFetcher(seeds=["https://uni.example.edu/aid"])
+    f._client = _FakeClient(SAMPLE_UNI_PAGE)
+    items = await f.fetch()
+    await f.aclose()
+    urls = [i.url for i in items]
+    # seed page itself + 2 same-domain scholarship links (how-to-apply and
+    # external link excluded)
+    assert any("trustee" in u for u in urls)
+    assert any("presidential" in u for u in urls)
+    assert not any("how-to-apply" in u for u in urls)
+    assert not any("other.edu" in u for u in urls)
+
+
 @pytest.mark.asyncio
 async def test_github_search_fetcher_end_to_end():
     """Live smoke test against real GitHub API (small query set)."""
