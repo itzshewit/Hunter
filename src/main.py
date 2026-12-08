@@ -7,6 +7,23 @@ import sys
 from datetime import datetime, timezone
 
 from .config import DEFAULT_MAX_LLM_CALLS, MATCH_SCORE_CUTOFF
+
+# Priority tiers for LLM evaluation order: scholarships/funding first,
+# then internships/fellowships, then jobs — so limited free-tier quota is
+# spent on the candidate's highest-value categories first.
+_PRIORITY_EDU = ("scholarship", "financial aid", "funding", "grant", "bursary",
+                 "award", "fellowship", "assistantship", "fully funded",
+                 "master", "bachelor", "undergraduate", "gsoc", "outreachy")
+_PRIORITY_INTERN = ("intern", "junior", "entry", "trainee")
+
+
+def _priority(item) -> int:
+    text = f"{item.title} {item.organization} {item.description} {item.category_hint}".lower()
+    if any(k in text for k in _PRIORITY_EDU):
+        return 2
+    if any(k in text for k in _PRIORITY_INTERN):
+        return 1
+    return 0
 from .fetchers.github_fetcher import GithubFetcher
 from .fetchers.github_search_fetcher import GithubSearchFetcher
 from .fetchers.rss_fetcher import RssFetcher
@@ -56,6 +73,8 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
     # ---- 3. Deterministic pre-filter (zero tokens) ----
     candidates, rejected = filter_items(new_items)
     stats.rejected = rejected
+    # Spend the limited LLM budget on scholarships/funding first
+    candidates.sort(key=_priority, reverse=True)
     stats.prefetched_passed = len(candidates)
     logger.info("Prefilter: %d passed, %d rejected", len(candidates), rejected)
 
