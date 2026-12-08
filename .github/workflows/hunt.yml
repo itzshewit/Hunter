@@ -54,7 +54,9 @@ jobs:
           git add data/seen_opportunities.json data/opportunities_archive.csv
           if [ -n "$(git status --porcelain data/)" ]; then
             git commit -m "chore: update opportunity hunter data [skip ci]"
-            git push
+            git fetch origin main
+            git rebase origin/main || git rebase --abort
+            git push || (git fetch origin main && git rebase origin/main && git push)
           else
             echo "No data changes to commit."
           fi

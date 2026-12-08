@@ -42,7 +42,9 @@ jobs:
           git add data/telegram_state.json data/opportunities_archive.csv
           if [ -n "$(git status --porcelain data/)" ]; then
             git commit -m "chore: update telegram bot state [skip ci]"
-            git push
+            git fetch origin main
+            git rebase origin/main || git rebase --abort
+            git push || (git fetch origin main && git rebase origin/main && git push)
           else
             echo "No state changes."
           fi
