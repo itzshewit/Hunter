@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/telegram_state.json
+          git add data/telegram_state.json data/opportunities_archive.csv
           if [ -n "$(git status --porcelain data/)" ]; then
             git commit -m "chore: update telegram bot state [skip ci]"
             git push
