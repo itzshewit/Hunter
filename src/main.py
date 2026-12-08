@@ -28,6 +28,7 @@ from .fetchers.github_fetcher import GithubFetcher
 from .fetchers.github_search_fetcher import GithubSearchFetcher
 from .fetchers.institution_fetcher import InstitutionFetcher
 from .fetchers.rss_fetcher import RssFetcher
+from .fetchers.seed_fetcher import SeedFetcher
 from .fetchers.web_scraper import WebScraper
 from .llm_evaluator import LlmEvaluator, MockEvaluator, enrich_with_page_text
 from .models import RunStats
@@ -137,7 +138,9 @@ def _build_fetchers(source: str | None):
         return [WebScraper()]
     if source == "institutions":
         return [InstitutionFetcher()]
-    return [RssFetcher(), GithubFetcher(), GithubSearchFetcher(),
+    if source == "seeds":
+        return [SeedFetcher()]
+    return [SeedFetcher(), RssFetcher(), GithubFetcher(), GithubSearchFetcher(),
             InstitutionFetcher(), WebScraper()]
 
 
@@ -175,7 +178,7 @@ def main() -> None:
     parser.add_argument("--notify-empty", action="store_true",
                         help="Send Telegram summary even when 0 new matches")
     parser.add_argument("--source",
-                        choices=["rss", "github", "web", "institutions"],
+                        choices=["rss", "github", "web", "institutions", "seeds"],
                         default=None, help="Run only one fetcher source")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
