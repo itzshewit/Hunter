@@ -7,8 +7,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .config import ARCHIVE_CSV, SEEN_JSON
-from .models import RawOpportunity
+from .models import EvaluatedOpportunity, RawOpportunity
 from .utils import canonicalize_url
+
+CSV_FIELDS = [
+    "title", "organization", "category", "match_score", "funding_or_pay",
+    "deadline", "eligibility_summary", "what_they_re_looking_for",
+    "key_requirements", "tailored_pitch_draft", "direct_url", "found_at",
+]
 
 
 class Storage:
@@ -29,13 +35,56 @@ class Storage:
                 self._seen = data.get("items", {})
             except (json.JSONDecodeError, OSError):
                 self._seen = {}
-        if not self.csv_path.exists():
-            self.csv_path.parent.mkdir(parents=True, exist_ok=True)
+        self.csv_path.parent.mkdir(parents=True, exist_ok=True)
+        self._ensure_csv_schema()
+
+    def _ensure_csv_schema(self) -> None:
+        """Create or migrate the archive CSV to the current column schema."""
+        if not self.csv_path.exists() or self.csv_path.stat().st_size == 0:
             with self.csv_path.open("w", newline="", encoding="utf-8") as f:
-                csv.writer(f).writerow(
-                    ["title", "organization", "category", "match_score",
-                     "funding_or_pay", "deadline", "direct_url", "found_at"]
-                )
+                csv.writer(f).writerow(CSV_FIELDS)
+            return
+        with self.csv_path.open(newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            if reader.fieldnames == CSV_FIELDS:
+                return
+            rows = list(reader)
+        with self.csv_path.open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=CSV_FIELDS)
+            writer.writeheader()
+            for row in rows:
+                writer.writerow({k: row.get(k, "") for k in CSV_FIELDS})
+
+    def load_matches(self) -> list[EvaluatedOpportunity]:
+        """Read all archived matches back as EvaluatedOpportunity objects."""
+        opps: list[EvaluatedOpportunity] = []
+        if not self.csv_path.exists():
+            return opps
+        try:
+            with self.csv_path.open(newline="", encoding="utf-8") as f:
+                for row in csv.DictReader(f):
+                    try:
+                        opps.append(EvaluatedOpportunity(
+                            is_relevant=True,
+                            category=row.get("category") or "Irrelevant",
+                            title=row.get("title", ""),
+                            organization=row.get("organization", ""),
+                            funding_or_pay=row.get("funding_or_pay", ""),
+                            deadline=row.get("deadline", ""),
+                            eligibility_summary=row.get("eligibility_summary", ""),
+                            what_they_re_looking_for=row.get("what_they_re_looking_for", ""),
+                            match_score=int(row.get("match_score") or 0),
+                            key_requirements=[
+                                r for r in (row.get("key_requirements") or "").split(" || ") if r
+                            ],
+                            tailored_pitch_draft=row.get("tailored_pitch_draft", ""),
+                            direct_url=row.get("direct_url", ""),
+                        ))
+                    except Exception:
+                        continue
+        except OSError:
+            pass
+        return opps
 
     def _save(self) -> None:
         tmp = self.seen_path.with_suffix(".json.tmp")
@@ -73,16 +122,21 @@ class Storage:
             if exists:
                 return
             with self.csv_path.open("a", newline="", encoding="utf-8") as f:
-                csv.writer(f).writerow([
-                    opp.title,
-                    opp.organization,
-                    opp.category,
-                    opp.match_score,
-                    opp.funding_or_pay,
-                    opp.deadline,
-                    opp.direct_url,
-                    datetime.now(timezone.utc).isoformat(),
-                ])
+                writer = csv.DictWriter(f, fieldnames=CSV_FIELDS)
+                writer.writerow({
+                    "title": opp.title,
+                    "organization": opp.organization,
+                    "category": opp.category,
+                    "match_score": opp.match_score,
+                    "funding_or_pay": opp.funding_or_pay,
+                    "deadline": opp.deadline,
+                    "eligibility_summary": opp.eligibility_summary,
+                    "what_they_re_looking_for": opp.what_they_re_looking_for,
+                    "key_requirements": " || ".join(opp.key_requirements or []),
+                    "tailored_pitch_draft": opp.tailored_pitch_draft,
+                    "direct_url": opp.direct_url,
+                    "found_at": datetime.now(timezone.utc).isoformat(),
+                })
 
     def filter_new(self, items: list[RawOpportunity]) -> tuple[list[RawOpportunity], int]:
         """Return (unseen items, count of duplicates skipped)."""

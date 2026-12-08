@@ -7,6 +7,7 @@ import pytest
 
 from src.models import EvaluatedOpportunity
 from src.notifier import (
+    CATEGORY_GROUPS,
     TelegramNotifier,
     chunk_message,
     format_opportunity,
@@ -47,6 +48,19 @@ class TestFormat:
 
     def test_header_tag(self):
         assert "MSc SCHOLARSHIP | Score: 90/100" in format_opportunity(_opp())
+
+    def test_what_they_re_looking_for_shown(self):
+        text = format_opportunity(_opp(what_they_re_looking_for="Merit + need"))
+        assert "What they're looking for" in text
+        assert "Merit + need" in text
+
+    def test_category_groups_cover_new_types(self):
+        assert "Scholarship" in CATEGORY_GROUPS["scholarships"]
+        assert "Financial_Aid" in CATEGORY_GROUPS["scholarships"]
+        assert "MSc_Scholarship" in CATEGORY_GROUPS["scholarships"]
+        assert "BSc_Scholarship" in CATEGORY_GROUPS["scholarships"]
+        assert CATEGORY_GROUPS["jobs"] == {"Remote_Job"}
+        assert "Paid_Internship" in CATEGORY_GROUPS["internships"]
 
 
 class TestChunking:

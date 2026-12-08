@@ -29,6 +29,8 @@ class EvaluatedOpportunity(BaseModel):
     category: Literal[
         "BSc_Scholarship",
         "MSc_Scholarship",
+        "Scholarship",
+        "Financial_Aid",
         "Paid_Internship",
         "Remote_Job",
         "Fellowship_OpenSource",
@@ -51,6 +53,11 @@ class EvaluatedOpportunity(BaseModel):
     )
     key_requirements: list[str] = Field(
         description="3 concise bullet points of core requirements."
+    )
+    what_they_re_looking_for: str = Field(
+        default="",
+        description="1-2 sentence research summary of what the program/funder "
+        "is looking for in candidates (merit, need, region, field of study, etc.)."
     )
     tailored_pitch_draft: str = Field(
         description="If match_score >= 85, write a compelling 4-5 sentence tailored "

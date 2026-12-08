@@ -16,10 +16,25 @@ _API_BASE = "https://api.telegram.org"
 _CATEGORY_META = {
     "MSc_Scholarship": ("🎓", "MSc SCHOLARSHIP"),
     "BSc_Scholarship": ("🏛️", "BSc SCHOLARSHIP"),
+    "Scholarship": ("🎓", "SCHOLARSHIP"),
+    "Financial_Aid": ("💰", "FINANCIAL AID / FUNDING"),
     "Paid_Internship": ("💻", "PAID INTERNSHIP"),
     "Remote_Job": ("🌍", "REMOTE JOB"),
     "Fellowship_OpenSource": ("🌐", "FELLOWSHIP / OPEN SOURCE"),
     "Irrelevant": ("❓", "OPPORTUNITY"),
+}
+
+# Button category -> EvaluatedOpportunity.category values
+CATEGORY_GROUPS = {
+    "scholarships": {"BSc_Scholarship", "MSc_Scholarship", "Scholarship", "Financial_Aid"},
+    "jobs": {"Remote_Job"},
+    "internships": {"Paid_Internship", "Fellowship_OpenSource"},
+}
+
+GROUP_LABELS = {
+    "scholarships": ("🎓", "SCHOLARSHIPS & FUNDING"),
+    "jobs": ("🌍", "REMOTE JOBS"),
+    "internships": ("💻", "PAID INTERNSHIPS & FELLOWSHIPS"),
 }
 
 
@@ -41,6 +56,12 @@ def format_opportunity(opp) -> str:
         "",
         f"✅ <b>Eligibility:</b> {_esc(opp.eligibility_summary)}",
         "",
+    ]
+    looking_for = opp.what_they_re_looking_for or ""
+    if looking_for:
+        lines.append(f"🔍 <b>What they're looking for:</b> {_esc(looking_for)}")
+        lines.append("")
+    lines += [
         "<b>Key Requirements:</b>",
     ]
     for req in (opp.key_requirements or [])[:5]:

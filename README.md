@@ -104,6 +104,24 @@ python -m pytest -q
 Covers URL canonicalization/dedup persistence, prefilter rules, RSS/JSON &
 Markdown-table parsing, Gemini→Groq 429 fallback, and Telegram escaping/chunking.
 
+## Interactive Telegram bot
+
+The bot (`src/bot.py`) runs via a second workflow (`bot-poll.yml`) that polls
+`getUpdates` every 5 minutes — GitHub Actions can't host a persistent listener,
+so each run answers pending button presses and persists the update offset in
+`data/telegram_state.json` (auto-committed back).
+
+- `/start` (or any message) → menu with 3 inline buttons
+- **🎓 Scholarships** → BSc & MSc scholarships, grants, financial aid, special/limited awards
+- **🌍 Jobs** → paid remote roles
+- **💻 Internships** → paid internships & open-source fellowships
+
+Each result includes funding/pay, deadline, eligibility, **"what they're
+looking for"** research, key requirements, apply link, and a copy-paste pitch
+draft for top matches (score ≥ 85).
+
+Local dev: `python -m src.bot --loop 5` polls continuously every 5 s.
+
 ## Notes & tuning
 
 - **Rate limits:** Gemini free tier ≈ 10–15 RPM; the agent paces LLM calls at

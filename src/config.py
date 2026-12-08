@@ -104,6 +104,8 @@ DOMAIN_KEYWORDS = [
     "kotlin", "react", "typescript", "python", "ai", "machine learning",
     "intern", "junior", "entry", "trainee", "developer", "engineer", "gsoc",
     "outreachy", "mobile", "backend", "frontend", "ml ", "data science",
+    "financial aid", "funding", "grant", "bursary", "award", "tuition",
+    "assistantship", "fund ",
 ]
 
 # ---- Source registry ----

@@ -79,17 +79,43 @@ class TestStorage:
         assert dupes == 1
 
     def test_record_match_csv(self, tmp_path):
+        from src.models import EvaluatedOpportunity
         csv_path = tmp_path / "archive.csv"
         storage = Storage(seen_path=tmp_path / "seen.json", csv_path=csv_path)
-        opp = type("O", (), {
-            "title": "Scholarship", "organization": "Uni",
-            "category": "MSc_Scholarship", "match_score": 90,
-            "funding_or_pay": "Full", "deadline": "2027-01-01",
-            "direct_url": "https://uni.edu/apply",
-        })()
+        opp = EvaluatedOpportunity(
+            is_relevant=True, category="MSc_Scholarship",
+            title="Scholarship", organization="Uni",
+            funding_or_pay="Full", deadline="2027-01-01",
+            eligibility_summary="Open internationally",
+            what_they_re_looking_for="Merit + need",
+            match_score=90, key_requirements=["BSc CS", "TOEFL"],
+            tailored_pitch_draft="Dear committee",
+            direct_url="https://uni.edu/apply",
+        )
         storage.record_match(opp)
         storage.record_match(opp)  # duplicate -> not appended
         with csv_path.open(newline="", encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
         assert len(rows) == 1
         assert rows[0]["title"] == "Scholarship"
+        assert rows[0]["what_they_re_looking_for"] == "Merit + need"
+
+    def test_load_matches_roundtrip(self, tmp_path):
+        from src.models import EvaluatedOpportunity
+        csv_path = tmp_path / "archive.csv"
+        storage = Storage(seen_path=tmp_path / "seen.json", csv_path=csv_path)
+        opp = EvaluatedOpportunity(
+            is_relevant=True, category="Scholarship",
+            title="Trustee Scholarship", organization="NCC",
+            funding_or_pay="Full ride", deadline="2027-02-01",
+            eligibility_summary="F-1 international, first-year",
+            what_they_re_looking_for="Academic merit + financial need",
+            match_score=86, key_requirements=["Merit award", "Need"],
+            tailored_pitch_draft="", direct_url="https://ncc.edu/scholarship",
+        )
+        storage.record_match(opp)
+        loaded = storage.load_matches()
+        assert len(loaded) == 1
+        assert loaded[0].title == "Trustee Scholarship"
+        assert loaded[0].category == "Scholarship"
+        assert loaded[0].key_requirements == ["Merit award", "Need"]

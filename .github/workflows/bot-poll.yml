@@ -1,0 +1,48 @@
+name: Bot Poll
+
+# Answers Telegram button presses between hunt runs.
+# GitHub Actions can't host a persistent listener, so we poll getUpdates
+# every 5 minutes; the update offset is persisted in data/telegram_state.json.
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Poll Telegram updates
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m src.bot --once
+
+      - name: Commit bot state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/telegram_state.json
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git commit -m "chore: update telegram bot state [skip ci]"
+            git push
+          else
+            echo "No state changes."
+          fi

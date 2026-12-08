@@ -29,11 +29,18 @@ CANDIDATE PROFILE:
 {CANDIDATE_PROFILE}
 
 STRICT EVALUATION RULES:
-- Scholarships: Reject partial scholarships, tuition-only waivers without a
-  living stipend (unless the program is one of the candidate's listed top
-  target universities), or scholarships that exclude Ethiopia. Mark
-  is_relevant=True ONLY if fully funded (tuition + living stipend/support)
-  for a BSc or MSc in Computer Science / Software Engineering / AI / ECE.
+- Scholarships / educational funding: this includes scholarships, grants,
+  bursaries, financial aid, teaching/research assistantships, and special or
+  limited awards (e.g. a single named award at one university). Reject partial
+  awards, tuition-only waivers without living support (unless a listed top
+  target university), or funding that excludes Ethiopia. Mark
+  is_relevant=True ONLY if it meaningfully funds a BSc (Bachelor's, incl.
+  transfer/direct-entry) or MSc in Computer Science / Software Engineering /
+  AI / ECE — tuition + living stipend/support preferred; a renewable award
+  covering full costs counts.
+- Populate what_they_re_looking_for with a short research summary (e.g.
+  "awarded on academic merit + demonstrated financial need, renewable 4 years,
+  for one first-year F-1 international student") based on the page text.
 - Internships & jobs: Reject unpaid roles and roles requiring physical
   relocation or US/EU work authorization with no remote global option.
   Must be PAID and open to remote / international candidates.
@@ -204,6 +211,7 @@ class MockEvaluator:
             eligibility_summary="Mock evaluation — eligibility not verified (dry-run).",
             match_score=78,
             key_requirements=["See original listing", "Verify eligibility", "Check deadline"],
+            what_they_re_looking_for="Mock summary — see original listing (dry-run).",
             tailored_pitch_draft="",
             direct_url=item.url,
         )
