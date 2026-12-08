@@ -54,18 +54,20 @@ def format_opportunity(opp) -> str:
         f"💰 <b>Funding/Pay:</b> {_esc(opp.funding_or_pay)}",
         f"⏰ <b>Deadline:</b> {_esc(opp.deadline)}",
         "",
-        f"✅ <b>Eligibility:</b> {_esc(opp.eligibility_summary)}",
-        "",
     ]
+    if opp.eligibility_summary:
+        lines.append(f"✅ <b>Eligibility:</b> {_esc(opp.eligibility_summary)}")
+        lines.append("")
     looking_for = opp.what_they_re_looking_for or ""
     if looking_for:
         lines.append(f"🔍 <b>What they're looking for:</b> {_esc(looking_for)}")
         lines.append("")
-    lines += [
-        "<b>Key Requirements:</b>",
-    ]
-    for req in (opp.key_requirements or [])[:5]:
-        lines.append(f"• {_esc(req)}")
+    reqs = [r for r in (opp.key_requirements or []) if r]
+    if reqs:
+        lines.append("<b>Key Requirements:</b>")
+        for req in reqs[:5]:
+            lines.append(f"• {_esc(req)}")
+        lines.append("")
     lines += [
         "",
         f"🔗 <a href=\"{_esc(opp.direct_url)}\">Apply / Details</a>",
