@@ -88,7 +88,9 @@ async def _handle_callback(client: httpx.AsyncClient, cb: dict,
     if not chat_id or not data.startswith("cat:"):
         return
 
-    group = data.split(":", 1)[1]
+    group = data.split(":")[1]
+    parts = data.split(":")
+    page = int(parts[2]) if len(parts) > 2 and parts[2].isdigit() else 1
     cats = CATEGORY_GROUPS.get(group, set())
     matches = [o for o in storage.load_matches() if o.category in cats]
     matches.sort(key=lambda o: o.match_score, reverse=True)
@@ -101,16 +103,36 @@ async def _handle_callback(client: httpx.AsyncClient, cb: dict,
                     reply_markup=_keyboard())
         return
 
-    header = (f"{emoji} <b>{label}</b> — {len(matches)} match(es) found\n\n"
-              f"Showing top {min(MAX_RESULTS_PER_PRESS, len(matches))}:")
-    await _send(client, chat_id, header, reply_markup=_keyboard())
-    for opp in matches[:MAX_RESULTS_PER_PRESS]:
+    per_page = MAX_RESULTS_PER_PRESS
+    total_pages = max(1, -(-len(matches) // per_page))  # ceil div
+    page = max(1, min(page, total_pages))
+    page_items = matches[(page - 1) * per_page: page * per_page]
+
+    header = (f"{emoji} <b>{label}</b> — {len(matches)} match(es) found\n"
+              f"Page {page}/{total_pages} (sorted by match score)")
+    await _send(client, chat_id, header)
+    for opp in page_items:
         await _send(client, chat_id, format_opportunity(opp))
         await asyncio.sleep(1.0)
-    if len(matches) > MAX_RESULTS_PER_PRESS:
-        await _send(client, chat_id,
-                    f"…and {len(matches) - MAX_RESULTS_PER_PRESS} more. "
-                    "The agent keeps hunting every 6 hours.")
+
+    nav = []
+    if page > 1:
+        nav.append({"text": "⬅️ Prev", "callback_data": f"cat:{group}:{page - 1}"})
+    if page < total_pages:
+        nav.append({"text": "➡️ Next", "callback_data": f"cat:{group}:{page + 1}"})
+    kb = {"inline_keyboard": []}
+    if nav:
+        kb["inline_keyboard"].append(nav)
+    kb["inline_keyboard"].append([
+        {"text": "🎓 Scholarships", "callback_data": "cat:scholarships"},
+        {"text": "🌍 Jobs", "callback_data": "cat:jobs"},
+        {"text": "💻 Internships", "callback_data": "cat:internships"},
+    ])
+    await _send(client, chat_id,
+                f"Page {page}/{total_pages} — {len(matches) - page * per_page if page < total_pages else 0} more in later pages."
+                if page < total_pages else
+                f"End of results — {len(matches)} total {label.lower()}.",
+                reply_markup=kb)
 
 
 async def _handle_message(client: httpx.AsyncClient, msg: dict) -> None:
