@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 
 from .config import DEFAULT_MAX_LLM_CALLS, MATCH_SCORE_CUTOFF
 from .fetchers.github_fetcher import GithubFetcher
+from .fetchers.github_search_fetcher import GithubSearchFetcher
 from .fetchers.rss_fetcher import RssFetcher
 from .fetchers.web_scraper import WebScraper
 from .llm_evaluator import LlmEvaluator, MockEvaluator, enrich_with_page_text
@@ -111,10 +112,10 @@ def _build_fetchers(source: str | None):
     if source == "rss":
         return [RssFetcher()]
     if source == "github":
-        return [GithubFetcher()]
+        return [GithubFetcher(), GithubSearchFetcher()]
     if source == "web":
         return [WebScraper()]
-    return [RssFetcher(), GithubFetcher(), WebScraper()]
+    return [RssFetcher(), GithubFetcher(), GithubSearchFetcher(), WebScraper()]
 
 
 def _print_dry_run(matched, stats: RunStats) -> None:

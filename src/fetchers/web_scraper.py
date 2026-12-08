@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 
 from ..config import ENABLE_PLAYWRIGHT, PORTAL_URLS
 from ..models import RawOpportunity
-from ..utils import canonicalize_url, html_to_text
+from ..utils import canonicalize_url, extract_jsonld, html_to_text
 from .base import BaseFetcher
 
 logger = logging.getLogger(__name__)
@@ -46,7 +46,44 @@ class WebScraper(BaseFetcher):
             html = await self._playwright_html(url) or html
             soup = BeautifulSoup(html, "html.parser")
 
-        return self.parse_links(soup, base_url=url, source=f"web:{url}")
+        items = self.parse_links(soup, base_url=url, source=f"web:{url}")
+        items += self._jsonld_items(html, base_url=url, source=f"web:{url}")
+        return items
+
+    @staticmethod
+    def _jsonld_items(html: str, base_url: str, source: str) -> list[RawOpportunity]:
+        """Emit opportunities from schema.org JSON-LD blocks (Scholarship,
+        JobPosting, etc.) — structured data that link-scraping misses."""
+        import json as _json
+        from urllib.parse import urljoin
+
+        out: list[RawOpportunity] = []
+        for node in extract_jsonld(html):
+            ntype = str(node.get("@type", "")).lower()
+            if not any(k in ntype for k in ("scholarship", "jobposting", "job")):
+                continue
+            name = node.get("name") or node.get("title") or ""
+            link = node.get("url") or ""
+            if isinstance(link, list):
+                link = link[0] if link else ""
+            if not link:
+                link = node.get("mainEntityOfPage") or ""
+            if isinstance(link, dict):
+                link = link.get("@id", "")
+            if not name or not link:
+                continue
+            desc = _json.dumps(node, ensure_ascii=False)[:3000]
+            out.append(RawOpportunity(
+                title=str(name)[:300],
+                organization=str(node.get("provider", {}).get("name", "")
+                                 if isinstance(node.get("provider"), dict)
+                                 else node.get("hiringOrganization", "") or ""),
+                url=canonicalize_url(urljoin(base_url, str(link))),
+                source=source + ":jsonld",
+                description=html_to_text(desc)[:2500],
+                category_hint=ntype,
+            ))
+        return out
 
     @staticmethod
     async def _playwright_html(url: str) -> str | None:

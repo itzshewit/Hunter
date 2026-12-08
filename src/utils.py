@@ -1,6 +1,7 @@
 """Utilities: URL canonicalization, HTML text extraction, async pacing."""
 
 import asyncio
+import json
 import re
 import time
 from html import unescape
@@ -78,6 +79,85 @@ def html_to_text(html: str, max_chars: int | None = None) -> str:
     if max_chars and len(out) > max_chars:
         out = out[:max_chars]
     return out
+
+
+def extract_jsonld(html: str) -> list[dict]:
+    """Extract schema.org JSON-LD objects from a page.
+
+    Universities and scholarship/job boards embed structured data
+    (Scholarship, JobPosting, Article, Event...) that RSS/HTML scraping
+    misses entirely. Returns a flat list of dicts.
+    """
+    import json as _json
+
+    soup = BeautifulSoup(html or "", "html.parser")
+    items: list[dict] = []
+    for script in soup.find_all("script", attrs={"type": "application/ld+json"}):
+        raw = script.string or script.get_text() or ""
+        raw = raw.strip()
+        if not raw:
+            continue
+        try:
+            data = _json.loads(raw)
+        except _json.JSONDecodeError:
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, list):
+                stack.extend(node)
+            elif isinstance(node, dict):
+                graph = node.get("@graph")
+                if isinstance(graph, list):
+                    stack.extend(graph)
+                else:
+                    items.append(node)
+    return items
+
+
+def jsonld_to_text(items: list[dict], max_chars: int = 2500) -> str:
+    """Render JSON-LD items as compact text for LLM context."""
+    interesting_types = (
+        "scholarship", "jobposting", "job", "article", "event",
+        "monetaryamount", "offer", "educational", "course",
+    )
+    lines = []
+    for it in items:
+        blob = json.dumps(it, ensure_ascii=False)
+        low = blob.lower()
+        if not any(t in low for t in interesting_types):
+            continue
+        lines.append(blob[:800])
+        if sum(len(l) for l in lines) > max_chars:
+            break
+    return "\n".join(lines)[:max_chars]
+
+
+async def fetch_page_context(url: str, client: httpx.AsyncClient | None = None,
+                             max_chars: int = 7000) -> str:
+    """Fetch a page and return cleaned text PLUS any schema.org JSON-LD
+    structured data (Scholarship/JobPosting blocks) appended as context."""
+    owns_client = client is None
+    if owns_client:
+        client = httpx.AsyncClient(
+            timeout=httpx.Timeout(HTTP_TIMEOUT_SECONDS),
+            headers={"User-Agent": USER_AGENT},
+            follow_redirects=True,
+        )
+    try:
+        resp = await client.get(url)
+        resp.raise_for_status()
+        html = resp.text
+        text = html_to_text(html, max_chars=max_chars)
+        ld = jsonld_to_text(extract_jsonld(html))
+        if ld:
+            text = (text + "\n\n[Structured data found on page]:\n" + ld)[:max_chars * 2]
+        return text
+    except Exception:
+        return ""
+    finally:
+        if owns_client:
+            await client.aclose()
 
 
 async def fetch_text(url: str, client: httpx.AsyncClient | None = None,

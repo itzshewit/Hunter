@@ -18,7 +18,7 @@ from .config import (
     MAX_ARTICLE_CHARS,
 )
 from .models import EvaluatedOpportunity, RawOpportunity
-from .utils import AsyncRateLimiter, fetch_text
+from .utils import AsyncRateLimiter, fetch_page_context
 
 logger = logging.getLogger(__name__)
 
@@ -218,7 +218,8 @@ class MockEvaluator:
 
 
 async def enrich_with_page_text(item: RawOpportunity) -> str:
-    """Fetch the opportunity's detail page and return cleaned text (<=7000 chars)."""
+    """Fetch the opportunity's detail page and return cleaned text + any
+    schema.org structured data (<= ~14000 chars total)."""
     if not item.url:
         return ""
-    return await fetch_text(item.url, max_chars=MAX_ARTICLE_CHARS)
+    return await fetch_page_context(item.url)

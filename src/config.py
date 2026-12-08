@@ -121,6 +121,11 @@ RSS_FEEDS = [
     "https://www.scholars4dev.com/feed/",
     "https://opportunitydesk.org/feed/",
     "https://www.afterschoolafrica.com/feed/",
+    # Niche scholarship aggregators (often missed by mainstream sources)
+    "https://www.scholarshippositions.com/feed/",
+    "https://www.scholarshipoffice.com/feed/",
+    "https://www.mpoweredme.com/feed/",
+    "https://www.studyabroadshots.com/feed/",
 ]
 
 GITHUB_RAW_REPOS = [
@@ -138,4 +143,26 @@ PORTAL_URLS = [
     "https://www.daad.de/en/studying-in-germany/scholarships/",
     "https://www.mastersportal.com/scholarships",
     "https://www.opportunitydesk.org/",
+    "https://www.scholarshippositions.com/",
+    "https://www.scholarshipportal.com/scholarships",
+    "https://www.scholarshipoffice.com/",
+    "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+    "https://www.mpoweredme.com/",
+    "https://www.studyabroadshots.com/",
+    "https://www.commonwealthscholarships.org/",
+    "https://www.internationalscholarships.com/",
+]
+
+# GitHub repo-search queries for community-maintained opportunity lists.
+# The search fetcher discovers repos dynamically so newly published lists
+# are picked up without code changes.
+GITHUB_SEARCH_QUERIES = [
+    "scholarships list",
+    "fully funded scholarships",
+    "scholarship 2026",
+    "master scholarships",
+    "internships 2026",
+    "software internships",
+    "fellowships list",
+    "remote internships",
 ]

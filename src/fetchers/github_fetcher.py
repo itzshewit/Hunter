@@ -61,6 +61,50 @@ class GithubFetcher(BaseFetcher):
 
         return opportunities
 
+    _LIST_ITEM_RE = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s+(.+)$")
+
+    @classmethod
+    def parse_markdown_lists(cls, markdown: str,
+                             source: str = "github") -> list[RawOpportunity]:
+        """Parse bullet/numbered lists where each item contains a link.
+
+        Many community scholarship lists use '- [Name](url) — description'
+        instead of tables.
+        """
+        out: list[RawOpportunity] = []
+        lines = markdown.splitlines()
+        in_code = False
+        for i, line in enumerate(lines):
+            if line.strip().startswith("```"):
+                in_code = not in_code
+                continue
+            if in_code:
+                continue
+            m = cls._LIST_ITEM_RE.match(line)
+            if not m:
+                continue
+            content = m.group(1)
+            lm = _MD_LINK_RE.search(content)
+            if not lm:
+                continue
+            url = lm.group(2)
+            if not url.startswith("http"):
+                continue
+            row_text = content + " " + (lines[i + 1].strip() if i + 1 < len(lines) else "")
+            if _CLOSED_RE.search(row_text):
+                continue
+            title = _clean(lm.group(1)) or url
+            desc = _clean(content)[:2000]
+            out.append(RawOpportunity(
+                title=title[:300],
+                organization="",
+                url=canonicalize_url(url),
+                source=source,
+                description=html_to_text(desc)[:2500],
+                category_hint="list",
+            ))
+        return out
+
     @staticmethod
     def _parse_table_block(block: list[str], source: str) -> list[RawOpportunity]:
         # Split cells for a row

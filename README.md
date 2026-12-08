@@ -104,6 +104,26 @@ python -m pytest -q
 Covers URL canonicalization/dedup persistence, prefilter rules, RSS/JSON &
 Markdown-table parsing, Gemini→Groq 429 fallback, and Telegram escaping/chunking.
 
+## Hunting methods (beyond mainstream sources)
+
+The agent uses several overlapping methods so niche opportunities aren't missed:
+
+1. **Classic feeds** — WeWorkRemotely, Remotive, Jobicy, RemoteOK, Himalayas +
+   scholarship blogs (Scholars4Dev, Opportunity Desk, AfterSchoolAfrica,
+   ScholarshipPositions, ScholarshipOffice, MPoweredMe, StudyAbroadShots).
+2. **Curated GitHub lists** — README tables *and* bullet lists from known
+   internship/fellowship repos.
+3. **Dynamic GitHub discovery** (`github_search_fetcher.py`) — queries GitHub's
+   repo search API for community-maintained scholarship/internship lists
+   ("scholarships list", "fully funded scholarships", "master scholarships", …)
+   so newly published lists are found automatically.
+4. **Portal scraping** — GSoC, Outreachy, DAAD, Erasmus Mundus catalogue,
+   Commonwealth Scholarships, scholarship aggregators (Playwright fallback for
+   JS-only pages).
+5. **Schema.org JSON-LD** — parses structured `Scholarship`/`JobPosting` data
+   embedded in pages, both on portal listings and on every detail page before
+   LLM evaluation — catches awards that never appear in feeds.
+
 ## Interactive Telegram bot
 
 The bot (`src/bot.py`) runs via a second workflow (`bot-poll.yml`) that polls
