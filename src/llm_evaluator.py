@@ -17,7 +17,7 @@ from .config import (
     MATCH_SCORE_CUTOFF,
     MAX_ARTICLE_CHARS,
 )
-from .models import EvaluatedOpportunity, RawOpportunity
+from .models import BatchEvaluationResult, EvaluatedOpportunity, RawOpportunity
 from .utils import AsyncRateLimiter, fetch_page_context
 
 logger = logging.getLogger(__name__)
@@ -191,6 +191,123 @@ class LlmEvaluator:
             logger.error("No LLM API keys configured; cannot evaluate.")
         return None
 
+    # ---------- batched evaluation (throughput multiplier) ----------
+    async def evaluate_batch(
+        self, items: list[tuple["RawOpportunity", str]]
+    ) -> list["EvaluatedOpportunity | None"]:
+        """Evaluate several items in ONE LLM call. Falls back to per-item
+        evaluation if the batch response is malformed."""
+        if not items:
+            return []
+        if len(items) == 1:
+            item, text = items[0]
+            return [await self.evaluate(item, text)]
+
+        await self.limiter.wait()
+        prompt = self._build_batch_prompt(items)
+
+        gemini = self._get_gemini()
+        if gemini is not None:
+            try:
+                return await self._call_gemini_batch(gemini, prompt, len(items))
+            except Exception as exc:
+                logger.warning("Gemini batch call failed (%s); per-item fallback",
+                               exc)
+
+        if self.groq_key:
+            try:
+                await self.limiter.wait()
+                return await self._call_groq_batch(prompt, len(items))
+            except Exception as exc:
+                logger.warning("Groq batch call failed (%s); per-item fallback", exc)
+
+        out = []
+        for item, text in items:
+            try:
+                out.append(await self.evaluate(item, text))
+            except Exception:
+                out.append(None)
+        return out
+
+    @staticmethod
+    def _build_batch_prompt(items: list[tuple["RawOpportunity", str]]) -> str:
+        parts = [
+            "Evaluate EACH of the following opportunities for the candidate.\n"
+            "Return a JSON object {\"evaluations\": [...]} with EXACTLY one "
+            "evaluation object per item, IN THE SAME ORDER. Items that are not "
+            "relevant still need a full evaluation object with is_relevant=false "
+            "and match_score=0.\n"
+        ]
+        for i, (item, page_text) in enumerate(items):
+            page = page_text.strip()[:1800] or "(no page text available)"
+            parts.append(
+                f"\n--- ITEM {i} ---\n"
+                f"Title: {item.title}\n"
+                f"Organization: {item.organization}\n"
+                f"URL: {item.url}\n"
+                f"Source: {item.source}\n"
+                f"Hint: {item.category_hint}\n"
+                f"Snippet: {item.description[:800]}\n"
+                f"Page text: {page}\n"
+            )
+        return "".join(parts)
+
+    async def _call_gemini_batch(self, client, prompt: str,
+                                 expected: int) -> list:
+        from google.genai import types
+
+        config = types.GenerateContentConfig(
+            response_mime_type="application/json",
+            response_schema=BatchEvaluationResult,
+            temperature=LLM_TEMPERATURE,
+            system_instruction=_system_instruction(),
+        )
+        candidates = [GEMINI_MODEL] + [
+            m for m in GEMINI_MODEL_FALLBACKS if m != GEMINI_MODEL
+        ]
+        last_exc: Exception | None = None
+        for model in candidates:
+            try:
+                resp = await client.aio.models.generate_content(
+                    model=model, contents=prompt, config=config,
+                )
+                parsed = BatchEvaluationResult.model_validate_json(resp.text)
+                return _pad_evaluations(parsed.evaluations, expected)
+            except Exception as exc:
+                last_exc = exc
+                if "404" in str(exc) or "NOT_FOUND" in str(exc).upper():
+                    continue
+                raise
+        raise last_exc  # type: ignore[misc]
+
+    async def _call_groq_batch(self, prompt: str,
+                               expected: int) -> list:
+        import httpx
+
+        schema_hint = json.dumps(
+            BatchEvaluationResult.model_json_schema(), indent=0)
+        payload = {
+            "model": GROQ_MODEL,
+            "messages": [
+                {"role": "system", "content": _system_instruction() +
+                 "\nRespond ONLY with a JSON object matching this schema:\n" + schema_hint},
+                {"role": "user", "content": prompt},
+            ],
+            "temperature": LLM_TEMPERATURE,
+            "response_format": {"type": "json_object"},
+        }
+        async with httpx.AsyncClient(timeout=90.0) as client:
+            resp = await client.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {self.groq_key}"},
+                json=payload,
+            )
+            resp.raise_for_status()
+            data = resp.json()
+        parsed = BatchEvaluationResult.model_validate_json(
+            data["choices"][0]["message"]["content"])
+        return _pad_evaluations(parsed.evaluations, expected)
+
     async def _call_gemini(self, client, prompt: str) -> dict:
         from google.genai import types
 
@@ -247,6 +364,14 @@ class LlmEvaluator:
         return json.loads(data["choices"][0]["message"]["content"])
 
 
+def _pad_evaluations(evals: list, expected: int) -> list:
+    """Normalize a batch response to exactly `expected` slots (None-padded)."""
+    out = list(evals[:expected])
+    while len(out) < expected:
+        out.append(None)
+    return out
+
+
 def _is_rate_limit(exc: Exception) -> bool:
     """Detect HTTP 429/503 style errors across google-genai & httpx exceptions."""
     status = getattr(exc, "status_code", None) or getattr(exc, "code", None)
@@ -285,6 +410,9 @@ class MockEvaluator:
             tailored_pitch_draft="",
             direct_url=item.url,
         )
+
+    async def evaluate_batch(self, items):
+        return [await self.evaluate(item, text) for item, text in items]
 
 
 async def enrich_with_page_text(item: RawOpportunity) -> str:

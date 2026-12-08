@@ -24,6 +24,43 @@ def _priority(item) -> int:
     if any(k in text for k in _PRIORITY_INTERN):
         return 1
     return 0
+
+
+BATCH_SIZE = 5
+# Stratified LLM budget: scholarships/funding get the largest share but
+# internships and jobs always get evaluated too — no category can starve.
+_TIER_QUOTAS = {2: 0.50, 1: 0.30, 0: 0.20}
+
+
+def _interleave_by_source(items: list) -> list:
+    """Round-robin items across fetch sources so one giant feed can't
+    dominate a tier's evaluation budget."""
+    by_source: dict[str, list] = {}
+    for it in items:
+        by_source.setdefault(getattr(it, "source", "") or "?", []).append(it)
+    out = []
+    while any(by_source.values()):
+        for src in list(by_source):
+            if by_source[src]:
+                out.append(by_source[src].pop(0))
+    return out
+
+
+def _select_diverse(candidates: list, budget: int) -> list:
+    """Pick `budget` candidates with per-tier quotas and per-source
+    diversification, preserving priority order inside each tier."""
+    tiers: dict[int, list] = {2: [], 1: [], 0: []}
+    for it in candidates:
+        tiers[_priority(it)].append(it)
+    selected: list = []
+    for tier in (2, 1, 0):
+        quota = int(budget * _TIER_QUOTAS[tier])
+        selected.extend(_interleave_by_source(tiers[tier])[:quota])
+    if len(selected) < budget:
+        chosen = {id(i) for i in selected}
+        rest = [i for i in candidates if id(i) not in chosen]
+        selected.extend(rest[: budget - len(selected)])
+    return selected[:budget]
 from .discovery import DiscoveryEngine
 from .fetchers.ddg_fetcher import DdgFetcher
 from .fetchers.github_fetcher import GithubFetcher
@@ -82,45 +119,36 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
     # ---- 3. Deterministic pre-filter (zero tokens) ----
     candidates, rejected = filter_items(new_items)
     stats.rejected = rejected
-    # Spend the limited LLM budget on scholarships/funding first
-    candidates.sort(key=_priority, reverse=True)
     stats.prefetched_passed = len(candidates)
     logger.info("Prefilter: %d passed, %d rejected", len(candidates), rejected)
 
-    # ---- 4. LLM evaluation (capped) ----
+    # ---- 4. Batched LLM evaluation (capped, stratified across tiers) ----
     matched = []
-    llm_budget = max_llm_calls
-    for item in candidates:
-        if llm_budget <= 0:
-            logger.info("LLM call budget exhausted (%d); stopping evaluation.",
-                        max_llm_calls)
-            break
+    eval_queue = _select_diverse(candidates, max_llm_calls)
+    for start in range(0, len(eval_queue), BATCH_SIZE):
+        chunk = eval_queue[start:start + BATCH_SIZE]
         try:
-            page_text = await enrich_with_page_text(item)
-            result = await evaluator.evaluate(item, page_text)
-            stats.llm_evaluated += 1
-            llm_budget -= 1
-            if result is not None:
-                result.discovery_mechanism = getattr(item, "mechanism", "") or ""
+            texts = await asyncio.gather(
+                *(enrich_with_page_text(it) for it in chunk))
+            results = await evaluator.evaluate_batch(list(zip(chunk, texts)))
         except Exception as exc:
-            stats.llm_errors += 1
-            logger.error("evaluation failed for %s: %s", item.url, exc)
+            stats.llm_errors += len(chunk)
+            logger.error("batch evaluation failed: %s", exc)
             continue
-
-        if result is None:
-            stats.llm_errors += 1
-            continue
-
-        # Mark seen regardless of match so we don't re-evaluate forever
-        if not dry_run:
-            storage.mark_seen(item.url, {"title": item.title})
-
-        if not result.is_relevant or result.match_score < MATCH_SCORE_CUTOFF:
-            continue
-
-        matched.append(result)
-        if not dry_run:
-            storage.record_match(result)
+        for item, result in zip(chunk, results):
+            if result is None:
+                stats.llm_errors += 1
+                continue
+            stats.llm_evaluated += 1
+            result.discovery_mechanism = getattr(item, "mechanism", "") or ""
+            # Mark seen regardless of match so we don't re-evaluate forever
+            if not dry_run:
+                storage.mark_seen(item.url, {"title": item.title})
+            if not result.is_relevant or result.match_score < MATCH_SCORE_CUTOFF:
+                continue
+            matched.append(result)
+            if not dry_run:
+                storage.record_match(result)
 
     stats.new_matched = len(matched)
     stats.finished_at = datetime.now(timezone.utc)

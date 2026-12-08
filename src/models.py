@@ -96,6 +96,11 @@ class EvaluatedOpportunity(BaseModel):
     direct_url: str
 
 
+class BatchEvaluationResult(BaseModel):
+    """Wrapper for batched LLM evaluation — one call, N items."""
+    evaluations: list[EvaluatedOpportunity]
+
+
 class RunStats(BaseModel):
     """Statistics for a single hunt run."""
 
