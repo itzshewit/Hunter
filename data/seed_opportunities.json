@@ -1,410 +1,500 @@
 [
-  {
-    "title": "Berea College — Fully Funded Degree (100% tuition, room & board)",
-    "organization": "Berea College",
-    "url": "https://www.berea.edu/fullyfunded",
-    "hint": "BSc scholarship fully funded international"
-  },
-  {
-    "title": "North Central College — International Trustee Scholarship & financial aid",
-    "organization": "North Central College",
-    "url": "https://www.northcentralcollege.edu/admissions-aid/financial-aid",
-    "hint": "BSc scholarship international students merit need"
-  },
-  {
-    "title": "DAAD Scholarships (EPOS, Helmut-Schmidt, etc.)",
-    "organization": "DAAD",
-    "url": "https://www.daad.de/en/studying-in-germany/scholarships/",
-    "hint": "MSc scholarship fully funded international"
-  },
-  {
-    "title": "DAAD EPOS Scholarship for Development-Related Postgraduate Courses",
-    "organization": "DAAD",
-    "url": "https://www.daad.de/en/studying-in-germany/scholarships/epos/",
-    "hint": "MSc scholarship developing countries stipend"
-  },
-  {
-    "title": "Erasmus Mundus Joint Master Degrees catalogue",
-    "organization": "Erasmus Mundus / EACEA",
-    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-    "hint": "MSc scholarship fully funded international consortium"
-  },
-  {
-    "title": "Mastercard Foundation Scholars Program",
-    "organization": "Mastercard Foundation",
-    "url": "https://mastercardfdn.org/scholars/",
-    "hint": "BSc MSc scholarship Africa full tuition leadership"
-  },
-  {
-    "title": "Chevening Scholarships",
-    "organization": "UK Foreign Office",
-    "url": "https://www.chevening.org/scholarships/",
-    "hint": "MSc scholarship fully funded international"
-  },
-  {
-    "title": "Commonwealth Scholarships & Fellowships",
-    "organization": "Commonwealth Scholarship Commission UK",
-    "url": "https://cscuk.fcdo.gov.uk/scholarships/",
-    "hint": "MSc scholarship fully funded Commonwealth countries"
-  },
-  {
-    "title": "MEXT Scholarship (Japanese Government)",
-    "organization": "MEXT Japan",
-    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext.html",
-    "hint": "BSc MSc scholarship fully funded international Japan"
-  },
-  {
-    "title": "Joint Japan/World Bank Graduate Scholarship Program",
-    "organization": "World Bank",
-    "url": "https://www.worldbank.org/en/programs/scholarships/joint-japan-world-bank-graduate-scholarship-program",
-    "hint": "MSc scholarship developing countries full funding"
-  },
-  {
-    "title": "Harvard Financial Aid (need-blind for internationals)",
-    "organization": "Harvard University",
-    "url": "https://financialaid.harvard.edu/",
-    "hint": "BSc MSc financial aid need-based full need internationals"
-  },
-  {
-    "title": "Yale Financial Aid (need-blind for internationals)",
-    "organization": "Yale University",
-    "url": "https://finaid.yale.edu/",
-    "hint": "BSc financial aid need-based full need internationals"
-  },
-  {
-    "title": "Princeton Financial Aid (need-blind for internationals)",
-    "organization": "Princeton University",
-    "url": "https://finaid.princeton.edu/",
-    "hint": "BSc financial aid need-based full need internationals"
-  },
-  {
-    "title": "MIT Student Financial Services (meets full need incl. internationals)",
-    "organization": "MIT",
-    "url": "https://sfs.mit.edu/",
-    "hint": "BSc financial aid need-based full need internationals"
-  },
-  {
-    "title": "Dartmouth Financial Aid (need-blind for internationals)",
-    "organization": "Dartmouth College",
-    "url": "https://www.dartmouth.edu/financial-aid/",
-    "hint": "BSc financial aid need-based full need internationals"
-  },
-  {
-    "title": "Amherst College Financial Aid",
-    "organization": "Amherst College",
-    "url": "https://www.amherst.edu/offices/financialaid",
-    "hint": "BSc financial aid merit need scholarships"
-  },
-  {
-    "title": "Bowdoin College Financial Aid",
-    "organization": "Bowdoin College",
-    "url": "https://www.bowdoin.edu/financial-aid/",
-    "hint": "BSc financial aid need-based scholarships"
-  },
-  {
-    "title": "Davidson College Financial Aid",
-    "organization": "Davidson College",
-    "url": "https://www.davidson.edu/admission-aid/financial-aid",
-    "hint": "BSc financial aid merit scholarships"
-  },
-  {
-    "title": "University of Waterloo — scholarships & awards",
-    "organization": "University of Waterloo",
-    "url": "https://uwaterloo.ca/future-students/financial-aid-scholarships",
-    "hint": "BSc MSc scholarship entrance awards international"
-  },
-  {
-    "title": "Memorial University of Newfoundland — awards & scholarships",
-    "organization": "Memorial University",
-    "url": "https://www.mun.ca/admissions/awards-scholarships/",
-    "hint": "BSc MSc scholarship entrance awards"
-  },
-  {
-    "title": "University of Nevada Reno — scholarships",
-    "organization": "UNR",
-    "url": "https://www.unr.edu/admissions/financial-aid/scholarships",
-    "hint": "BSc MSc scholarship merit awards"
-  },
-  {
-    "title": "University of Guelph — scholarships & awards",
-    "organization": "University of Guelph",
-    "url": "https://www.uoguelph.ca/future-student/financial-aid-awards",
-    "hint": "BSc MSc scholarship awards"
-  },
-  {
-    "title": "TU Delft — scholarships & financial aid",
-    "organization": "TU Delft",
-    "url": "https://www.tudelft.nl/en/education/scholarships",
-    "hint": "MSc scholarship Netherlands"
-  },
-  {
-    "title": "Loyola Marymount University — financial aid & scholarships",
-    "organization": "LMU",
-    "url": "https://www.lmu.edu/admission/financialaid/",
-    "hint": "BSc scholarship merit awards"
-  },
-  {
-    "title": "KAIST — admissions scholarships",
-    "organization": "KAIST",
-    "url": "https://www.kaist.ac.kr/en/html/admission/02_02_01.php",
-    "hint": "MSc scholarship Korea full tuition"
-  },
-  {
-    "title": "NYU Abu Dhabi — financial aid & scholarships",
-    "organization": "NYU Abu Dhabi",
-    "url": "https://nyuad.nyu.edu/en/student-life/financial-aid.html",
-    "hint": "BSc financial aid need-based full need"
-  },
-  {
-    "title": "Google Summer of Code",
-    "organization": "Google / OSS",
-    "url": "https://summerofcode.withgoogle.com/",
-    "hint": "Paid internship open source stipend"
-  },
-  {
-    "title": "Outreachy paid internships",
-    "organization": "Outreachy",
-    "url": "https://www.outreachy.org/",
-    "hint": "Paid internship open source global"
-  },
-  {
-    "title": "MLH Fellowship",
-    "organization": "Major League Hacking",
-    "url": "https://fellowship.mlh.com/",
-    "hint": "Paid fellowship software engineering remote"
-  },
-  {
-    "title": "NumFOCUS small development grants",
-    "organization": "NumFOCUS",
-    "url": "https://numfocus.org/small-development-grants",
-    "hint": "Grant open source python data"
-  },
-  {
-    "title": "Schwarzman Scholars",
-    "organization": "Schwarzman",
-    "url": "https://www.schwarzmanscholars.org/",
-    "hint": "MSc fellowship leadership China"
-  },
-  {
-    "title": "Africa scholarships portal — AfterSchoolAfrica",
-    "organization": "AfterSchoolAfrica",
-    "url": "https://www.afterschoolafrica.com/",
-    "hint": "Scholarship Africa undergraduate postgraduate"
-  },
-  {
-    "title": "ICCR Indian Government Scholarships",
-    "organization": "ICCR India",
-    "url": "https://www.iccr.gov.in/",
-    "hint": "BSc MSc scholarship fully funded international developing countries"
-  },
-  {
-    "title": "Turkiye Burslari (Türkiye Scholarships)",
-    "organization": "Türkiye Scholarships",
-    "url": "https://www.turkiyeburslari.gov.tr/",
-    "hint": "BSc MSc scholarship fully funded international stipend flights"
-  },
-  {
-    "title": "Stipendium Hungaricum",
-    "organization": "Tempus Public Foundation Hungary",
-    "url": "https://stipendiumhungaricum.hu/",
-    "hint": "BSc MSc scholarship fully funded international"
-  },
-  {
-    "title": "Chinese Government Scholarship (CSC)",
-    "organization": "China Scholarship Council",
-    "url": "https://www.csc.edu.cn/",
-    "hint": "BSc MSc scholarship fully funded international"
-  },
-  {
-    "title": "UN International Internship Programme",
-    "organization": "United Nations",
-    "url": "https://careers.un.org/",
-    "hint": "paid internship international united nations"
-  },
-  {
-    "title": "UNDP Internships",
-    "organization": "UNDP",
-    "url": "https://www.undp.org/careers/internships",
-    "hint": "paid internship developing countries remote"
-  },
-  {
-    "title": "UNICEF Internships",
-    "organization": "UNICEF",
-    "url": "https://www.unicef.org/about/employment/internships",
-    "hint": "paid internship international"
-  },
-  {
-    "title": "YALI Mandela Washington Fellowship",
-    "organization": "U.S. Department of State",
-    "url": "https://yali.state.gov/",
-    "hint": "fellowship leadership Africa young african leaders"
-  },
-  {
-    "title": "Mandela Washington Fellowship",
-    "organization": "IREX",
-    "url": "https://www.mandelawashingtonfellowship.org/",
-    "hint": "fellowship leadership Africa fully funded"
-  },
-  {
-    "title": "World Bank Young Professionals Program",
-    "organization": "World Bank",
-    "url": "https://www.worldbank.org/en/about/careers/ypp",
-    "hint": "job entry level visa sponsored development"
-  },
-  {
-    "title": "CERN Engineering & Technical Graduate Programme",
-    "organization": "CERN",
-    "url": "https://careers.cern/",
-    "hint": "job entry level engineering fellowship international"
-  },
-  {
-    "title": "Google STEP (Student Training & Engineering Program)",
-    "organization": "Google",
-    "url": "https://buildyourfuture.withgoogle.com/programs/step/",
-    "hint": "paid internship computer science students"
-  },
-  {
-    "title": "UBC International Leader of Tomorrow Award",
-    "organization": "University of British Columbia",
-    "url": "https://you.ubc.ca/financial-planning/scholarships-awards/international-students/",
-    "hint": "BSc scholarship international automatic consideration"
-  },
-  {
-    "title": "Clark University Presidential Scholar Program",
-    "organization": "Clark University",
-    "url": "https://www.clarku.edu/admission/financial-aid/",
-    "hint": "BSc scholarship merit international"
-  },
-  {
-    "title": "AfDB Young Professionals / internships",
-    "organization": "African Development Bank",
-    "url": "https://www.afdb.org/en/careers",
-    "hint": "job entry level graduate trainee africa"
-  },
-  {
-    "title": "North Central College – International Trustee Scholarship",
-    "organization": "North Central College",
-    "url": "https://www.northcentralcollege.edu/admissions-aid/financial-aid/scholarships",
-    "hint": "BSc scholarship F-1 international merit need renewable 4 years"
-  },
-  {
-    "title": "University of Toronto – Lester B. Pearson International Scholarship",
-    "organization": "University of Toronto",
-    "url": "https://www.utoronto.ca/pearson-scholarships/",
-    "hint": "BSc scholarship fully funded international nomination"
-  },
-  {
-    "title": "American University – Emerging Global Leader Scholarship",
-    "organization": "American University",
-    "url": "https://www.american.edu/admissions/international/emerging-global-leader-scholarship.cfm",
-    "hint": "BSc scholarship F-1 international full tuition room board civic"
-  },
-  {
-    "title": "UBC International Scholars Program (incl. ILTO)",
-    "organization": "University of British Columbia",
-    "url": "https://you.ubc.ca/financial-planning/scholarships-awards/international-students/ubc-international-scholars-program-awards/",
-    "hint": "BSc scholarship need merit full ride international"
-  },
-  {
-    "title": "Drexel University – Global Scholar Program",
-    "organization": "Drexel University",
-    "url": "https://drexel.edu/admissions/undergraduate/how-to-apply/freshmen/international/",
-    "hint": "BSc scholarship full tuition international freshman"
-  },
-  {
-    "title": "Clark University – Presidential Scholarship",
-    "organization": "Clark University",
-    "url": "https://www.clarku.edu/offices/admissions/financial-aid/scholarships/",
-    "hint": "BSc scholarship full tuition room board international"
-  },
-  {
-    "title": "Swedish Institute Scholarships for Global Professionals (SISGP)",
-    "organization": "Swedish Institute",
-    "url": "https://si.se/en/apply/scholarships/sisgp/",
-    "hint": "MSc scholarship fully funded developing countries stipend"
-  },
-  {
-    "title": "Australia Awards Scholarships",
-    "organization": "DFAT Australia",
-    "url": "https://www.australiaawards.gov.au/",
-    "hint": "MSc scholarship fully funded Africa long term"
-  },
-  {
-    "title": "Helmut-Schmidt-Programme (DAAD)",
-    "organization": "DAAD",
-    "url": "https://www.daad.de/en/studying-in-germany/scholarships/helmut-schmidt-programme/",
-    "hint": "MSc scholarship public policy developing countries stipend"
-  },
-  {
-    "title": "CERN Summer Student Programme",
-    "organization": "CERN",
-    "url": "https://jobs.web.cern.ch/technical/student",
-    "hint": "paid internship summer research engineering computing"
-  },
-  {
-    "title": "OIST Research Internship Program",
-    "organization": "OIST Japan",
-    "url": "https://www.oist.jp/research/internship-program",
-    "hint": "paid internship STEM research funded airfare housing"
-  },
-  {
-    "title": "DAAD RISE Germany (Research Internships in Science & Engineering)",
-    "organization": "DAAD",
-    "url": "https://www.daad.de/en/studying-in-germany/scholarships/risen/",
-    "hint": "paid internship undergraduate research Germany"
-  },
-  {
-    "title": "World Bank Group Internship Program",
-    "organization": "World Bank",
-    "url": "https://www.worldbank.org/en/about/careers/internships",
-    "hint": "paid internship masters phd students"
-  },
-  {
-    "title": "African Union Commission Internship Programme",
-    "organization": "African Union",
-    "url": "https://au.int/en/careers",
-    "hint": "internship multilateral Addis Ababa"
-  },
-  {
-    "title": "UNECA Internship Programme",
-    "organization": "UN Economic Commission for Africa",
-    "url": "https://www.uneca.org/careers",
-    "hint": "internship multilateral Addis Ababa"
-  },
-  {
-    "title": "IAESTE Paid Technical Internships",
-    "organization": "IAESTE",
-    "url": "https://iaeste.org/",
-    "hint": "paid internship engineering exchange 80 countries"
-  },
-  {
-    "title": "African Development Bank Young Professionals Program",
-    "organization": "AfDB",
-    "url": "https://www.afdb.org/en/careers/young-professionals",
-    "hint": "job graduate trainee rotational masters"
-  },
-  {
-    "title": "Google Associate Product Manager (APM) Program",
-    "organization": "Google",
-    "url": "https://www.google.com/about/careers/applications/",
-    "hint": "job entry level rotational visa sponsorship"
-  },
-  {
-    "title": "Microsoft Aspire Experience / Early Career",
-    "organization": "Microsoft",
-    "url": "https://careers.microsoft.com/",
-    "hint": "job entry level rotational visa sponsorship"
-  },
-  {
-    "title": "Amazon Pathways University Hiring",
-    "organization": "Amazon",
-    "url": "https://www.amazon.jobs/en/teams/university",
-    "hint": "job entry level rotational visa sponsorship"
-  },
-  {
-    "title": "Fulbright Program",
-    "organization": "U.S. Department of State",
-    "url": "https://us.fulbrightonline.org/",
-    "hint": "fellowship scholarship international exchange"
-  }
+ {
+  "title": "Berea College — Fully Funded Degree (100% tuition, room & board)",
+  "organization": "Berea College",
+  "url": "https://www.berea.edu/fullyfunded",
+  "hint": "BSc scholarship fully funded international"
+ },
+ {
+  "title": "North Central College — International Trustee Scholarship & financial aid",
+  "organization": "North Central College",
+  "url": "https://www.northcentralcollege.edu/admissions-aid/financial-aid",
+  "hint": "BSc scholarship international students merit need"
+ },
+ {
+  "title": "DAAD Scholarships (EPOS, Helmut-Schmidt, etc.)",
+  "organization": "DAAD",
+  "url": "https://www.daad.de/en/studying-in-germany/scholarships/",
+  "hint": "MSc scholarship fully funded international"
+ },
+ {
+  "title": "DAAD EPOS Scholarship for Development-Related Postgraduate Courses",
+  "organization": "DAAD",
+  "url": "https://www.daad.de/en/studying-in-germany/scholarships/epos/",
+  "hint": "MSc scholarship developing countries stipend"
+ },
+ {
+  "title": "Erasmus Mundus Joint Master Degrees catalogue",
+  "organization": "Erasmus Mundus / EACEA",
+  "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+  "hint": "MSc scholarship fully funded international consortium"
+ },
+ {
+  "title": "Mastercard Foundation Scholars Program",
+  "organization": "Mastercard Foundation",
+  "url": "https://mastercardfdn.org/scholars/",
+  "hint": "BSc MSc scholarship Africa full tuition leadership"
+ },
+ {
+  "title": "Chevening Scholarships",
+  "organization": "UK Foreign Office",
+  "url": "https://www.chevening.org/scholarships/",
+  "hint": "MSc scholarship fully funded international"
+ },
+ {
+  "title": "Commonwealth Scholarships & Fellowships",
+  "organization": "Commonwealth Scholarship Commission UK",
+  "url": "https://cscuk.fcdo.gov.uk/scholarships/",
+  "hint": "MSc scholarship fully funded Commonwealth countries"
+ },
+ {
+  "title": "MEXT Scholarship (Japanese Government)",
+  "organization": "MEXT Japan",
+  "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext.html",
+  "hint": "BSc MSc scholarship fully funded international Japan"
+ },
+ {
+  "title": "Joint Japan/World Bank Graduate Scholarship Program",
+  "organization": "World Bank",
+  "url": "https://www.worldbank.org/en/programs/scholarships/joint-japan-world-bank-graduate-scholarship-program",
+  "hint": "MSc scholarship developing countries full funding"
+ },
+ {
+  "title": "Harvard Financial Aid (need-blind for internationals)",
+  "organization": "Harvard University",
+  "url": "https://financialaid.harvard.edu/",
+  "hint": "BSc MSc financial aid need-based full need internationals"
+ },
+ {
+  "title": "Yale Financial Aid (need-blind for internationals)",
+  "organization": "Yale University",
+  "url": "https://finaid.yale.edu/",
+  "hint": "BSc financial aid need-based full need internationals"
+ },
+ {
+  "title": "Princeton Financial Aid (need-blind for internationals)",
+  "organization": "Princeton University",
+  "url": "https://finaid.princeton.edu/",
+  "hint": "BSc financial aid need-based full need internationals"
+ },
+ {
+  "title": "MIT Student Financial Services (meets full need incl. internationals)",
+  "organization": "MIT",
+  "url": "https://sfs.mit.edu/",
+  "hint": "BSc financial aid need-based full need internationals"
+ },
+ {
+  "title": "Dartmouth Financial Aid (need-blind for internationals)",
+  "organization": "Dartmouth College",
+  "url": "https://www.dartmouth.edu/financial-aid/",
+  "hint": "BSc financial aid need-based full need internationals"
+ },
+ {
+  "title": "Amherst College Financial Aid",
+  "organization": "Amherst College",
+  "url": "https://www.amherst.edu/offices/financialaid",
+  "hint": "BSc financial aid merit need scholarships"
+ },
+ {
+  "title": "Bowdoin College Financial Aid",
+  "organization": "Bowdoin College",
+  "url": "https://www.bowdoin.edu/financial-aid/",
+  "hint": "BSc financial aid need-based scholarships"
+ },
+ {
+  "title": "Davidson College Financial Aid",
+  "organization": "Davidson College",
+  "url": "https://www.davidson.edu/admission-aid/financial-aid",
+  "hint": "BSc financial aid merit scholarships"
+ },
+ {
+  "title": "University of Waterloo — scholarships & awards",
+  "organization": "University of Waterloo",
+  "url": "https://uwaterloo.ca/future-students/financial-aid-scholarships",
+  "hint": "BSc MSc scholarship entrance awards international"
+ },
+ {
+  "title": "Memorial University of Newfoundland — awards & scholarships",
+  "organization": "Memorial University",
+  "url": "https://www.mun.ca/admissions/awards-scholarships/",
+  "hint": "BSc MSc scholarship entrance awards"
+ },
+ {
+  "title": "University of Nevada Reno — scholarships",
+  "organization": "UNR",
+  "url": "https://www.unr.edu/admissions/financial-aid/scholarships",
+  "hint": "BSc MSc scholarship merit awards"
+ },
+ {
+  "title": "University of Guelph — scholarships & awards",
+  "organization": "University of Guelph",
+  "url": "https://www.uoguelph.ca/future-student/financial-aid-awards",
+  "hint": "BSc MSc scholarship awards"
+ },
+ {
+  "title": "TU Delft — scholarships & financial aid",
+  "organization": "TU Delft",
+  "url": "https://www.tudelft.nl/en/education/scholarships",
+  "hint": "MSc scholarship Netherlands"
+ },
+ {
+  "title": "Loyola Marymount University — financial aid & scholarships",
+  "organization": "LMU",
+  "url": "https://www.lmu.edu/admission/financialaid/",
+  "hint": "BSc scholarship merit awards"
+ },
+ {
+  "title": "KAIST — admissions scholarships",
+  "organization": "KAIST",
+  "url": "https://www.kaist.ac.kr/en/html/admission/02_02_01.php",
+  "hint": "MSc scholarship Korea full tuition"
+ },
+ {
+  "title": "NYU Abu Dhabi — financial aid & scholarships",
+  "organization": "NYU Abu Dhabi",
+  "url": "https://nyuad.nyu.edu/en/student-life/financial-aid.html",
+  "hint": "BSc financial aid need-based full need"
+ },
+ {
+  "title": "Google Summer of Code",
+  "organization": "Google / OSS",
+  "url": "https://summerofcode.withgoogle.com/",
+  "hint": "Paid internship open source stipend"
+ },
+ {
+  "title": "Outreachy paid internships",
+  "organization": "Outreachy",
+  "url": "https://www.outreachy.org/",
+  "hint": "Paid internship open source global"
+ },
+ {
+  "title": "MLH Fellowship",
+  "organization": "Major League Hacking",
+  "url": "https://fellowship.mlh.com/",
+  "hint": "Paid fellowship software engineering remote"
+ },
+ {
+  "title": "NumFOCUS small development grants",
+  "organization": "NumFOCUS",
+  "url": "https://numfocus.org/small-development-grants",
+  "hint": "Grant open source python data"
+ },
+ {
+  "title": "Schwarzman Scholars",
+  "organization": "Schwarzman",
+  "url": "https://www.schwarzmanscholars.org/",
+  "hint": "MSc fellowship leadership China"
+ },
+ {
+  "title": "Africa scholarships portal — AfterSchoolAfrica",
+  "organization": "AfterSchoolAfrica",
+  "url": "https://www.afterschoolafrica.com/",
+  "hint": "Scholarship Africa undergraduate postgraduate"
+ },
+ {
+  "title": "ICCR Indian Government Scholarships",
+  "organization": "ICCR India",
+  "url": "https://www.iccr.gov.in/",
+  "hint": "BSc MSc scholarship fully funded international developing countries"
+ },
+ {
+  "title": "Turkiye Burslari (Türkiye Scholarships)",
+  "organization": "Türkiye Scholarships",
+  "url": "https://www.turkiyeburslari.gov.tr/",
+  "hint": "BSc MSc scholarship fully funded international stipend flights"
+ },
+ {
+  "title": "Stipendium Hungaricum",
+  "organization": "Tempus Public Foundation Hungary",
+  "url": "https://stipendiumhungaricum.hu/",
+  "hint": "BSc MSc scholarship fully funded international"
+ },
+ {
+  "title": "Chinese Government Scholarship (CSC)",
+  "organization": "China Scholarship Council",
+  "url": "https://www.csc.edu.cn/",
+  "hint": "BSc MSc scholarship fully funded international"
+ },
+ {
+  "title": "UN International Internship Programme",
+  "organization": "United Nations",
+  "url": "https://careers.un.org/",
+  "hint": "paid internship international united nations"
+ },
+ {
+  "title": "UNDP Internships",
+  "organization": "UNDP",
+  "url": "https://www.undp.org/careers/internships",
+  "hint": "paid internship developing countries remote"
+ },
+ {
+  "title": "UNICEF Internships",
+  "organization": "UNICEF",
+  "url": "https://www.unicef.org/about/employment/internships",
+  "hint": "paid internship international"
+ },
+ {
+  "title": "YALI Mandela Washington Fellowship",
+  "organization": "U.S. Department of State",
+  "url": "https://yali.state.gov/",
+  "hint": "fellowship leadership Africa young african leaders"
+ },
+ {
+  "title": "Mandela Washington Fellowship",
+  "organization": "IREX",
+  "url": "https://www.mandelawashingtonfellowship.org/",
+  "hint": "fellowship leadership Africa fully funded"
+ },
+ {
+  "title": "World Bank Young Professionals Program",
+  "organization": "World Bank",
+  "url": "https://www.worldbank.org/en/about/careers/ypp",
+  "hint": "job entry level visa sponsored development"
+ },
+ {
+  "title": "CERN Engineering & Technical Graduate Programme",
+  "organization": "CERN",
+  "url": "https://careers.cern/",
+  "hint": "job entry level engineering fellowship international"
+ },
+ {
+  "title": "Google STEP (Student Training & Engineering Program)",
+  "organization": "Google",
+  "url": "https://buildyourfuture.withgoogle.com/programs/step/",
+  "hint": "paid internship computer science students"
+ },
+ {
+  "title": "UBC International Leader of Tomorrow Award",
+  "organization": "University of British Columbia",
+  "url": "https://you.ubc.ca/financial-planning/scholarships-awards/international-students/",
+  "hint": "BSc scholarship international automatic consideration"
+ },
+ {
+  "title": "Clark University Presidential Scholar Program",
+  "organization": "Clark University",
+  "url": "https://www.clarku.edu/admission/financial-aid/",
+  "hint": "BSc scholarship merit international"
+ },
+ {
+  "title": "AfDB Young Professionals / internships",
+  "organization": "African Development Bank",
+  "url": "https://www.afdb.org/en/careers",
+  "hint": "job entry level graduate trainee africa"
+ },
+ {
+  "title": "North Central College – International Trustee Scholarship",
+  "organization": "North Central College",
+  "url": "https://www.northcentralcollege.edu/admissions-aid/financial-aid/scholarships",
+  "hint": "BSc scholarship F-1 international merit need renewable 4 years"
+ },
+ {
+  "title": "University of Toronto – Lester B. Pearson International Scholarship",
+  "organization": "University of Toronto",
+  "url": "https://www.utoronto.ca/pearson-scholarships/",
+  "hint": "BSc scholarship fully funded international nomination"
+ },
+ {
+  "title": "American University – Emerging Global Leader Scholarship",
+  "organization": "American University",
+  "url": "https://www.american.edu/admissions/international/emerging-global-leader-scholarship.cfm",
+  "hint": "BSc scholarship F-1 international full tuition room board civic"
+ },
+ {
+  "title": "UBC International Scholars Program (incl. ILTO)",
+  "organization": "University of British Columbia",
+  "url": "https://you.ubc.ca/financial-planning/scholarships-awards/international-students/ubc-international-scholars-program-awards/",
+  "hint": "BSc scholarship need merit full ride international"
+ },
+ {
+  "title": "Drexel University – Global Scholar Program",
+  "organization": "Drexel University",
+  "url": "https://drexel.edu/admissions/undergraduate/how-to-apply/freshmen/international/",
+  "hint": "BSc scholarship full tuition international freshman"
+ },
+ {
+  "title": "Clark University – Presidential Scholarship",
+  "organization": "Clark University",
+  "url": "https://www.clarku.edu/offices/admissions/financial-aid/scholarships/",
+  "hint": "BSc scholarship full tuition room board international"
+ },
+ {
+  "title": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+  "organization": "Swedish Institute",
+  "url": "https://si.se/en/apply/scholarships/sisgp/",
+  "hint": "MSc scholarship fully funded developing countries stipend"
+ },
+ {
+  "title": "Australia Awards Scholarships",
+  "organization": "DFAT Australia",
+  "url": "https://www.australiaawards.gov.au/",
+  "hint": "MSc scholarship fully funded Africa long term"
+ },
+ {
+  "title": "Helmut-Schmidt-Programme (DAAD)",
+  "organization": "DAAD",
+  "url": "https://www.daad.de/en/studying-in-germany/scholarships/helmut-schmidt-programme/",
+  "hint": "MSc scholarship public policy developing countries stipend"
+ },
+ {
+  "title": "CERN Summer Student Programme",
+  "organization": "CERN",
+  "url": "https://jobs.web.cern.ch/technical/student",
+  "hint": "paid internship summer research engineering computing"
+ },
+ {
+  "title": "OIST Research Internship Program",
+  "organization": "OIST Japan",
+  "url": "https://www.oist.jp/research/internship-program",
+  "hint": "paid internship STEM research funded airfare housing"
+ },
+ {
+  "title": "DAAD RISE Germany (Research Internships in Science & Engineering)",
+  "organization": "DAAD",
+  "url": "https://www.daad.de/en/studying-in-germany/scholarships/risen/",
+  "hint": "paid internship undergraduate research Germany"
+ },
+ {
+  "title": "World Bank Group Internship Program",
+  "organization": "World Bank",
+  "url": "https://www.worldbank.org/en/about/careers/internships",
+  "hint": "paid internship masters phd students"
+ },
+ {
+  "title": "African Union Commission Internship Programme",
+  "organization": "African Union",
+  "url": "https://au.int/en/careers",
+  "hint": "internship multilateral Addis Ababa"
+ },
+ {
+  "title": "UNECA Internship Programme",
+  "organization": "UN Economic Commission for Africa",
+  "url": "https://www.uneca.org/careers",
+  "hint": "internship multilateral Addis Ababa"
+ },
+ {
+  "title": "IAESTE Paid Technical Internships",
+  "organization": "IAESTE",
+  "url": "https://iaeste.org/",
+  "hint": "paid internship engineering exchange 80 countries"
+ },
+ {
+  "title": "African Development Bank Young Professionals Program",
+  "organization": "AfDB",
+  "url": "https://www.afdb.org/en/careers/young-professionals",
+  "hint": "job graduate trainee rotational masters"
+ },
+ {
+  "title": "Google Associate Product Manager (APM) Program",
+  "organization": "Google",
+  "url": "https://www.google.com/about/careers/applications/",
+  "hint": "job entry level rotational visa sponsorship"
+ },
+ {
+  "title": "Microsoft Aspire Experience / Early Career",
+  "organization": "Microsoft",
+  "url": "https://careers.microsoft.com/",
+  "hint": "job entry level rotational visa sponsorship"
+ },
+ {
+  "title": "Amazon Pathways University Hiring",
+  "organization": "Amazon",
+  "url": "https://www.amazon.jobs/en/teams/university",
+  "hint": "job entry level rotational visa sponsorship"
+ },
+ {
+  "title": "Fulbright Program",
+  "organization": "U.S. Department of State",
+  "url": "https://us.fulbrightonline.org/",
+  "hint": "fellowship scholarship international exchange"
+ },
+ {
+  "title": "Linux Foundation LFX Mentorship Program",
+  "organization": "Linux Foundation",
+  "url": "https://www.linuxfoundation.org/mentorship",
+  "hint": "paid remote software engineering mentorship open source cloud native"
+ },
+ {
+  "title": "Canonical remote internships & junior roles",
+  "organization": "Canonical",
+  "url": "https://canonical.com/careers/all",
+  "hint": "remote first global software engineer visa free worldwide"
+ },
+ {
+  "title": "Palantir Forward Deployed Software Engineer / graduate scheme",
+  "organization": "Palantir",
+  "url": "https://www.palantir.com/careers/",
+  "hint": "UK Skilled Worker visa sponsorship relocation entry level graduate"
+ },
+ {
+  "title": "Arm graduate software engineer scheme",
+  "organization": "Arm",
+  "url": "https://careers.arm.com/",
+  "hint": "UK graduate scheme visa sponsorship relocation software"
+ },
+ {
+  "title": "Novo Nordisk Graduate Programme",
+  "organization": "Novo Nordisk",
+  "url": "https://www.novonordisk.com/careers",
+  "hint": "graduate rotational programme visa sponsorship international relocation master degree"
+ },
+ {
+  "title": "NVIDIA university recruiting internships & new grad",
+  "organization": "NVIDIA",
+  "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+  "hint": "paid internship new grad visa sponsorship relocation"
+ },
+ {
+  "title": "Pinterest early career engineering",
+  "organization": "Pinterest",
+  "url": "https://www.pinterestcareers.com/",
+  "hint": "new grad software engineer visa sponsorship relocation"
+ },
+ {
+  "title": "Salesforce early career / university recruiting",
+  "organization": "Salesforce",
+  "url": "https://www.salesforce.com/company/careers/",
+  "hint": "entry level graduate visa sponsorship relocation technology"
+ },
+ {
+  "title": "Databricks university hiring",
+  "organization": "Databricks",
+  "url": "https://www.databricks.com/company/careers/open-positions",
+  "hint": "new grad software engineer visa sponsorship relocation"
+ },
+ {
+  "title": "Stripe early career roles",
+  "organization": "Stripe",
+  "url": "https://stripe.com/jobs",
+  "hint": "new grad software engineer visa sponsorship relocation remote"
+ },
+ {
+  "title": "UNHCR internship programme",
+  "organization": "UNHCR",
+  "url": "https://www.unhcr.org/careers.html",
+  "hint": "UN internship stipend living allowance relocation diplomatic visa Ethiopia"
+ },
+ {
+  "title": "World Bank Group careers & YPP",
+  "organization": "World Bank Group",
+  "url": "https://www.worldbank.org/en/about/careers",
+  "hint": "young professionals program visa sponsorship relocation G4 Ethiopia"
+ },
+ {
+  "title": "We Work Remotely worldwide jobs",
+  "organization": "We Work Remotely",
+  "url": "https://weworkremotely.com/",
+  "hint": "remote job worldwide any country junior developer"
+ },
+ {
+  "title": "Himalayas worldwide remote jobs",
+  "organization": "Himalayas",
+  "url": "https://himalayas.app/jobs",
+  "hint": "remote job worldwide filter visa sponsorship junior engineer"
+ },
+ {
+  "title": "Working Nomads remote jobs",
+  "organization": "Working Nomads",
+  "url": "https://www.workingnomads.com/",
+  "hint": "remote job worldwide async work from anywhere junior"
+ }
 ]

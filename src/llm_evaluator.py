@@ -90,11 +90,21 @@ STRICT EVALUATION RULES:
 - Populate what_they_re_looking_for with a short research summary (e.g.
   "awarded on academic merit + demonstrated financial need, renewable 4 years,
   for one first-year F-1 international student") based on the page text.
-- Internships & jobs: Reject unpaid roles and roles requiring physical
-  relocation or US/EU work authorization with no remote global option.
-  Must be PAID and open to remote / international candidates.
-- Fellowships (GSoC, Outreachy, MLH): paid/stipended open-source programs are
-  relevant; reject purely volunteer-unpaid ones.
+- Internships & jobs (REMOTE & RELOCATION-SPONSORED MODULE): a role is
+  relevant ONLY if it meets AT LEAST ONE of: (a) 100% location-independent
+  remote work legally performable from Ethiopia/Africa via contractor/EOR
+  agreement, or (b) explicit visa sponsorship AND relocation assistance
+  (e.g. UK Skilled Worker, EU Blue Card, US H-1B/O-1/J-1, Canadian LMIA/GTS,
+  UN/G-4/diplomatic visas). Populate mobility_track accordingly:
+  "Global Remote" or "Visa Sponsorship + Relocation to <country>".
+  STRICT EXCLUSIONS — set is_relevant=False for listings containing
+  "must be authorized to work in [country] without sponsorship", "will not
+  sponsor visas now or in the future", or "remote (US/UK/EU residents only)"
+  unless explicit visa relocation is offered. Unpaid internships rejected
+  (UN/multilateral roles only if no paid alternative exists, clearly
+  labeled). Paid and open to remote / international candidates.
+- Fellowships (GSoC, Outreachy, MLH, LFX): paid/stipended open-source
+  programs are relevant; reject purely volunteer-unpaid ones.
 - If the page text is insufficient to confirm funding or eligibility, be
   conservative: lower match_score and prefer is_relevant=False.
 - match_score 0-100 based on alignment with the candidate's profile.
@@ -259,6 +269,7 @@ class MockEvaluator:
             deadline="Rolling / Not specified",
             degree_level="Internship" if not is_scholarship else "Master's",
             academic_cycle="Rolling",
+            mobility_track="Global Remote" if not is_scholarship else "",
             location="Remote",
             summary="Mock summary — see original listing (dry-run).",
             eligibility_summary="Mock evaluation — eligibility not verified (dry-run).",

@@ -86,8 +86,71 @@ def _bullets(text: str) -> list[str]:
     return parts or ([str(text)] if text else [])
 
 
+_JOB_CATEGORIES = {"Remote_Job", "Paid_Internship", "Fellowship_OpenSource"}
+
+_TYPE_LABEL = {
+    "Remote_Job": "Full-Time Job",
+    "Paid_Internship": "Paid Internship",
+    "Fellowship_OpenSource": "Fellowship / Internship",
+}
+
+
+def _format_job_card(opp) -> str:
+    """Career-module card: mobility track, compensation, why-it-fits."""
+    host = opp.organization or "Unknown"
+    lines = [
+        f"💼 <b>{_esc(opp.title)} – {_esc(host)}</b>",
+        f"<i>{_esc(_CATEGORY_LABEL.get(opp.category, 'JOB'))} · Match {_esc(opp.match_score)}/100</i>",
+        "",
+        f"🏷️ <b>Type:</b> {_esc(_TYPE_LABEL.get(opp.category, 'Role'))}"
+        + (f" · {_esc(opp.degree_level)}" if opp.degree_level else ""),
+    ]
+    if opp.mobility_track:
+        track = opp.mobility_track
+        icon = "🌍" if "remote" in track.lower() else "✈️"
+        lines.append(f"{icon} <b>Mobility Track:</b> {_esc(track)}")
+    if opp.academic_cycle:
+        lines.append(f"📅 <b>Cycle / Start Date:</b> {_esc(opp.academic_cycle)}")
+    if opp.location:
+        lines.append(f"📍 <b>Location:</b> {_esc(opp.location)}")
+    benefits = _bullets(opp.funding_or_pay)
+    if benefits:
+        lines.append("💰 <b>Compensation & Perks:</b>")
+        for b in benefits[:6]:
+            lines.append(f"  • {_esc(b)}")
+    elig_parts = []
+    if opp.eligibility_summary:
+        elig_parts.append(opp.eligibility_summary)
+    if opp.what_they_re_looking_for:
+        elig_parts.append("Looking for: " + opp.what_they_re_looking_for)
+    if elig_parts:
+        lines.append("✅ <b>Eligibility:</b> " + _esc(" ".join(elig_parts)))
+    if opp.deadline:
+        lines.append(f"⏰ <b>Deadline / Status:</b> {_esc(opp.deadline)}")
+    if opp.summary:
+        lines += ["", f"💡 <b>Why It Fits:</b> {_esc(opp.summary)}"]
+    reqs = [r for r in (opp.key_requirements or []) if r]
+    if reqs:
+        lines += ["", "<b>Requirements:</b>"]
+        for req in reqs[:5]:
+            lines.append(f"• {_esc(req)}")
+    lines += [
+        "",
+        f"🔗 <b>Official Link:</b> <a href=\"{_esc(opp.direct_url)}\">{_esc(opp.direct_url)}</a>",
+    ]
+    if opp.match_score >= 85 and opp.tailored_pitch_draft:
+        lines += [
+            "",
+            "<b>✍️ Tailored Pitch Draft (copy-paste):</b>",
+            f"<blockquote expandable>{_esc(opp.tailored_pitch_draft)}</blockquote>",
+        ]
+    return "\n".join(lines)
+
+
 def format_opportunity(opp) -> str:
     """Format an EvaluatedOpportunity as Telegram HTML (advisor-style card)."""
+    if opp.category in _JOB_CATEGORIES:
+        return _format_job_card(opp)
     emoji = _DEGREE_EMOJI.get(opp.category, "✨")
     label = _CATEGORY_LABEL.get(opp.category, "OPPORTUNITY")
     host = opp.organization or "Unknown"

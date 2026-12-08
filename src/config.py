@@ -134,6 +134,9 @@ GITHUB_RAW_REPOS = [
     "https://raw.githubusercontent.com/vanshb03/Summer2026-Internships/main/README.md",
     "https://raw.githubusercontent.com/pittcsc/Summer2026-Internships/main/README.md",
     "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md",
+    "https://raw.githubusercontent.com/zapplyjobs/Internships-2027/main/README.md",
+    "https://raw.githubusercontent.com/zapplyjobs/Internships-2028/main/README.md",
+    "https://raw.githubusercontent.com/SimplifyJobs/Summer2028-Internships/dev/README.md",
 ]
 
 # Fellowship / scholarship portals scraped for listing links
@@ -151,6 +154,10 @@ PORTAL_URLS = [
     "https://www.studyabroadshots.com/",
     "https://www.commonwealthscholarships.org/",
     "https://www.internationalscholarships.com/",
+    # Remote-first / visa-sponsorship job boards (career module)
+    "https://himalayas.app/jobs",
+    "https://www.workingnomads.com/",
+    "https://www.remoterocketship.com/",
 ]
 
 # Official institutional scholarship / financial-aid pages.
@@ -195,6 +202,20 @@ INSTITUTION_SEED_URLS = [
     "https://www.emory.edu/about/policies/financial-aid/",
     "https://www.georgetown.edu/tuition-aid/financial-aid/",
     "https://www.bu.edu/finaid/",
+    # Career module: remote-first & visa-sponsorship employers (2027/28)
+    "https://www.linuxfoundation.org/mentorship",      # LFX paid remote
+    "https://canonical.com/careers/all",              # remote-first global
+    "https://www.palantir.com/careers/",              # UK Skilled Worker sponsor
+    "https://careers.arm.com/",                       # UK graduate scheme sponsor
+    "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+    "https://www.pinterestcareers.com/",
+    "https://www.salesforce.com/company/careers/",
+    "https://www.databricks.com/company/careers/open-positions",
+    "https://stripe.com/jobs",
+    "https://www.microsoft.com/en-us/university",     # Aspire / new-grad visas
+    "https://www.novonordisk.com/careers",            # graduate programme, visa sponsorship
+    "https://www.unhcr.org/careers.html",             # UNHCR internships/JPO, G-4/diplomatic
+    "https://www.worldbank.org/en/about/careers",     # YPP / internships
 ]
 
 # Link/text patterns treated as scholarship-ish when crawling official sites
@@ -220,4 +241,9 @@ GITHUB_SEARCH_QUERIES = [
     "remote internships",
     "young professionals program",
     "government scholarships developing countries",
+    "visa sponsorship internship 2027",
+    "graduate scheme visa sponsorship 2027",
+    "remote internship worldwide stipend",
+    "linux foundation mentorship",
+    "new grad visa sponsorship relocation",
 ]

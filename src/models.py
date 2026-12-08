@@ -50,6 +50,12 @@ class EvaluatedOpportunity(BaseModel):
         default="",
         description="Academic/hiring cycle: '2027/2028', '2028/2029', or 'Rolling'."
     )
+    mobility_track: str = Field(
+        default="",
+        description="For jobs/internships: 'Global Remote' (100% location-"
+        "independent) or 'Visa Sponsorship + Relocation to <country>'. "
+        "Empty for scholarships."
+    )
     location: str = Field(
         default="",
         description="Host institution/organization and country or 'Remote'."
