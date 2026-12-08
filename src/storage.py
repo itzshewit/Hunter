@@ -12,7 +12,8 @@ from .utils import canonicalize_url
 
 CSV_FIELDS = [
     "title", "organization", "category", "match_score", "funding_or_pay",
-    "deadline", "eligibility_summary", "what_they_re_looking_for",
+    "deadline", "degree_level", "location", "summary",
+    "eligibility_summary", "what_they_re_looking_for",
     "key_requirements", "tailored_pitch_draft", "direct_url", "found_at",
 ]
 
@@ -71,6 +72,9 @@ class Storage:
                             organization=row.get("organization", ""),
                             funding_or_pay=row.get("funding_or_pay", ""),
                             deadline=row.get("deadline", ""),
+                            degree_level=row.get("degree_level", ""),
+                            location=row.get("location", ""),
+                            summary=row.get("summary", ""),
                             eligibility_summary=row.get("eligibility_summary", ""),
                             what_they_re_looking_for=row.get("what_they_re_looking_for", ""),
                             match_score=int(row.get("match_score") or 0),
@@ -130,6 +134,9 @@ class Storage:
                     "match_score": opp.match_score,
                     "funding_or_pay": opp.funding_or_pay,
                     "deadline": opp.deadline,
+                    "degree_level": opp.degree_level,
+                    "location": opp.location,
+                    "summary": opp.summary,
                     "eligibility_summary": opp.eligibility_summary,
                     "what_they_re_looking_for": opp.what_they_re_looking_for,
                     "key_requirements": " || ".join(opp.key_requirements or []),

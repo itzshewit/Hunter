@@ -42,35 +42,77 @@ def _esc(s: object) -> str:
     return html.escape(str(s or ""), quote=False)
 
 
+_DEGREE_EMOJI = {
+    "BSc_Scholarship": "🎓",
+    "Scholarship": "🎓",
+    "Financial_Aid": "🎓",
+    "MSc_Scholarship": "🏛️",
+    "Paid_Internship": "💼",
+    "Fellowship_OpenSource": "💼",
+    "Remote_Job": "🌍",
+    "Irrelevant": "✨",
+}
+
+_CATEGORY_LABEL = {
+    "BSc_Scholarship": "Bachelor's Scholarship",
+    "Scholarship": "Scholarship",
+    "Financial_Aid": "Financial Aid / Funding",
+    "MSc_Scholarship": "Master's Scholarship",
+    "Paid_Internship": "Paid Internship",
+    "Fellowship_OpenSource": "Fellowship",
+    "Remote_Job": "Job",
+    "Irrelevant": "Opportunity",
+}
+
+
+def _bullets(text: str) -> list[str]:
+    """Split a funding/pay description into bullet items."""
+    parts = []
+    for chunk in str(text or "").replace("•", ";").split(";"):
+        chunk = chunk.strip(" -•\n")
+        if chunk:
+            parts.append(chunk)
+    return parts or ([str(text)] if text else [])
+
+
 def format_opportunity(opp) -> str:
-    """Format an EvaluatedOpportunity as Telegram HTML."""
-    emoji, label = _CATEGORY_META.get(opp.category, ("✨", "OPPORTUNITY"))
+    """Format an EvaluatedOpportunity as Telegram HTML (advisor-style card)."""
+    emoji = _DEGREE_EMOJI.get(opp.category, "✨")
+    label = _CATEGORY_LABEL.get(opp.category, "OPPORTUNITY")
+    host = opp.organization or "Unknown"
     lines = [
-        f"{emoji} <b>[{_esc(label)} | Score: {opp.match_score}/100]</b>",
-        "",
-        f"<b>{_esc(opp.title)}</b>",
-        f"🏢 <i>{_esc(opp.organization)}</i>",
-        "",
-        f"💰 <b>Funding/Pay:</b> {_esc(opp.funding_or_pay)}",
-        f"⏰ <b>Deadline:</b> {_esc(opp.deadline)}",
+        f"{emoji} <b>{_esc(opp.title)} – {_esc(host)}</b>",
+        f"<i>{_esc(label)} · Match {_esc(opp.match_score)}/100</i>",
         "",
     ]
+    if opp.location or opp.organization:
+        lines.append(f"📍 <b>Host / Location:</b> {_esc(opp.location or host)}")
+    if opp.degree_level:
+        lines.append(f"🎓 <b>Degree / Role Level:</b> {_esc(opp.degree_level)}")
+    benefits = _bullets(opp.funding_or_pay)
+    if benefits:
+        lines.append("💰 <b>Funding & Benefits:</b>")
+        for b in benefits[:6]:
+            lines.append(f"  • {_esc(b)}")
+    elig_parts = []
     if opp.eligibility_summary:
-        lines.append(f"✅ <b>Eligibility:</b> {_esc(opp.eligibility_summary)}")
-        lines.append("")
-    looking_for = opp.what_they_re_looking_for or ""
-    if looking_for:
-        lines.append(f"🔍 <b>What they're looking for:</b> {_esc(looking_for)}")
-        lines.append("")
+        elig_parts.append(opp.eligibility_summary)
+    if opp.what_they_re_looking_for:
+        elig_parts.append("Looking for: " + opp.what_they_re_looking_for)
+    if elig_parts:
+        lines.append("✅ <b>Key Eligibility:</b> " + _esc(" ".join(elig_parts)))
+    if opp.deadline:
+        lines.append(f"⏰ <b>Deadline:</b> {_esc(opp.deadline)}")
+    if opp.summary:
+        lines += ["", f"📝 <b>Summary:</b> {_esc(opp.summary)}"]
     reqs = [r for r in (opp.key_requirements or []) if r]
     if reqs:
-        lines.append("<b>Key Requirements:</b>")
+        lines += ["", "<b>Requirements:</b>"]
         for req in reqs[:5]:
             lines.append(f"• {_esc(req)}")
-        lines.append("")
     lines += [
         "",
-        f"🔗 <a href=\"{_esc(opp.direct_url)}\">Apply / Details</a>",
+        f"🔗 <b>Official Link:</b> <a href=\"{_esc(opp.direct_url)}\">{_esc(opp.direct_url)}</a>",
     ]
     if opp.match_score >= 85 and opp.tailored_pitch_draft:
         lines += [

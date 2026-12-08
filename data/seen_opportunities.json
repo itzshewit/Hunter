@@ -656,6 +656,62 @@
     "https://mifundinghub.org/": {
       "first_seen": "2026-12-08T08:57:21.058676+00:00",
       "title": "`refresh-states.yml` @ MI Funding Hub grant pages, read from its sitemap (at most 150 pages a run, 3 seconds apart)"
+    },
+    "https://fundhub.wa.gov/funding": {
+      "first_seen": "2026-12-08T08:57:35.400969+00:00",
+      "title": "`refresh-washington.yml` @ FundHubWA state-funded listings (JSON)"
+    },
+    "https://www.health.state.mn.us/about/grants/index.html": {
+      "first_seen": "2026-12-08T08:57:46.708189+00:00",
+      "title": "`refresh-states.yml` @ Minnesota Health and Justice Programs grant pages (two agencies)"
+    },
+    "https://www.arkansasheritage.com/funding/art-grants": {
+      "first_seen": "2026-12-08T08:58:01.055953+00:00",
+      "title": "`refresh-states.yml` @ Arkansas Arts Council, Kentucky Arts Council, Missouri DNR, Arts Council and ServMO, Maryland Commerce, Montana Arts Council and Wyoming Arts Council pages (partial)"
+    },
+    "https://github.com/huggingface/transformers.js": {
+      "first_seen": "2026-12-08T08:58:06.525610+00:00",
+      "title": "transformers.js"
+    },
+    "https://artscouncil.ky.gov/grants": {
+      "first_seen": "2026-12-08T08:58:13.388416+00:00",
+      "title": "Kentucky Arts Council's grant pages"
+    },
+    "https://business.maryland.gov/nonprofit-opportunities": {
+      "first_seen": "2026-12-08T08:58:25.820290+00:00",
+      "title": "Department of Commerce's nonprofit page"
+    },
+    "https://dnr.mo.gov/public-notices-comments?field_pub_notice_topic_name_value=grant": {
+      "first_seen": "2026-12-08T08:58:37.851327+00:00",
+      "title": "grant notices"
+    },
+    "https://art.mt.gov/artsed": {
+      "first_seen": "2026-12-08T08:58:46.947519+00:00",
+      "title": "Montana Arts Council's grant pages"
+    },
+    "https://wyoarts.state.wy.us/grants": {
+      "first_seen": "2026-12-08T08:58:51.052772+00:00",
+      "title": "Wyoming Arts Council's grant pages"
+    },
+    "https://zapply.jobs/l/d/workday-aero-external-R017411?s=gh-internships-2027": {
+      "first_seen": "2026-12-08T08:59:02.246654+00:00",
+      "title": "[2027 Decision Analytics & Acquisition Research Undergraduate Intern](https://zapply.jobs/l/d/workday-aero-external-R017411?s=gh-internships-2027) @ Aerospace Corporation"
+    },
+    "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744": {
+      "first_seen": "2026-12-08T08:59:14.370261+00:00",
+      "title": "[AI and GPU Research Undergraduate Intern](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744) @ Intel"
+    },
+    "https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1": {
+      "first_seen": "2026-12-08T08:59:26.396006+00:00",
+      "title": "[Data, Modeling, and Analytics Intern - Modeling](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1?utm_source=Simplify&ref=Simplify) @ PNC Financial Services"
+    },
+    "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1": {
+      "first_seen": "2026-12-08T08:59:29.298511+00:00",
+      "title": "[Product Innovation Intern](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Product-Innovation-Undergraduate-Intern_R243716-1?utm_source=Simplify&ref=Simplify) @ PNC Financial Services"
+    },
+    "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549": {
+      "first_seen": "2026-12-08T08:59:33.756394+00:00",
+      "title": "[Payments Associate Intern - Master\u2019s Student - Alternate Solutions Group \ud83c\udf93](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549?utm_source=Simplify&ref=Simplify) @ CIBC"
     }
   }
 }

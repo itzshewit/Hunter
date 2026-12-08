@@ -42,6 +42,19 @@ class EvaluatedOpportunity(BaseModel):
         description="Exact details: e.g., '100% Tuition + Monthly Stipend + Flights' "
         "or '$35/hr' or 'Paid (amount unstated)'"
     )
+    degree_level: str = Field(
+        default="",
+        description="e.g. 'Bachelor's', 'Master's', ' Internship', 'Full-Time'"
+    )
+    location: str = Field(
+        default="",
+        description="Host institution/organization and country or 'Remote'."
+    )
+    summary: str = Field(
+        default="",
+        description="2-3 crisp sentences explaining the program and why it is "
+        "prestigious/valuable, like a top-tier admissions advisor."
+    )
     deadline: str = Field(
         description="YYYY-MM-DD if stated, or 'Rolling / Not specified'"
     )

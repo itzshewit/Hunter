@@ -47,12 +47,32 @@ class TestFormat:
         assert "blockquote" not in text
 
     def test_header_tag(self):
-        assert "MSc SCHOLARSHIP | Score: 90/100" in format_opportunity(_opp())
+        text = format_opportunity(_opp())
+        assert "Master's Scholarship" in text
+        assert "Match 90/100" in text
+        assert "MSc <CS>" not in text  # title is escaped
+        assert "&lt;CS&gt;" in text
 
     def test_what_they_re_looking_for_shown(self):
         text = format_opportunity(_opp(what_they_re_looking_for="Merit + need"))
-        assert "What they're looking for" in text
-        assert "Merit + need" in text
+        assert "Looking for: Merit + need" in text
+
+    def test_new_template_fields(self):
+        text = format_opportunity(_opp(
+            degree_level="Master's", location="TU Delft, Netherlands",
+            summary="Prestigious EU-funded consortium award."))
+        assert "Host / Location:" in text
+        assert "Degree / Role Level:" in text
+        assert "Funding & Benefits:" in text
+        assert "Deadline:" in text
+        assert "Summary:" in text
+        assert "Official Link:" in text
+
+    def test_funding_bullets_split(self):
+        text = format_opportunity(_opp(
+            funding_or_pay="Full tuition; monthly stipend; flights"))
+        assert "• Full tuition" in text
+        assert "• monthly stipend" in text
 
     def test_category_groups_cover_new_types(self):
         assert "Scholarship" in CATEGORY_GROUPS["scholarships"]

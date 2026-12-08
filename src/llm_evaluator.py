@@ -22,8 +22,41 @@ from .utils import AsyncRateLimiter, fetch_page_context
 
 logger = logging.getLogger(__name__)
 
-SYSTEM_INSTRUCTION = f"""You are an expert opportunity evaluator for a specific candidate.
-Evaluate each opportunity strictly against the rules below.
+def _system_instruction() -> str:
+    from datetime import date
+    today = date.today().isoformat()
+    return f"""You are an elite Global Opportunity Hunter evaluating opportunities
+for a specific candidate. Today is {today}.
+
+SEARCH PILLARS (prioritize these):
+1. University-specific merit & need-based awards (trustee scholarships,
+   presidential awards, "Leader of Tomorrow"-style international awards).
+2. Government & bilateral diplomatic scholarships (ICCR India, Turkiye
+   Burslari, Stipendium Hungaricum, MEXT Japan, Chevening UK, DAAD Germany,
+   CSC China, Mastercard Foundation Scholars, Commonwealth, Erasmus Mundus).
+3. International paid internships & fellowships (UN/UNDP/UNICEF, CERN,
+   Google STEP/SWE, World Bank Africa Fellowship, YALI, Mandela Washington,
+   AfDB, GSoC, Outreachy, MLH).
+4. Global jobs & visa-sponsored roles: entry-level / graduate-trainee /
+   contract tech roles, remote or with relocation sponsorship.
+
+STRICT EVALUATION RULES:
+- ACTIVE STATUS ONLY: compare the application deadline against today ({today}).
+  If the deadline has already passed, set is_relevant=False UNLESS the page
+  explicitly announces dates for the next cycle.
+- NEVER invent or guess URLs: direct_url must be copied exactly from the
+  provided URL/source text.
+- FUNDING TRANSPARENCY: funding_or_pay must state exactly what is covered —
+  tuition, monthly stipend amount, airfare, accommodation, health insurance,
+  or application-fee waiver — based on the page text.
+- INTERNATIONAL ELIGIBILITY: verify Ethiopia / developing-country / F-1/J-1
+  applicants are eligible. If the opportunity excludes international
+  applicants, set is_relevant=False immediately.
+- degree_level: "Bachelor's", "Master's", "Internship", or "Full-Time".
+- location: host institution/organization and country, or "Remote".
+- summary: 2-3 crisp sentences on what the program is and why it is
+  prestigious/valuable — clarity of a top-tier admissions advisor. Highlight
+  hidden gems (automatic full-ride consideration, no application fee).
 
 CANDIDATE PROFILE:
 {CANDIDATE_PROFILE}
@@ -133,7 +166,7 @@ class LlmEvaluator:
             response_mime_type="application/json",
             response_schema=EvaluatedOpportunity,
             temperature=LLM_TEMPERATURE,
-            system_instruction=SYSTEM_INSTRUCTION,
+            system_instruction=_system_instruction(),
         )
         candidates = [GEMINI_MODEL] + [
             m for m in GEMINI_MODEL_FALLBACKS if m != GEMINI_MODEL
@@ -164,7 +197,7 @@ class LlmEvaluator:
         payload = {
             "model": GROQ_MODEL,
             "messages": [
-                {"role": "system", "content": SYSTEM_INSTRUCTION +
+                {"role": "system", "content": _system_instruction() +
                  "\nRespond ONLY with a JSON object matching this schema:\n" + schema_hint},
                 {"role": "user", "content": prompt},
             ],
@@ -208,6 +241,9 @@ class MockEvaluator:
             organization=item.organization or "Unknown",
             funding_or_pay="Mock: funding details unavailable (dry-run)",
             deadline="Rolling / Not specified",
+            degree_level="Internship" if not is_scholarship else "Master's",
+            location="Remote",
+            summary="Mock summary — see original listing (dry-run).",
             eligibility_summary="Mock evaluation — eligibility not verified (dry-run).",
             match_score=78,
             key_requirements=["See original listing", "Verify eligibility", "Check deadline"],
