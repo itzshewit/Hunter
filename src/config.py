@@ -35,7 +35,7 @@ LLM_TEMPERATURE = 0.1
 MAX_ARTICLE_CHARS = 7000
 MATCH_SCORE_CUTOFF = 75
 DRAFT_SCORE_THRESHOLD = 85
-DEFAULT_MAX_LLM_CALLS = 35
+DEFAULT_MAX_LLM_CALLS = 60
 LLM_PACING_SECONDS = 4.5  # ~13 RPM ceiling for Gemini free tier
 HTTP_TIMEOUT_SECONDS = 20.0
 USER_AGENT = (
@@ -182,6 +182,19 @@ INSTITUTION_SEED_URLS = [
     "https://www.davidson.edu/admission-aid/financial-aid",
     "https://www.fulbright.fi/",
     "https://www.schwarzman.com/scholars/",
+    # Additional need-aware / generous institutions
+    "https://www.williams.edu/admission/financial-aid/",
+    "https://www.swarthmore.edu/financial-aid",
+    "https://www.haverford.edu/financial-aid",
+    "https://www.trinity.edu/admission/financial-aid",
+    "https://www.vanderbilt.edu/financial-aid/",
+    "https://www.colorado.edu/admissions/financial-aid",
+    "https://www.arizona.edu/admissions/cost-and-aid/scholarships",
+    "https://www.wisc.edu/cost/financial-aid/scholarships/",
+    "https://www.umn.edu/admissions/financial-aid/scholarships",
+    "https://www.emory.edu/about/policies/financial-aid/",
+    "https://www.georgetown.edu/tuition-aid/financial-aid/",
+    "https://www.bu.edu/finaid/",
 ]
 
 # Link/text patterns treated as scholarship-ish when crawling official sites
