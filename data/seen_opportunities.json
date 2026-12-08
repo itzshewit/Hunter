@@ -944,6 +944,102 @@
     "https://www.mun.ca/admissions/awards-scholarships": {
       "first_seen": "2026-12-08T09:06:27.136918+00:00",
       "title": "Memorial University of Newfoundland \u2014 awards & scholarships"
+    },
+    "https://www.unr.edu/admissions/financial-aid/scholarships": {
+      "first_seen": "2026-12-08T09:08:52.700819+00:00",
+      "title": "University of Nevada Reno \u2014 scholarships"
+    },
+    "https://www.uoguelph.ca/future-student/financial-aid-awards": {
+      "first_seen": "2026-12-08T09:09:06.608414+00:00",
+      "title": "University of Guelph \u2014 scholarships & awards"
+    },
+    "https://www.tudelft.nl/en/education/scholarships": {
+      "first_seen": "2026-12-08T09:09:14.166848+00:00",
+      "title": "TU Delft \u2014 scholarships & financial aid"
+    },
+    "https://www.lmu.edu/admission/financialaid": {
+      "first_seen": "2026-12-08T09:09:25.802018+00:00",
+      "title": "Loyola Marymount University \u2014 financial aid & scholarships"
+    },
+    "https://www.kaist.ac.kr/en/html/admission/02_02_01.php": {
+      "first_seen": "2026-12-08T09:09:35.371864+00:00",
+      "title": "KAIST \u2014 admissions scholarships"
+    },
+    "https://nyuad.nyu.edu/en/student-life/financial-aid.html": {
+      "first_seen": "2026-12-08T09:09:40.218069+00:00",
+      "title": "NYU Abu Dhabi \u2014 financial aid & scholarships"
+    },
+    "https://www.outreachy.org/": {
+      "first_seen": "2026-12-08T09:09:49.219127+00:00",
+      "title": "Outreachy paid internships"
+    },
+    "https://fellowship.mlh.com/": {
+      "first_seen": "2026-12-08T09:09:54.570335+00:00",
+      "title": "MLH Fellowship"
+    },
+    "https://numfocus.org/small-development-grants": {
+      "first_seen": "2026-12-08T09:10:03.058198+00:00",
+      "title": "NumFOCUS small development grants"
+    },
+    "https://www.schwarzmanscholars.org/": {
+      "first_seen": "2026-12-08T09:10:08.016612+00:00",
+      "title": "Schwarzman Scholars"
+    },
+    "https://www.afterschoolafrica.com/": {
+      "first_seen": "2026-12-08T09:10:18.399756+00:00",
+      "title": "Africa scholarships portal \u2014 AfterSchoolAfrica"
+    },
+    "https://www.iccr.gov.in/": {
+      "first_seen": "2026-12-08T09:10:25.536478+00:00",
+      "title": "ICCR Indian Government Scholarships"
+    },
+    "https://stipendiumhungaricum.hu/": {
+      "first_seen": "2026-12-08T09:10:46.179323+00:00",
+      "title": "Stipendium Hungaricum"
+    },
+    "https://www.csc.edu.cn/": {
+      "first_seen": "2026-12-08T09:10:56.419635+00:00",
+      "title": "Chinese Government Scholarship (CSC)"
+    },
+    "https://yali.state.gov/": {
+      "first_seen": "2026-12-08T09:11:04.564961+00:00",
+      "title": "YALI Mandela Washington Fellowship"
+    },
+    "https://www.mandelawashingtonfellowship.org/": {
+      "first_seen": "2026-12-08T09:11:09.065496+00:00",
+      "title": "Mandela Washington Fellowship"
+    },
+    "https://careers.cern/": {
+      "first_seen": "2026-12-08T09:11:13.840769+00:00",
+      "title": "CERN Engineering & Technical Graduate Programme"
+    },
+    "https://you.ubc.ca/financial-planning/scholarships-awards/international-students": {
+      "first_seen": "2026-12-08T09:11:19.322048+00:00",
+      "title": "UBC International Leader of Tomorrow Award"
+    },
+    "https://www.clarku.edu/admission/financial-aid": {
+      "first_seen": "2026-12-08T09:11:27.613463+00:00",
+      "title": "Clark University Presidential Scholar Program"
+    },
+    "https://www.northcentralcollege.edu/admissions-aid/financial-aid/scholarships": {
+      "first_seen": "2026-12-08T09:11:39.240829+00:00",
+      "title": "North Central College \u2013 International Trustee Scholarship"
+    },
+    "https://www.utoronto.ca/pearson-scholarships": {
+      "first_seen": "2026-12-08T09:11:46.249117+00:00",
+      "title": "University of Toronto \u2013 Lester B. Pearson International Scholarship"
+    },
+    "https://www.american.edu/admissions/international/emerging-global-leader-scholarship.cfm": {
+      "first_seen": "2026-12-08T09:11:52.030678+00:00",
+      "title": "American University \u2013 Emerging Global Leader Scholarship"
+    },
+    "https://you.ubc.ca/financial-planning/scholarships-awards/international-students/ubc-international-scholars-program-awards": {
+      "first_seen": "2026-12-08T09:11:58.194544+00:00",
+      "title": "UBC International Scholars Program (incl. ILTO)"
+    },
+    "https://drexel.edu/admissions/undergraduate/how-to-apply/freshmen/international": {
+      "first_seen": "2026-12-08T09:12:02.381248+00:00",
+      "title": "Drexel University \u2013 Global Scholar Program"
     }
   }
 }
