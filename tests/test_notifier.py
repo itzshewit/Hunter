@@ -1,0 +1,94 @@
+"""Tests for Telegram HTML formatting, escaping, and message chunking."""
+
+import json
+from unittest.mock import AsyncMock, MagicMock
+
+import pytest
+
+from src.models import EvaluatedOpportunity
+from src.notifier import (
+    TelegramNotifier,
+    chunk_message,
+    format_opportunity,
+)
+
+
+def _opp(**over):
+    base = dict(
+        is_relevant=True, category="MSc_Scholarship",
+        title="MSc <CS> & AI", organization="Uni & Co",
+        funding_or_pay="Full tuition + stipend",
+        deadline="2027-01-01",
+        eligibility_summary="Open to Ethiopians & internationals",
+        match_score=90,
+        key_requirements=["BSc CS", "TOEFL 90+"],
+        tailored_pitch_draft="Dear committee, I built Luwa Academy...",
+        direct_url="https://uni.edu/apply?a=1&b=2",
+    )
+    base.update(over)
+    return EvaluatedOpportunity(**base)
+
+
+class TestFormat:
+    def test_escapes_html(self):
+        text = format_opportunity(_opp())
+        assert "&lt;CS&gt;" in text
+        assert "Uni &amp; Co" in text
+        assert "<CS>" not in text
+
+    def test_expandable_draft_for_high_score(self):
+        text = format_opportunity(_opp(match_score=90))
+        assert "blockquote expandable" in text
+        assert "Luwa Academy" in text
+
+    def test_no_draft_below_threshold(self):
+        text = format_opportunity(_opp(match_score=80))
+        assert "blockquote" not in text
+
+    def test_header_tag(self):
+        assert "MSc SCHOLARSHIP | Score: 90/100" in format_opportunity(_opp())
+
+
+class TestChunking:
+    def test_short_message_single_chunk(self):
+        assert chunk_message("hello") == ["hello"]
+
+    def test_long_message_split(self):
+        text = "\n".join(f"line {i} " + "x" * 100 for i in range(100))
+        chunks = chunk_message(text, limit=1000)
+        assert len(chunks) > 1
+        assert all(len(c) <= 1000 for c in chunks)
+        assert "".join(c + "\n" for c in chunks).replace("\n\n", "\n").find("line 0") >= 0
+
+    def test_4096_boundary(self):
+        text = "x" * 5000
+        chunks = chunk_message(text, limit=4000)
+        assert len(chunks) >= 2
+        assert all(len(c) <= 4000 for c in chunks)
+
+
+@pytest.mark.asyncio
+async def test_send_chunks_and_sleeps():
+    notifier = TelegramNotifier(token="t", chat_id="c")
+    assert notifier.enabled
+
+    fake_resp = MagicMock()
+    fake_resp.status_code = 200
+    fake_resp.json = MagicMock(return_value={})
+    client = MagicMock()
+    client.post = AsyncMock(return_value=fake_resp)
+    client.aclose = AsyncMock()
+
+    big = "x" * 9000
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr("src.notifier.asyncio.sleep", AsyncMock())
+        ok = await notifier.send(big, client=client)
+    assert ok
+    assert client.post.await_count >= 3  # 9000/4000 -> 3 chunks
+
+
+@pytest.mark.asyncio
+async def test_send_disabled_noop():
+    notifier = TelegramNotifier(token="", chat_id="")
+    assert not notifier.enabled
+    assert await notifier.send("hi") is False

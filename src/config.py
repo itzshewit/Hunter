@@ -1,0 +1,131 @@
+"""Central configuration: settings, env vars, candidate profile, filters, sources."""
+
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data"
+SEEN_JSON = DATA_DIR / "seen_opportunities.json"
+ARCHIVE_CSV = DATA_DIR / "opportunities_archive.csv"
+
+load_dotenv(BASE_DIR / ".env")
+
+# ---- Environment / secrets ----
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
+ENABLE_PLAYWRIGHT = os.getenv("ENABLE_PLAYWRIGHT", "false").lower() == "true"
+
+# ---- LLM tuning ----
+GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_LITE_MODEL = "gemini-2.5-flash-lite"
+GROQ_MODEL = "llama-3.3-70b-versatile"
+LLM_TEMPERATURE = 0.1
+MAX_ARTICLE_CHARS = 7000
+MATCH_SCORE_CUTOFF = 75
+DRAFT_SCORE_THRESHOLD = 85
+DEFAULT_MAX_LLM_CALLS = 35
+LLM_PACING_SECONDS = 4.5  # ~13 RPM ceiling for Gemini free tier
+HTTP_TIMEOUT_SECONDS = 20.0
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36 OpportunityHunter/1.0"
+)
+
+# ---- Candidate profile (embedded for the LLM system prompt) ----
+CANDIDATE_PROFILE = """
+Name: Shewit Gebrehiwot Gebreegziabher
+Nationality/Location: Ethiopian citizen based in Addis Ababa, Ethiopia.
+Requires visa sponsorship / full international funding for on-campus degrees.
+Eligible for global remote roles and international / Sub-Saharan African scholarships.
+
+Availability: Immediately available for remote internships, trainee roles, and jobs.
+Targeting 2027 and 2028 entry terms for BSc transfer and MSc programs.
+
+Education:
+- Pursuing accelerated B.S. in Computer Science at University of the People
+  (started June 2025, expected graduation August 2027).
+- High school: residential boarding school graduate; scored 653/700 on the
+  Ethiopian Grade 12 National Examination.
+- English: TOEFL iBT 97 (April 2025).
+
+Technical stack & experience:
+- Mobile & frontend: Android app development (Kotlin, Android Studio, Capacitor),
+  React, TypeScript, Vite, offline-first mobile architecture.
+- Backend & cloud: Supabase (PostgreSQL), Firebase Auth, Cloud Firestore,
+  REST APIs, Python, Machine Learning.
+- Founder & CEO of Luwa Academy (2025-present): EdTech startup building
+  offline-first Android learning apps (Luwa Academy, Luwa English) serving
+  Ethiopian students; engineered content pipelines with 8,000+ solved national
+  exam and English questions; managed Google Play Console closed beta testing
+  and production compliance.
+- AI/ML: Machine Learning Intern at Prodigy Infotech (July 2025); AI training,
+  technical evaluation, and data labeling contributor (OpenTrain AI, AfterQuery,
+  A.Team).
+- Training: ALX Africa (AI Career Essentials, Professional Foundations),
+  5 Million Ethiopian Coders (Udacity), Addis Ababa University ISHub Networking.
+
+Honors & leadership:
+- 1st Place, Second Ethiopian Mathematical Olympiad (2024); National Finalist,
+  Mind Plus Maths.
+- Founder of SAT prep YouTube channel (~12,000 subscribers).
+
+High-interest target universities/programs (boost score +10 when matched):
+Berea College, University of Waterloo, Memorial University of Newfoundland,
+University of Nevada Reno, University of Guelph, TU Delft, Loyola Marymount
+University, KAIST, NYU Abu Dhabi, Erasmus Mundus Joint Master Degrees, DAAD,
+Mastercard Foundation Scholars Program, Google Summer of Code (GSoC),
+Outreachy, MLH Fellowship.
+"""
+
+# ---- Deterministic pre-filter ----
+HARD_REJECT_KEYWORDS = [
+    "us citizens only", "u.s. citizens only", "u.s. citizenship required",
+    "us citizenship required", "security clearance", "ts/sci", "top secret",
+    "unpaid", "volunteer", "10+ years", "8+ years", "10+ yrs", "8+ yrs",
+    "staff engineer", "principal engineer", "director of", "vp of",
+    "vice president", "nursing", "accounting", "sales representative",
+]
+
+DOMAIN_KEYWORDS = [
+    "scholarship", "fellowship", "fully funded", "stipend", "master",
+    "undergraduate", "bachelor", "computer science", "software", "android",
+    "kotlin", "react", "typescript", "python", "ai", "machine learning",
+    "intern", "junior", "entry", "trainee", "developer", "engineer", "gsoc",
+    "outreachy", "mobile", "backend", "frontend", "ml ", "data science",
+]
+
+# ---- Source registry ----
+RSS_FEEDS = [
+    # Jobs & internships
+    "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+    "https://remotive.com/api/remote-jobs?category=software-dev&limit=50",
+    "https://jobicy.com/api/v2/remote-jobs?count=50&tag=python",
+    "https://jobicy.com/api/v2/remote-jobs?count=50&tag=android",
+    "https://himalayas.app/jobs/api?limit=50",
+    "https://remoteok.com/api",
+    # Scholarships & fellowships
+    "https://www.scholars4dev.com/feed/",
+    "https://opportunitydesk.org/feed/",
+    "https://www.afterschoolafrica.com/feed/",
+]
+
+GITHUB_RAW_REPOS = [
+    "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+    "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
+    "https://raw.githubusercontent.com/vanshb03/Summer2026-Internships/main/README.md",
+    "https://raw.githubusercontent.com/pittcsc/Summer2026-Internships/main/README.md",
+    "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md",
+]
+
+# Fellowship / scholarship portals scraped for listing links
+PORTAL_URLS = [
+    "https://summerofcode.withgoogle.com/",
+    "https://www.outreachy.org/",
+    "https://www.daad.de/en/studying-in-germany/scholarships/",
+    "https://www.mastersportal.com/scholarships",
+    "https://www.opportunitydesk.org/",
+]

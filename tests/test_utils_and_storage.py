@@ -1,0 +1,95 @@
+"""Tests for URL canonicalization, HTML extraction, and storage dedup."""
+
+import csv
+import json
+from pathlib import Path
+
+import pytest
+
+from src.models import RawOpportunity
+from src.storage import Storage
+from src.utils import canonicalize_url, html_to_text
+
+
+class TestCanonicalizeUrl:
+    @pytest.mark.parametrize("raw,expected", [
+        ("HTTPS://Example.COM/path/?utm_source=x&id=2", "https://example.com/path?id=2"),
+        ("https://example.com/path/", "https://example.com/path"),
+        ("https://example.com/", "https://example.com/"),
+        ("https://example.com/a?b=1&a=2&utm_medium=e", "https://example.com/a?a=2&b=1"),
+        ("https://example.com/p#section", "https://example.com/p"),
+        ("https://example.com:443/x", "https://example.com/x"),
+        ("", ""),
+    ])
+    def test_cases(self, raw, expected):
+        assert canonicalize_url(raw) == expected
+
+    def test_tracking_params_stripped(self):
+        url = "https://site.com/job?utm_campaign=abc&gclid=xyz&keep=1"
+        assert canonicalize_url(url) == "https://site.com/job?keep=1"
+
+    def test_equivalent_urls_dedupe(self):
+        a = canonicalize_url("https://x.com/job/1?utm_source=news")
+        b = canonicalize_url("https://x.com/job/1/")
+        assert a == b
+
+
+class TestHtmlToText:
+    def test_strips_tags_and_scripts(self):
+        html = "<html><script>bad()</script><body><p>Hello <b>World</b></p></body></html>"
+        text = html_to_text(html)
+        assert "Hello" in text and "World" in text
+        assert "bad()" not in text
+
+    def test_drops_nav_footer(self):
+        html = "<nav>Menu</nav><main>Content here</main><footer>Footer</footer>"
+        text = html_to_text(html)
+        assert "Content here" in text
+        assert "Menu" not in text and "Footer" not in text
+
+    def test_max_chars(self):
+        assert len(html_to_text("<p>" + "x" * 100 + "</p>", max_chars=50)) == 50
+
+
+class TestStorage:
+    @pytest.fixture
+    def storage(self, tmp_path):
+        return Storage(seen_path=tmp_path / "seen.json",
+                       csv_path=tmp_path / "archive.csv")
+
+    def test_persistence_roundtrip(self, tmp_path):
+        path = tmp_path / "seen.json"
+        csv_path = tmp_path / "archive.csv"
+        s1 = Storage(seen_path=path, csv_path=csv_path)
+        s1.mark_seen("https://x.com/a?utm_source=y")
+        s2 = Storage(seen_path=path, csv_path=csv_path)
+        assert s2.is_seen("https://x.com/a")
+        data = json.loads(path.read_text())
+        assert data["version"] == 1
+        assert "items" in data
+
+    def test_filter_new(self, storage):
+        items = [
+            RawOpportunity(title="A", url="https://x.com/1"),
+            RawOpportunity(title="B", url="https://x.com/2?utm_source=z"),
+        ]
+        storage.mark_seen("https://x.com/1")
+        new, dupes = storage.filter_new(items)
+        assert len(new) == 1 and new[0].title == "B"
+        assert dupes == 1
+
+    def test_record_match_csv(self, tmp_path):
+        csv_path = tmp_path / "archive.csv"
+        storage = Storage(seen_path=tmp_path / "seen.json", csv_path=csv_path)
+        opp = type("O", (), {
+            "title": "Scholarship", "organization": "Uni",
+            "category": "MSc_Scholarship", "match_score": 90,
+            "funding_or_pay": "Full", "deadline": "2027-01-01",
+            "direct_url": "https://uni.edu/apply",
+        })()
+        storage.record_match(opp)
+        storage.record_match(opp)  # duplicate -> not appended
+        with csv_path.open(newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        assert len(rows) == 1
+        assert rows[0]["title"] == "Scholarship"
