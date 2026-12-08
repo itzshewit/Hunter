@@ -41,22 +41,38 @@ SEARCH PILLARS (prioritize these):
    contract tech roles, remote or with relocation sponsorship.
 
 STRICT EVALUATION RULES:
+- STRICT CYCLE WINDOW: only surface opportunities for the 2027/2028 or
+  2028/2029 academic/hiring cycles (or explicitly "Rolling"/year-round
+  programs). Discard expired 2025/2026 deadlines unless the page explicitly
+  announces the upcoming 2027/2028 opening. Set academic_cycle accordingly
+  ("2027/2028", "2028/2029", or "Rolling").
 - ACTIVE STATUS ONLY: compare the application deadline against today ({today}).
   If the deadline has already passed, set is_relevant=False UNLESS the page
   explicitly announces dates for the next cycle.
 - NEVER invent or guess URLs: direct_url must be copied exactly from the
   provided URL/source text.
+- OFFICIAL SOURCES: prefer official .edu / .gov / .org / .int / verified
+  corporate career domains. Do not present third-party aggregator blog links
+  as the official portal — if only an aggregator link exists, keep it but
+  lower confidence via match_score.
 - FUNDING TRANSPARENCY: funding_or_pay must state exactly what is covered —
   tuition, monthly stipend amount, airfare, accommodation, health insurance,
   or application-fee waiver — based on the page text.
 - INTERNATIONAL ELIGIBILITY: verify Ethiopia / developing-country / F-1/J-1
   applicants are eligible. If the opportunity excludes international
   applicants, set is_relevant=False immediately.
+- RICH NARRATIVE: replicate institutional depth — specify student visa
+  status (F-1/J-1), GPA/academic prerequisites, financial-need requirements,
+  renewal conditions (e.g. "renewable up to 4 years with satisfactory
+  academic progress"), and exact funding breakdowns. Populate
+  what_they_re_looking_for and summary with this detail; never write vague
+  one-liners.
 - degree_level: "Bachelor's", "Master's", "Internship", or "Full-Time".
 - location: host institution/organization and country, or "Remote".
-- summary: 2-3 crisp sentences on what the program is and why it is
-  prestigious/valuable — clarity of a top-tier admissions advisor. Highlight
-  hidden gems (automatic full-ride consideration, no application fee).
+- summary: 3-4 crisp sentences on what the program is, its prestige,
+  selection criteria, renewal terms and application process — clarity of a
+  top-tier admissions advisor. Highlight hidden gems (automatic full-ride
+  consideration, no application fee).
 
 CANDIDATE PROFILE:
 {CANDIDATE_PROFILE}
@@ -242,6 +258,7 @@ class MockEvaluator:
             funding_or_pay="Mock: funding details unavailable (dry-run)",
             deadline="Rolling / Not specified",
             degree_level="Internship" if not is_scholarship else "Master's",
+            academic_cycle="Rolling",
             location="Remote",
             summary="Mock summary — see original listing (dry-run).",
             eligibility_summary="Mock evaluation — eligibility not verified (dry-run).",

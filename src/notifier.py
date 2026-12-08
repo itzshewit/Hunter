@@ -53,6 +53,17 @@ _DEGREE_EMOJI = {
     "Irrelevant": "✨",
 }
 
+_SPEC_CATEGORY = {
+    "BSc_Scholarship": "Bachelor's",
+    "Scholarship": "Bachelor's / Master's",
+    "Financial_Aid": "Scholarship / Funding",
+    "MSc_Scholarship": "Master's",
+    "Paid_Internship": "Internship",
+    "Fellowship_OpenSource": "Internship / Fellowship",
+    "Remote_Job": "Job",
+    "Irrelevant": "Opportunity",
+}
+
 _CATEGORY_LABEL = {
     "BSc_Scholarship": "Bachelor's Scholarship",
     "Scholarship": "Scholarship",
@@ -87,8 +98,10 @@ def format_opportunity(opp) -> str:
     ]
     if opp.location or opp.organization:
         lines.append(f"📍 <b>Host / Location:</b> {_esc(opp.location or host)}")
-    if opp.degree_level:
-        lines.append(f"🎓 <b>Degree / Role Level:</b> {_esc(opp.degree_level)}")
+    cat = opp.degree_level or _SPEC_CATEGORY.get(opp.category, label)
+    lines.append(f"🎓 <b>Category:</b> {_esc(cat)}")
+    if opp.academic_cycle:
+        lines.append(f"📅 <b>Academic / Hiring Cycle:</b> {_esc(opp.academic_cycle)}")
     benefits = _bullets(opp.funding_or_pay)
     if benefits:
         lines.append("💰 <b>Funding & Benefits:</b>")
@@ -100,11 +113,11 @@ def format_opportunity(opp) -> str:
     if opp.what_they_re_looking_for:
         elig_parts.append("Looking for: " + opp.what_they_re_looking_for)
     if elig_parts:
-        lines.append("✅ <b>Key Eligibility:</b> " + _esc(" ".join(elig_parts)))
+        lines.append("✅ <b>Eligibility:</b> " + _esc(" ".join(elig_parts)))
     if opp.deadline:
-        lines.append(f"⏰ <b>Deadline:</b> {_esc(opp.deadline)}")
+        lines.append(f"⏰ <b>Application Window / Deadline:</b> {_esc(opp.deadline)}")
     if opp.summary:
-        lines += ["", f"📝 <b>Summary:</b> {_esc(opp.summary)}"]
+        lines += ["", f"📝 <b>Detailed Overview:</b> {_esc(opp.summary)}"]
     reqs = [r for r in (opp.key_requirements or []) if r]
     if reqs:
         lines += ["", "<b>Requirements:</b>"]
@@ -112,7 +125,7 @@ def format_opportunity(opp) -> str:
             lines.append(f"• {_esc(req)}")
     lines += [
         "",
-        f"🔗 <b>Official Link:</b> <a href=\"{_esc(opp.direct_url)}\">{_esc(opp.direct_url)}</a>",
+        f"🔗 <b>Official Portal:</b> <a href=\"{_esc(opp.direct_url)}\">{_esc(opp.direct_url)}</a>",
     ]
     if opp.match_score >= 85 and opp.tailored_pitch_draft:
         lines += [

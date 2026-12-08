@@ -60,13 +60,16 @@ class TestFormat:
     def test_new_template_fields(self):
         text = format_opportunity(_opp(
             degree_level="Master's", location="TU Delft, Netherlands",
+            academic_cycle="2027/2028",
             summary="Prestigious EU-funded consortium award."))
         assert "Host / Location:" in text
-        assert "Degree / Role Level:" in text
+        assert "Category:" in text
+        assert "Academic / Hiring Cycle:" in text
+        assert "2027/2028" in text
         assert "Funding & Benefits:" in text
-        assert "Deadline:" in text
-        assert "Summary:" in text
-        assert "Official Link:" in text
+        assert "Application Window / Deadline:" in text
+        assert "Detailed Overview:" in text
+        assert "Official Portal:" in text
 
     def test_funding_bullets_split(self):
         text = format_opportunity(_opp(

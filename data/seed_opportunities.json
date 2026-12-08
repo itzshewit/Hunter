@@ -280,5 +280,131 @@
     "organization": "African Development Bank",
     "url": "https://www.afdb.org/en/careers",
     "hint": "job entry level graduate trainee africa"
+  },
+  {
+    "title": "North Central College – International Trustee Scholarship",
+    "organization": "North Central College",
+    "url": "https://www.northcentralcollege.edu/admissions-aid/financial-aid/scholarships",
+    "hint": "BSc scholarship F-1 international merit need renewable 4 years"
+  },
+  {
+    "title": "University of Toronto – Lester B. Pearson International Scholarship",
+    "organization": "University of Toronto",
+    "url": "https://www.utoronto.ca/pearson-scholarships/",
+    "hint": "BSc scholarship fully funded international nomination"
+  },
+  {
+    "title": "American University – Emerging Global Leader Scholarship",
+    "organization": "American University",
+    "url": "https://www.american.edu/admissions/international/emerging-global-leader-scholarship.cfm",
+    "hint": "BSc scholarship F-1 international full tuition room board civic"
+  },
+  {
+    "title": "UBC International Scholars Program (incl. ILTO)",
+    "organization": "University of British Columbia",
+    "url": "https://you.ubc.ca/financial-planning/scholarships-awards/international-students/ubc-international-scholars-program-awards/",
+    "hint": "BSc scholarship need merit full ride international"
+  },
+  {
+    "title": "Drexel University – Global Scholar Program",
+    "organization": "Drexel University",
+    "url": "https://drexel.edu/admissions/undergraduate/how-to-apply/freshmen/international/",
+    "hint": "BSc scholarship full tuition international freshman"
+  },
+  {
+    "title": "Clark University – Presidential Scholarship",
+    "organization": "Clark University",
+    "url": "https://www.clarku.edu/offices/admissions/financial-aid/scholarships/",
+    "hint": "BSc scholarship full tuition room board international"
+  },
+  {
+    "title": "Swedish Institute Scholarships for Global Professionals (SISGP)",
+    "organization": "Swedish Institute",
+    "url": "https://si.se/en/apply/scholarships/sisgp/",
+    "hint": "MSc scholarship fully funded developing countries stipend"
+  },
+  {
+    "title": "Australia Awards Scholarships",
+    "organization": "DFAT Australia",
+    "url": "https://www.australiaawards.gov.au/",
+    "hint": "MSc scholarship fully funded Africa long term"
+  },
+  {
+    "title": "Helmut-Schmidt-Programme (DAAD)",
+    "organization": "DAAD",
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/helmut-schmidt-programme/",
+    "hint": "MSc scholarship public policy developing countries stipend"
+  },
+  {
+    "title": "CERN Summer Student Programme",
+    "organization": "CERN",
+    "url": "https://jobs.web.cern.ch/technical/student",
+    "hint": "paid internship summer research engineering computing"
+  },
+  {
+    "title": "OIST Research Internship Program",
+    "organization": "OIST Japan",
+    "url": "https://www.oist.jp/research/internship-program",
+    "hint": "paid internship STEM research funded airfare housing"
+  },
+  {
+    "title": "DAAD RISE Germany (Research Internships in Science & Engineering)",
+    "organization": "DAAD",
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/risen/",
+    "hint": "paid internship undergraduate research Germany"
+  },
+  {
+    "title": "World Bank Group Internship Program",
+    "organization": "World Bank",
+    "url": "https://www.worldbank.org/en/about/careers/internships",
+    "hint": "paid internship masters phd students"
+  },
+  {
+    "title": "African Union Commission Internship Programme",
+    "organization": "African Union",
+    "url": "https://au.int/en/careers",
+    "hint": "internship multilateral Addis Ababa"
+  },
+  {
+    "title": "UNECA Internship Programme",
+    "organization": "UN Economic Commission for Africa",
+    "url": "https://www.uneca.org/careers",
+    "hint": "internship multilateral Addis Ababa"
+  },
+  {
+    "title": "IAESTE Paid Technical Internships",
+    "organization": "IAESTE",
+    "url": "https://iaeste.org/",
+    "hint": "paid internship engineering exchange 80 countries"
+  },
+  {
+    "title": "African Development Bank Young Professionals Program",
+    "organization": "AfDB",
+    "url": "https://www.afdb.org/en/careers/young-professionals",
+    "hint": "job graduate trainee rotational masters"
+  },
+  {
+    "title": "Google Associate Product Manager (APM) Program",
+    "organization": "Google",
+    "url": "https://www.google.com/about/careers/applications/",
+    "hint": "job entry level rotational visa sponsorship"
+  },
+  {
+    "title": "Microsoft Aspire Experience / Early Career",
+    "organization": "Microsoft",
+    "url": "https://careers.microsoft.com/",
+    "hint": "job entry level rotational visa sponsorship"
+  },
+  {
+    "title": "Amazon Pathways University Hiring",
+    "organization": "Amazon",
+    "url": "https://www.amazon.jobs/en/teams/university",
+    "hint": "job entry level rotational visa sponsorship"
+  },
+  {
+    "title": "Fulbright Program",
+    "organization": "U.S. Department of State",
+    "url": "https://us.fulbrightonline.org/",
+    "hint": "fellowship scholarship international exchange"
   }
 ]

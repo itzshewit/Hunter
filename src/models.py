@@ -44,7 +44,11 @@ class EvaluatedOpportunity(BaseModel):
     )
     degree_level: str = Field(
         default="",
-        description="e.g. 'Bachelor's', 'Master's', ' Internship', 'Full-Time'"
+        description="e.g. 'Bachelor's', 'Master's', 'Internship', 'Full-Time'"
+    )
+    academic_cycle: str = Field(
+        default="",
+        description="Academic/hiring cycle: '2027/2028', '2028/2029', or 'Rolling'."
     )
     location: str = Field(
         default="",

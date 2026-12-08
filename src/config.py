@@ -210,10 +210,14 @@ INSTITUTION_LINK_RE = (
 GITHUB_SEARCH_QUERIES = [
     "scholarships list",
     "fully funded scholarships",
-    "scholarship 2026",
+    "scholarship 2027",
+    "scholarship 2028",
     "master scholarships",
     "internships 2026",
+    "internships 2027",
     "software internships",
     "fellowships list",
     "remote internships",
+    "young professionals program",
+    "government scholarships developing countries",
 ]
