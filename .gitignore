@@ -6,3 +6,5 @@ venv/
 .pytest_cache/
 data/seen_opportunities.json.tmp
 data/*.log
+hunt_bootstrap*.log
+hunt_bootstrap*.err
