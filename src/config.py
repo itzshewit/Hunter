@@ -20,9 +20,17 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 ENABLE_PLAYWRIGHT = os.getenv("ENABLE_PLAYWRIGHT", "false").lower() == "true"
 
 # ---- LLM tuning ----
-GEMINI_MODEL = "gemini-2.5-flash"
-GEMINI_LITE_MODEL = "gemini-2.5-flash-lite"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+# Env-overridable; ordered fallback candidates are tried on 404 (model retired)
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL_FALLBACKS = [
+    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-2.0-flash",
+    "gemini-flash-latest",
+]
+GEMINI_LITE_MODEL = os.getenv("GEMINI_LITE_MODEL", "gemini-2.5-flash-lite")
+GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 LLM_TEMPERATURE = 0.1
 MAX_ARTICLE_CHARS = 7000
 MATCH_SCORE_CUTOFF = 75

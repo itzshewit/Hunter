@@ -9,6 +9,7 @@ from .config import (
     CANDIDATE_PROFILE,
     GEMINI_API_KEY,
     GEMINI_MODEL,
+    GEMINI_MODEL_FALLBACKS,
     GROQ_API_KEY,
     GROQ_MODEL,
     LLM_PACING_SECONDS,
@@ -69,13 +70,7 @@ class LlmEvaluator:
         return self._gemini_client
 
     def _get_groq(self):
-        if self._groq_client is None and self.groq_key:
-            from openai import AsyncOpenAI
-            self._groq_client = AsyncOpenAI(
-                api_key=self.groq_key,
-                base_url="https://api.groq.com/openai/v1",
-            )
-        return self._groq_client
+        return self.groq_key or None  # Groq is called via plain httpx
 
     # ---------- prompt ----------
     @staticmethod
@@ -111,17 +106,16 @@ class LlmEvaluator:
                 else:
                     logger.warning("Gemini call failed: %s", exc)
 
-        # Groq fallback
-        groq = self._get_groq()
-        if groq is not None:
+        # Groq fallback (plain httpx, OpenAI-compatible endpoint)
+        if self.groq_key:
             try:
                 await self.limiter.wait()
-                result = await self._call_groq(groq, prompt)
+                result = await self._call_groq(prompt)
                 return EvaluatedOpportunity.model_validate(result)
             except Exception as exc:
                 logger.error("Groq fallback failed: %s", exc)
 
-        if gemini is None and groq is None:
+        if gemini is None and not self.groq_key:
             logger.error("No LLM API keys configured; cannot evaluate.")
         return None
 
@@ -134,30 +128,51 @@ class LlmEvaluator:
             temperature=LLM_TEMPERATURE,
             system_instruction=SYSTEM_INSTRUCTION,
         )
-        resp = await client.aio.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=prompt,
-            config=config,
-        )
-        text = resp.text
-        return json.loads(text) if isinstance(text, str) else text
-
-    async def _call_groq(self, client, prompt: str) -> dict:
-        # Build a JSON schema hint for Groq (no native structured outputs guarantee)
-        schema_hint = json.dumps(EvaluatedOpportunity.model_json_schema(), indent=0)
-        messages = [
-            {"role": "system", "content": SYSTEM_INSTRUCTION +
-             "\nRespond ONLY with a JSON object matching this schema:\n" + schema_hint},
-            {"role": "user", "content": prompt},
+        candidates = [GEMINI_MODEL] + [
+            m for m in GEMINI_MODEL_FALLBACKS if m != GEMINI_MODEL
         ]
-        resp = await client.chat.completions.create(
-            model=GROQ_MODEL,
-            messages=messages,
-            temperature=LLM_TEMPERATURE,
-            response_format={"type": "json_object"},
-        )
-        content = resp.choices[0].message.content
-        return json.loads(content)
+        last_exc: Exception | None = None
+        for model in candidates:
+            try:
+                resp = await client.aio.models.generate_content(
+                    model=model, contents=prompt, config=config,
+                )
+                text = resp.text
+                return json.loads(text) if isinstance(text, str) else text
+            except Exception as exc:
+                last_exc = exc
+                # Only walk the fallback list on model-not-found; surface
+                # rate limits / auth errors immediately.
+                if "404" in str(exc) or "NOT_FOUND" in str(exc).upper():
+                    logger.warning("Gemini model %s unavailable; trying next", model)
+                    continue
+                raise
+        raise last_exc  # type: ignore[misc]
+
+    async def _call_groq(self, prompt: str) -> dict:
+        """Call Groq's OpenAI-compatible chat completions endpoint via httpx."""
+        import httpx
+
+        schema_hint = json.dumps(EvaluatedOpportunity.model_json_schema(), indent=0)
+        payload = {
+            "model": GROQ_MODEL,
+            "messages": [
+                {"role": "system", "content": SYSTEM_INSTRUCTION +
+                 "\nRespond ONLY with a JSON object matching this schema:\n" + schema_hint},
+                {"role": "user", "content": prompt},
+            ],
+            "temperature": LLM_TEMPERATURE,
+            "response_format": {"type": "json_object"},
+        }
+        async with httpx.AsyncClient(timeout=60.0) as client:
+            resp = await client.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {self.groq_key}"},
+                json=payload,
+            )
+            resp.raise_for_status()
+            data = resp.json()
+        return json.loads(data["choices"][0]["message"]["content"])
 
 
 def _is_rate_limit(exc: Exception) -> bool:

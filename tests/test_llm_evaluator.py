@@ -56,17 +56,12 @@ async def test_gemini_429_falls_back_to_groq():
         side_effect=_RateLimitError("429 quota exceeded"))
     evaluator._gemini_client = fake_gemini
 
-    fake_groq_resp = MagicMock()
-    fake_groq_resp.choices = [MagicMock(
-        message=MagicMock(content=json.dumps(VALID_EVAL)))]
-    fake_groq = MagicMock()
-    fake_groq.chat.completions.create = AsyncMock(return_value=fake_groq_resp)
-    evaluator._groq_client = fake_groq
-
-    result = await evaluator.evaluate(_item())
+    with patch.object(evaluator, "_call_groq",
+                      new=AsyncMock(return_value=VALID_EVAL)) as mock_groq:
+        result = await evaluator.evaluate(_item())
     assert result is not None
     assert result.is_relevant is True
-    fake_groq.chat.completions.create.assert_awaited_once()
+    mock_groq.assert_awaited_once()
 
 
 @pytest.mark.asyncio
