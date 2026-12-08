@@ -251,7 +251,8 @@ class TelegramNotifier:
         self.chat_id = chat_id or _c
         self.enabled = bool(self.token and self.chat_id)
 
-    async def send(self, text: str, client: httpx.AsyncClient | None = None) -> bool:
+    async def send(self, text: str, client: httpx.AsyncClient | None = None,
+                   reply_markup: dict | None = None) -> bool:
         """Send an HTML message, chunking as needed. Returns True if all sent."""
         if not self.enabled:
             logger.warning("Telegram not configured; skipping notification.")
@@ -261,8 +262,11 @@ class TelegramNotifier:
             client = httpx.AsyncClient(timeout=20.0)
         ok = True
         try:
-            for chunk in chunk_message(text):
-                ok_chunk = await self._send_chunk(client, chunk)
+            chunks = chunk_message(text)
+            for i, chunk in enumerate(chunks):
+                # keyboard rides on the last chunk only
+                markup = reply_markup if i == len(chunks) - 1 else None
+                ok_chunk = await self._send_chunk(client, chunk, markup)
                 ok = ok and ok_chunk
                 await asyncio.sleep(1.0)  # respect Telegram rate limits
         finally:
@@ -271,6 +275,7 @@ class TelegramNotifier:
         return ok
 
     async def _send_chunk(self, client: httpx.AsyncClient, text: str,
+                          reply_markup: dict | None = None,
                           retries: int = 3) -> bool:
         url = f"{_API_BASE}/bot{self.token}/sendMessage"
         payload = {
@@ -279,6 +284,8 @@ class TelegramNotifier:
             "parse_mode": "HTML",
             "disable_web_page_preview": True,
         }
+        if reply_markup:
+            payload["reply_markup"] = reply_markup
         for attempt in range(retries):
             try:
                 resp = await client.post(url, json=payload)

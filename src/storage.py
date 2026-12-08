@@ -1,12 +1,13 @@
 """Persistent deduplication & archive storage (JSON + CSV)."""
 
 import csv
+import hashlib
 import json
 import threading
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from .config import ARCHIVE_CSV, SEEN_JSON
+from .config import ARCHIVE_CSV, DISLIKE_SUPPRESS_DAYS, FEEDBACK_JSON, SEEN_JSON
 from .models import EvaluatedOpportunity, RawOpportunity
 from .utils import canonicalize_url
 
@@ -23,11 +24,14 @@ CSV_FIELDS = [
 class Storage:
     """Thread-safe store of seen opportunity URLs and an append-only CSV archive."""
 
-    def __init__(self, seen_path: Path = SEEN_JSON, csv_path: Path = ARCHIVE_CSV):
+    def __init__(self, seen_path: Path = SEEN_JSON, csv_path: Path = ARCHIVE_CSV,
+                 feedback_path: Path = FEEDBACK_JSON):
         self.seen_path = seen_path
         self.csv_path = csv_path
+        self.feedback_path = feedback_path
         self._lock = threading.Lock()
         self._seen: dict[str, dict] = {}
+        self._feedback: dict[str, dict] = {}
         self._load()
 
     def _load(self) -> None:
@@ -40,6 +44,21 @@ class Storage:
                 self._seen = {}
         self.csv_path.parent.mkdir(parents=True, exist_ok=True)
         self._ensure_csv_schema()
+        self._load_feedback()
+
+    def _load_feedback(self) -> None:
+        if self.feedback_path.exists():
+            try:
+                data = json.loads(self.feedback_path.read_text(encoding="utf-8"))
+                self._feedback = data.get("votes", {})
+            except (json.JSONDecodeError, OSError):
+                self._feedback = {}
+
+    def _save_feedback(self) -> None:
+        tmp = self.feedback_path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps({"votes": self._feedback}, indent=2),
+                       encoding="utf-8")
+        tmp.replace(self.feedback_path)
 
     def _ensure_csv_schema(self) -> None:
         """Create or migrate the archive CSV to the current column schema."""
@@ -152,6 +171,42 @@ class Storage:
                     "direct_url": opp.direct_url,
                     "found_at": datetime.now(timezone.utc).isoformat(),
                 })
+
+    # ---------- user feedback (like / dislike) ----------
+    @staticmethod
+    def feedback_key(url: str) -> str:
+        """Short stable key for a canonical URL, used in callback_data."""
+        return hashlib.sha1(canonicalize_url(url).encode()).hexdigest()[:12]
+
+    def record_feedback(self, url: str, vote: str, title: str = "") -> None:
+        """vote: 'like' or 'dislike'. Latest vote wins."""
+        key = self.feedback_key(url)
+        with self._lock:
+            self._feedback[key] = {
+                "url": canonicalize_url(url),
+                "vote": vote,
+                "title": title,
+                "ts": datetime.now(timezone.utc).isoformat(),
+            }
+            self._save_feedback()
+
+    def feedback_for(self, url: str) -> dict | None:
+        return self._feedback.get(self.feedback_key(url))
+
+    def is_disliked(self, url: str) -> bool:
+        """True if the user disliked this URL within the suppression window."""
+        fb = self.feedback_for(url)
+        if not fb or fb.get("vote") != "dislike":
+            return False
+        try:
+            ts = datetime.fromisoformat(fb["ts"])
+        except (KeyError, ValueError):
+            return False
+        return datetime.now(timezone.utc) - ts < timedelta(days=DISLIKE_SUPPRESS_DAYS)
+
+    def is_liked(self, url: str) -> bool:
+        fb = self.feedback_for(url)
+        return bool(fb and fb.get("vote") == "like")
 
     def filter_new(self, items: list[RawOpportunity]) -> tuple[list[RawOpportunity], int]:
         """Return (unseen items, count of duplicates skipped)."""

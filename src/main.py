@@ -113,8 +113,14 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
 
     # ---- 2. Deduplicate against persistent storage ----
     new_items, dupes = storage.filter_new(raw_items)
-    stats.duplicates_skipped = dupes
-    logger.info("After dedup: %d new, %d duplicates", len(new_items), dupes)
+    # Hard suppression: disliked URLs are never re-evaluated or re-shown
+    # for ~6 months (saves LLM quota too).
+    before_fb = len(new_items)
+    new_items = [i for i in new_items if not storage.is_disliked(i.url)]
+    fb_suppressed = before_fb - len(new_items)
+    stats.duplicates_skipped = dupes + fb_suppressed
+    logger.info("After dedup: %d new, %d duplicates, %d disliked-suppressed",
+                len(new_items), dupes, fb_suppressed)
 
     # ---- 3. Deterministic pre-filter (zero tokens) ----
     candidates, rejected = filter_items(new_items)
@@ -146,6 +152,8 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
                 storage.mark_seen(item.url, {"title": item.title})
             if not result.is_relevant or result.match_score < MATCH_SCORE_CUTOFF:
                 continue
+            if storage.is_disliked(result.direct_url):
+                continue
             matched.append(result)
             if not dry_run:
                 storage.record_match(result)
@@ -158,12 +166,22 @@ async def run_hunt(dry_run: bool = False, max_llm_calls: int = DEFAULT_MAX_LLM_C
         _print_dry_run(matched, stats)
     elif matched:
         for opp in matched:
-            await notifier.send(format_opportunity(opp))
+            await notifier.send(
+                format_opportunity(opp),
+                reply_markup=_feedback_keyboard(storage, opp))
         await notifier.send(format_run_summary(stats, matched))
     elif notify_empty:
         await notifier.send(format_run_summary(stats, []))
 
     return stats
+
+
+def _feedback_keyboard(storage: Storage, opp) -> dict:
+    key = storage.feedback_key(opp.direct_url)
+    return {"inline_keyboard": [[
+        {"text": "👍 Like", "callback_data": f"fb:like:{key}"},
+        {"text": "👎 Dislike", "callback_data": f"fb:dislike:{key}"},
+    ]]}
 
 
 def _build_fetchers(source: str | None):

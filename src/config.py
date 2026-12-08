@@ -9,6 +9,8 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 SEEN_JSON = DATA_DIR / "seen_opportunities.json"
 ARCHIVE_CSV = DATA_DIR / "opportunities_archive.csv"
+FEEDBACK_JSON = DATA_DIR / "feedback.json"
+DISLIKE_SUPPRESS_DAYS = 183  # ~6 months
 
 load_dotenv(BASE_DIR / ".env")
 

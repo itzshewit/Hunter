@@ -44,6 +44,14 @@ def _keyboard() -> dict:
     }
 
 
+def _feedback_keyboard(storage: Storage, opp) -> dict:
+    key = storage.feedback_key(opp.direct_url)
+    return {"inline_keyboard": [[
+        {"text": "👍 Like", "callback_data": f"fb:like:{key}"},
+        {"text": "👎 Dislike", "callback_data": f"fb:dislike:{key}"},
+    ]]}
+
+
 def _load_offset() -> int:
     try:
         return int(json.loads(STATE_FILE.read_text(encoding="utf-8")).get("offset", 0))
@@ -78,11 +86,47 @@ async def _send(client: httpx.AsyncClient, chat_id, text: str,
     await _api(client, "sendMessage", **payload)
 
 
+async def _handle_feedback(client: httpx.AsyncClient, cb: dict,
+                           storage: Storage) -> None:
+    """Handle 👍/👎 button presses on individual opportunity cards."""
+    cb_id = cb.get("id")
+    data = cb.get("data", "")
+    chat_id = (cb.get("message") or {}).get("chat", {}).get("id")
+    msg_id = (cb.get("message") or {}).get("message_id")
+    parts = data.split(":")
+    vote, key = parts[1] if len(parts) > 1 else "", parts[2] if len(parts) > 2 else ""
+
+    opp = next(
+        (o for o in storage.load_matches()
+         if storage.feedback_key(o.direct_url) == key),
+        None,
+    )
+    if opp is None:
+        await _api(client, "answerCallbackQuery", callback_query_id=cb_id,
+                   text="Opportunity no longer in the archive.")
+        return
+
+    storage.record_feedback(opp.direct_url, vote, opp.title)
+    if vote == "dislike":
+        note = ("👎 Noted — I won't show you this one again for ~6 months.")
+    else:
+        note = "👍 Noted — I'll prioritize opportunities like this."
+    await _api(client, "answerCallbackQuery", callback_query_id=cb_id,
+               text=note[:200])
+    # strip the buttons from the card so it can't be re-voted accidentally
+    if chat_id and msg_id:
+        await _api(client, "editMessageReplyMarkup", chat_id=chat_id,
+                   message_id=msg_id, reply_markup={"inline_keyboard": []})
+
+
 async def _handle_callback(client: httpx.AsyncClient, cb: dict,
                            storage: Storage) -> None:
     cb_id = cb.get("id")
     data = cb.get("data", "")
     chat_id = (cb.get("message") or {}).get("chat", {}).get("id")
+    if data.startswith("fb:"):
+        await _handle_feedback(client, cb, storage)
+        return
     await _api(client, "answerCallbackQuery", callback_query_id=cb_id,
                text="Fetching matches…")
     if not chat_id or not data.startswith("cat:"):
@@ -92,8 +136,11 @@ async def _handle_callback(client: httpx.AsyncClient, cb: dict,
     parts = data.split(":")
     page = int(parts[2]) if len(parts) > 2 and parts[2].isdigit() else 1
     cats = CATEGORY_GROUPS.get(group, set())
-    matches = [o for o in storage.load_matches() if o.category in cats]
-    matches.sort(key=lambda o: o.match_score, reverse=True)
+    matches = [o for o in storage.load_matches()
+               if o.category in cats and not storage.is_disliked(o.direct_url)]
+    # liked items pinned to the top, then by match score
+    matches.sort(key=lambda o: (storage.is_liked(o.direct_url), o.match_score),
+                 reverse=True)
 
     emoji, label = GROUP_LABELS.get(group, ("✨", "RESULTS"))
     if not matches:
@@ -112,7 +159,8 @@ async def _handle_callback(client: httpx.AsyncClient, cb: dict,
               f"Page {page}/{total_pages} (sorted by match score)")
     await _send(client, chat_id, header)
     for opp in page_items:
-        await _send(client, chat_id, format_opportunity(opp))
+        await _send(client, chat_id, format_opportunity(opp),
+                    reply_markup=_feedback_keyboard(storage, opp))
         await asyncio.sleep(1.0)
 
     nav = []

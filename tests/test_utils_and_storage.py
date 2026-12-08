@@ -119,3 +119,45 @@ class TestStorage:
         assert loaded[0].title == "Trustee Scholarship"
         assert loaded[0].category == "Scholarship"
         assert loaded[0].key_requirements == ["Merit award", "Need"]
+
+
+def test_feedback_dislike_suppression(tmp_path):
+    from src.storage import Storage
+    from src.models import RawOpportunity
+    import json
+    from datetime import datetime, timedelta, timezone
+
+    seen = tmp_path / "seen.json"
+    csv_p = tmp_path / "arch.csv"
+    fb = tmp_path / "feedback.json"
+    st = Storage(seen_path=seen, csv_path=csv_p, feedback_path=fb)
+
+    url = "https://example.edu/scholarship"
+    item = RawOpportunity(title="T", url=url)
+    assert not st.is_disliked(url)
+
+    st.record_feedback(url, "dislike", "T")
+    assert st.is_disliked(url)
+    assert not st.is_liked(url)
+    # disliked items are filtered before evaluation
+    kept = [i for i in [item] if not st.is_disliked(i.url)]
+    assert kept == []
+
+    # like overrides dislike (latest vote wins)
+    st.record_feedback(url, "like", "T")
+    assert st.is_liked(url)
+    assert not st.is_disliked(url)
+
+    # feedback persists across Storage instances
+    st2 = Storage(seen_path=seen, csv_path=csv_p, feedback_path=fb)
+    assert st2.is_liked(url)
+
+    # dislike older than the suppression window expires
+    data = json.loads(fb.read_text())
+    old = (datetime.now(timezone.utc) - timedelta(days=200)).isoformat()
+    for v in data["votes"].values():
+        v["vote"] = "dislike"
+        v["ts"] = old
+    fb.write_text(json.dumps(data))
+    st3 = Storage(seen_path=seen, csv_path=csv_p, feedback_path=fb)
+    assert not st3.is_disliked(url)
