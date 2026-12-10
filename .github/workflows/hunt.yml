@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/seen_opportunities.json data/opportunities_archive.csv data/discovery_state.json
+          git add data/
           if [ -n "$(git status --porcelain data/)" ]; then
             git commit -m "chore: update opportunity hunter data [skip ci]"
             git fetch origin main
