@@ -3384,6 +3384,390 @@
     "https://jobicy.com/jobs/161406-research-engineer-post-training": {
       "first_seen": "2026-12-12T09:20:01.492650+00:00",
       "title": "Research Engineer, Post-Training"
+    },
+    "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance": {
+      "first_seen": "2026-12-13T04:03:42.417730+00:00",
+      "title": "Applied Researcher - Quantitative Finance"
+    },
+    "https://remoteok.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898": {
+      "first_seen": "2026-12-13T04:03:42.421006+00:00",
+      "title": "Fraud Intelligence Analyst, AML"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-81416": {
+      "first_seen": "2026-12-13T04:03:42.423899+00:00",
+      "title": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)"
+    },
+    "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027": {
+      "first_seen": "2026-12-13T04:03:42.426755+00:00",
+      "title": "FCDO Senior Research Fellowships 2027"
+    },
+    "https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1110959?s=gh-internships-2027": {
+      "first_seen": "2026-12-13T04:03:42.429546+00:00",
+      "title": "Analytics Consulting Services Corporate Internship \u2013 Summer 2027 (Undergraduate) @ **CVS Health**"
+    },
+    "http://arxiv.org/abs/2611.25637": {
+      "first_seen": "2026-12-13T04:03:47.698252+00:00",
+      "title": "**Beyond Easy Clients: Difficulty- and Improvement-Aware Aggregation for Federated Reinforcement Learning in Robot Navigation** `RL` <details><summary>Abstract</summary>Federated reinforcement learning enables a fleet of robots to jointly learn a shared navigation policy without exchanging raw experience. In practice, however, the robots rarely operate in the same conditions: an open aisle is far easier to navigate than a cluttered room, and takes less learning to master. Standard federated aggregation rules ignore this. Uniform averaging weights every client...</details> @ 2026-11-19"
+    },
+    "https://scholarships.gov.in/Students": {
+      "first_seen": "2026-12-13T04:03:47.701716+00:00",
+      "title": "scholarships.gov.in @ National scholarships"
+    },
+    "https://ifdesign.com/en/winner-ranking/project/brific/624168": {
+      "first_seen": "2026-12-13T04:03:47.704647+00:00",
+      "title": "BRIFIC"
+    },
+    "https:///blog-posts/2026-05-28-cosmoagent-stem-pedagogical-agent.md": {
+      "first_seen": "2026-12-13T04:03:47.707328+00:00",
+      "title": "A Theory-Guided LLM Pedagogical Agent Supporting Open-Ended STEM+C Learning @ A Theory-Guided LLM Pedagogical Agent Supporting Open-Ended STEM+C Learning"
+    },
+    "https://us.pycon.org/": {
+      "first_seen": "2026-12-13T04:03:47.710168+00:00",
+      "title": "May 12\u201318, 2027 \u26a0\ufe0f @ PyCon US"
+    },
+    "https://explore.jobs.netflix.net/careers/job/790319819644": {
+      "first_seen": "2026-12-13T04:03:52.719592+00:00",
+      "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027 @ \ud83d\udd25 **Netflix**"
+    },
+    "https://zapply.jobs/l/d/netflix-790319819644?s=gh-awesome-ml-internships-2027": {
+      "first_seen": "2026-12-13T04:03:52.723066+00:00",
+      "title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027 @ **Netflix**"
+    },
+    "https://www.outreachy.org/privacy-policy": {
+      "first_seen": "2026-12-13T04:03:52.726029+00:00",
+      "title": "Outreachy privacy policy"
+    },
+    "https://www.up.pt/minder/web": {
+      "first_seen": "2026-12-13T04:03:52.728866+00:00",
+      "title": "Master in Nuclear Decommissioning and Environmental Remediation"
+    },
+    "https://www.remoterocketship.com/best/best-remote-job-boards": {
+      "first_seen": "2026-12-13T04:03:57.233618+00:00",
+      "title": "Best remote job boards, compared"
+    },
+    "https://jobicy.com/jobs/168701-applied-researcher-robotics": {
+      "first_seen": "2026-12-13T04:03:57.237074+00:00",
+      "title": "Applied Researcher - Robotics"
+    },
+    "https://remoteok.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897": {
+      "first_seen": "2026-12-13T04:03:57.240154+00:00",
+      "title": "Fraud Intelligence Analyst, Public Sector"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ewor/space-tech-co-founder-head-of-product-100-remote-bremen-8678": {
+      "first_seen": "2026-12-13T04:03:57.243013+00:00",
+      "title": "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d)"
+    },
+    "http://arxiv.org/abs/2612.16831": {
+      "first_seen": "2026-12-13T04:03:57.245777+00:00",
+      "title": "**Strategic Games and Algorithmic Secrecy** `Dexterous` <details><summary>Abstract</summary>Whether algorithmic transparency enables gaming depends on three conditions: how tightly the decision-making proxies track the target that would ideally determine the outcome, how easily decision subjects can alter those proxies, and whether such strategic alterations lead to mistaken decisions. Industry, government, and some legal scholarship claim that algorithmic decision-making processes...</details> @ 2026-12-10"
+    },
+    "https:///blog-posts/2026-09-29-proactivity-gym-foundations-proactive-agents.md": {
+      "first_seen": "2026-12-13T04:04:03.037418+00:00",
+      "title": "Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym @ Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym"
+    },
+    "https://tapiaconference.cmd-it.org/": {
+      "first_seen": "2026-12-13T04:04:03.041048+00:00",
+      "title": "TBA \u00b7 Usually mid-September (2026: Sep 16\u201318, Atlanta) @ Richard Tapia Celebration of Diversity in Computing \ud83d\udcb0"
+    },
+    "https://amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting": {
+      "first_seen": "2026-12-13T04:04:03.044113+00:00",
+      "title": "Applied Science Intern - Master's Student Science \ud83c\udf93 @ \ud83d\udd25 **Amazon**"
+    },
+    "https://zapply.jobs/l/d/sr-LinkedIn3-744000162628808?s=gh-awesome-ml-internships-2027": {
+      "first_seen": "2026-12-13T04:04:03.047053+00:00",
+      "title": "AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) @ **LinkedIn**"
+    },
+    "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home": {
+      "first_seen": "2026-12-13T04:04:03.049899+00:00",
+      "title": "Funding & Tender opportunity portal"
+    },
+    "https://www.remoterocketship.com/developers": {
+      "first_seen": "2026-12-13T04:04:07.332486+00:00",
+      "title": "API docs"
+    },
+    "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai": {
+      "first_seen": "2026-12-13T04:04:07.336183+00:00",
+      "title": "Applied Researcher - Sovereign AI"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895": {
+      "first_seen": "2026-12-13T04:04:07.339386+00:00",
+      "title": "Senior Partner Manager - Alliances (DACH)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-419974": {
+      "first_seen": "2026-12-13T04:04:07.342359+00:00",
+      "title": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)"
+    },
+    "https:///blog-posts/2026-08-31-insighttoast-proactive-meeting-agent.md": {
+      "first_seen": "2026-12-13T04:04:07.345239+00:00",
+      "title": "InsightToast: Proactive Information Retrieval & Glanceable Visualization in the Side Channel of Data-Rich Meetings @ InsightToast: Proactive Information Retrieval & Glanceable Visualization in the Side Channel of Data-Rich Meetings"
+    },
+    "https://abrcms.org/": {
+      "first_seen": "2026-12-13T04:04:12.448044+00:00",
+      "title": "TBA @ ABRCMS (Annual Biomedical Research Conference for Minoritized Scientists) \ud83d\udcb0"
+    },
+    "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student": {
+      "first_seen": "2026-12-13T04:04:12.451551+00:00",
+      "title": "Data Science Intern @ \u21b3"
+    },
+    "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603312?s=gh-awesome-ml-internships-2027": {
+      "first_seen": "2026-12-13T04:04:12.454607+00:00",
+      "title": "2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA) @ **ICF**"
+    },
+    "https://www.remoterocketship.com/resume-job-matches": {
+      "first_seen": "2026-12-13T04:04:12.457508+00:00",
+      "title": "Find jobs that match your resume"
+    },
+    "https://jobicy.com/jobs/168695-senior-analyst-pricing-and-business-analytics": {
+      "first_seen": "2026-12-13T04:04:12.460428+00:00",
+      "title": "Senior Analyst, Pricing and Business Analytics"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885": {
+      "first_seen": "2026-12-13T04:04:17.854166+00:00",
+      "title": "Senior Mechanical Engineer - US Remote"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-chemnitz-25638": {
+      "first_seen": "2026-12-13T04:04:17.857818+00:00",
+      "title": "Industry 4.0 Co-Founder / Head of Engineering (100 % remote) (m/f/d)"
+    },
+    "https:///blog-posts/2026-09-01-proactive-thought-partners-writing.md": {
+      "first_seen": "2026-12-13T04:04:17.863013+00:00",
+      "title": "Designing Proactive Thought Partners for Writing @ Designing Proactive Thought Partners for Writing"
+    },
+    "https://alpfa.org/event-convention": {
+      "first_seen": "2026-12-13T04:04:17.866133+00:00",
+      "title": "TBA @ ALPFA Convention"
+    },
+    "https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics": {
+      "first_seen": "2026-12-13T04:04:17.869136+00:00",
+      "title": "Frontier AI & Robotics Intern - Undergraduate @ \u21b3"
+    },
+    "https://zapply.jobs/l/d/workday-capitalone-capital-one-R249109?s=gh-awesome-ml-internships-2027": {
+      "first_seen": "2026-12-13T04:04:22.479309+00:00",
+      "title": "Current Master's, AI Engineering Internship Program - Summer 2027 @ **Capital One**"
+    },
+    "https://jobicy.com/jobs/168692-senior-customer-success-engineer-4": {
+      "first_seen": "2026-12-13T04:04:22.483051+00:00",
+      "title": "Senior Customer Success Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880": {
+      "first_seen": "2026-12-13T04:04:22.486405+00:00",
+      "title": "Senior Software Engineer (Backend, C#/.NET)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ewor/industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-179200": {
+      "first_seen": "2026-12-13T04:04:22.489569+00:00",
+      "title": "Industrial Tech Co-Founder / Head of Engineering (100 % remote) (m/f/d)"
+    },
+    "https:///blog-posts/2026-07-02-orchestrxr-human-agent-xr-study-authoring.md": {
+      "first_seen": "2026-12-13T04:04:22.492589+00:00",
+      "title": "OrchestrXR: A Multi-Agent System for Idea-to-Prototype XR Study Authoring @ OrchestrXR: A Multi-Agent System for Idea-to-Prototype XR Study Authoring"
+    },
+    "https://www.pinterestcareers.com/jobs?gh_jid=8138097": {
+      "first_seen": "2026-12-13T04:04:27.282552+00:00",
+      "title": "Master's Data Science Internship 2027 (USA) @ \u2b50 **Pinterest**"
+    },
+    "https://zapply.jobs/l/d/greenhouse-riotgames-8356771?s=gh-awesome-ml-internships-2027": {
+      "first_seen": "2026-12-13T04:04:27.286117+00:00",
+      "title": "Machine Learning Engineering Intern (Masters/PhD) - Summer 2027 @ **Riot Games**"
+    },
+    "https://jobicy.com/jobs/168642-applied-scientist-4": {
+      "first_seen": "2026-12-13T04:04:27.289407+00:00",
+      "title": "Applied Scientist"
+    },
+    "https://remoteok.com/remote-jobs/remote-account-manager-m-files-1138878": {
+      "first_seen": "2026-12-13T04:04:27.292307+00:00",
+      "title": "Account Manager"
+    },
+    "https://www.arbeitnow.com/jobs/companies/databricks/manager-forward-deployed-engineering-munich-243811": {
+      "first_seen": "2026-12-13T04:04:27.295194+00:00",
+      "title": "Manager, Forward Deployed Engineering"
+    },
+    "https://www.amazon.jobs/en/teams/university": {
+      "first_seen": "2026-12-13T04:04:32.242113+00:00",
+      "title": "Amazon Pathways University Hiring"
+    },
+    "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3": {
+      "first_seen": "2026-12-13T04:04:32.245761+00:00",
+      "title": "Engineering Manager/Network Team Lead"
+    },
+    "https://remoteok.com/remote-jobs/remote-sr-revenue-management-services-advisor-model-n-1138889": {
+      "first_seen": "2026-12-13T04:04:32.249138+00:00",
+      "title": "Sr. Revenue Management Services Advisor"
+    },
+    "https://www.arbeitnow.com/jobs/companies/aircallioinc/support-ai-automations-specialist-142644": {
+      "first_seen": "2026-12-13T04:04:32.255253+00:00",
+      "title": "Support AI Automations Specialist"
+    },
+    "https://go.vansh.nyc/1YR?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-13T04:04:32.258775+00:00",
+      "title": "Software Engineer Intern \ud83d\udec2 @ DocuSign"
+    },
+    "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263952?s=gh-internships-2027": {
+      "first_seen": "2026-12-13T04:04:37.645462+00:00",
+      "title": "2027 Intern Software Engineer @ **Northrop Grumman**"
+    },
+    "http://arxiv.org/abs/2612.09231": {
+      "first_seen": "2026-12-13T04:04:37.649322+00:00",
+      "title": "**OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling** <details><summary>Abstract</summary>The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiMM, an any-to-any foundation model trained on diverse 3D...</details> @ \ud83d\udd251"
+    },
+    "https://onlineservices.proteantech.in/paam/endUserRegisterContact.html": {
+      "first_seen": "2026-12-13T04:04:37.652491+00:00",
+      "title": "onlineservices.proteantech.in @ First PAN \u00b7 Form 93"
+    },
+    "https://codebody.com.tr/": {
+      "first_seen": "2026-12-13T04:04:37.655446+00:00",
+      "title": "AI-powered SaaS for wellness centers: posture analysis (MediaPipe, YOLO, SAM), voice notes \u2192 session summaries (Whisper), an MCP-backed assistant. I architected and built it end to end. @ CodeBody"
+    },
+    "https:///blog-posts/2026-10-14-taskvm-task-state-governance-gui-agents.md": {
+      "first_seen": "2026-12-13T04:04:37.658529+00:00",
+      "title": "Task-State Governance: A Virtual Machine for Verifiable and Recoverable GUI Agent Execution @ Task-State Governance: A Virtual Machine for Verifiable and Recoverable GUI Agent Execution"
+    },
+    "https://github.com/littlestar030/gomoku-game": {
+      "first_seen": "2026-12-13T04:04:42.404264+00:00",
+      "title": "JavaScript \u4e94\u5b50\u68cb / JavaScript Gomoku game @ gomoku-game"
+    },
+    "https://shpe.org/": {
+      "first_seen": "2026-12-13T04:04:42.408024+00:00",
+      "title": "Oct 27\u201330, 2027 @ SHPE National Convention"
+    },
+    "https://www.drivenc.gov/developers/doc": {
+      "first_seen": "2026-12-13T04:04:42.411352+00:00",
+      "title": "Optional, free DriveNC developer key; powers NCDOT Incidents @ DRIVENCAPIKEY"
+    },
+    "https://github.com/speedyapply/JobSpy": {
+      "first_seen": "2026-12-13T04:04:42.414325+00:00",
+      "title": "JobSpy @ Indeed Canada"
+    },
+    "https://www.metacareers.com/jobs/1129574636745960": {
+      "first_seen": "2026-12-13T04:04:42.417253+00:00",
+      "title": "Research Scientist Intern - Machine Perception for Input and Interaction @ \ud83d\udd25 **Meta**"
+    },
+    "https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29455?s=gh-awesome-ml-internships-2027": {
+      "first_seen": "2026-12-13T04:04:47.309039+00:00",
+      "title": "Audio Machine Learning Research Intern   Summer 2027 @ **Bose**"
+    },
+    "https://www.remoterocketship.com/search-jobs-by-tech-stack": {
+      "first_seen": "2026-12-13T04:04:47.312698+00:00",
+      "title": "Search jobs by tech stack"
+    },
+    "https://canonical.com/careers/all": {
+      "first_seen": "2026-12-13T04:04:47.315929+00:00",
+      "title": "Canonical remote internships & junior roles"
+    },
+    "https://jobicy.com/jobs/168641-solutions-engineer-australia": {
+      "first_seen": "2026-12-13T04:04:47.320965+00:00",
+      "title": "Solutions Engineer - Australia"
+    },
+    "https://remoteok.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882": {
+      "first_seen": "2026-12-13T04:04:52.598179+00:00",
+      "title": "Advertising Content Intern"
+    },
+    "https://www.arbeitnow.com/jobs/companies/aircallioinc/support-ai-automations-engineer-390695": {
+      "first_seen": "2026-12-13T04:04:52.601909+00:00",
+      "title": "Support AI Automations Engineer"
+    },
+    "https://go.vansh.nyc/1YV?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-13T04:04:52.605339+00:00",
+      "title": "IT Intern @ Venerable"
+    },
+    "https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19298?s=gh-internships-2027": {
+      "first_seen": "2026-12-13T04:04:52.608556+00:00",
+      "title": "Co-op, Supplier Quality Engineering @ **Insulet Corporation**"
+    },
+    "http://arxiv.org/abs/2612.17284": {
+      "first_seen": "2026-12-13T04:04:52.611613+00:00",
+      "title": "**Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead** <details><summary>Abstract</summary>Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS...</details> @ \ud83d\udd254"
+    },
+    "https://onlineservices.proteantech.in/paam/ReprintEPan.html": {
+      "first_seen": "2026-12-13T04:04:58.531744+00:00",
+      "title": "onlineservices.proteantech.in @ PAN reprint"
+    },
+    "https://gonuya.com/": {
+      "first_seen": "2026-12-13T04:04:58.535744+00:00",
+      "title": "One multi-tenant core powering seven brands (burself.co, mirrorme.today, submind.me\u2026): versioned scoring engine, PostgreSQL RLS, authorization-first AI chat and a real-time voice AI coach. Lead engineer. @ NUYA"
+    },
+    "https:///blog-posts/2026-10-23-large-scale-github-copilot-trajectories.md": {
+      "first_seen": "2026-12-13T04:04:58.540816+00:00",
+      "title": "Large-Scale Study of GitHub Copilot Trajectories @ Large-Scale Study of GitHub Copilot Trajectories"
+    },
+    "https://github.com/littlestar030/hermes-agent": {
+      "first_seen": "2026-12-13T04:04:58.543975+00:00",
+      "title": "\u4e2a\u4eba Agent \u6846\u67b6 / Personal agent framework @ hermes-agent"
+    },
+    "https://swe.org/": {
+      "first_seen": "2026-12-13T04:04:58.547299+00:00",
+      "title": "Nov 4\u20136, 2027 @ SWE WE27 Annual Conference"
+    },
+    "https://jobicy.com/jobs/168664-senior-manager-subscription-analytics": {
+      "first_seen": "2026-12-13T04:05:03.511896+00:00",
+      "title": "Senior Manager, Subscription Analytics"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891": {
+      "first_seen": "2026-12-13T04:05:03.515615+00:00",
+      "title": "Senior Product Marketing Manager, Retail"
+    },
+    "https://www.arbeitnow.com/jobs/companies/catapult-sports/senior-devops-engineer-cologne-198214": {
+      "first_seen": "2026-12-13T04:05:03.519133+00:00",
+      "title": "Senior DevOps Engineer"
+    },
+    "https://github.com/tolgabuyuktanir/concrete-fhe-toolkit": {
+      "first_seen": "2026-12-13T04:05:03.522211+00:00",
+      "title": "concrete-fhe-toolkit"
+    },
+    "https://jobicy.com/jobs/168661-senior-manager-product-analytics-growth": {
+      "first_seen": "2026-12-13T04:05:08.225479+00:00",
+      "title": "Senior Manager, Product Analytics (Growth)"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890": {
+      "first_seen": "2026-12-13T04:05:08.231973+00:00",
+      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment"
+    },
+    "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-it-engineer-mdm-tech-berlin-berlin-193992": {
+      "first_seen": "2026-12-13T04:05:08.235474+00:00",
+      "title": "Senior IT Engineer, MDM Tech (f/m/x)"
+    },
+    "https://tezara.org/theses/933290": {
+      "first_seen": "2026-12-13T04:05:08.238737+00:00",
+      "title": "record"
+    },
+    "https://jobicy.com/jobs/168612-ml-ai-engineer": {
+      "first_seen": "2026-12-13T04:05:11.722520+00:00",
+      "title": "ML / AI Engineer"
+    },
+    "https://jobicy.com/jobs/152828-senior-growth-marketing-manager-subscriptions": {
+      "first_seen": "2026-12-13T04:05:11.726429+00:00",
+      "title": "Senior Growth Marketing Manager (Subscriptions)"
+    },
+    "https://remoteok.com/remote-jobs/remote-project-manager-commercialization-lyra-health-1138887": {
+      "first_seen": "2026-12-13T04:05:11.729999+00:00",
+      "title": "Project Manager, Commercialization"
+    },
+    "https://www.arbeitnow.com/jobs/companies/skdse/senior-systems-integration-engineer-all-genders-11408": {
+      "first_seen": "2026-12-13T04:05:11.733224+00:00",
+      "title": "Senior Systems Integration Engineer (All Genders)"
+    },
+    "https://link.springer.com/chapter/10.1007/978-3-031-10545-6_6": {
+      "first_seen": "2026-12-13T04:05:11.736377+00:00",
+      "title": "ICCSA, Springer LNCS"
+    },
+    "https://jobicy.com/jobs/168609-gcp-data-engineer-freelance": {
+      "first_seen": "2026-12-13T04:05:16.846056+00:00",
+      "title": "GCP Data Engineer - freelance"
+    },
+    "https://remoteok.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886": {
+      "first_seen": "2026-12-13T04:05:16.850076+00:00",
+      "title": "Member Support Specialist"
+    },
+    "https://www.arbeitnow.com/jobs/companies/skdse/senior-full-stack-engineer-agentic-command-and-control-all-genders-berlin-munich-bavaria-40978": {
+      "first_seen": "2026-12-13T04:05:16.853657+00:00",
+      "title": "Senior Full Stack Engineer - Agentic Command and Control (All genders)"
+    },
+    "https://jobicy.com/jobs/168608-gcp-data-engineer": {
+      "first_seen": "2026-12-13T04:05:16.857119+00:00",
+      "title": "GCP Data Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-revenue-operations-analyst-qad-inc-1138879": {
+      "first_seen": "2026-12-13T04:05:16.860418+00:00",
+      "title": "Revenue Operations Analyst"
     }
   }
 }
