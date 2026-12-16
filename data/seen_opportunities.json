@@ -5288,6 +5288,386 @@
     "https://www.arbeitnow.com/jobs/companies/stadtritter-gmbh/storungstechniker-technischer-support-potsdam-295545": {
       "first_seen": "2026-12-16T08:33:57.789926+00:00",
       "title": "St\u00f6rungstechniker / Technischer Support (m/w/d)"
+    },
+    "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing": {
+      "first_seen": "2026-12-16T20:55:34.643604+00:00",
+      "title": "Lithic: Senior Software Engineer, Issuing"
+    },
+    "https://jobicy.com/jobs/169478-full-stack-engineer-poland": {
+      "first_seen": "2026-12-16T20:55:34.649362+00:00",
+      "title": "Full-Stack Engineer - Poland"
+    },
+    "https://remoteok.com/remote-jobs/remote-system-technologist-motorola-solutions-1139004": {
+      "first_seen": "2026-12-16T20:55:34.653570+00:00",
+      "title": "System Technologist"
+    },
+    "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-global-product-ops-excellence-all-genders-berlin-berlin-31253": {
+      "first_seen": "2026-12-16T20:55:34.657716+00:00",
+      "title": "Senior Manager - Global Product Ops Excellence (all genders)"
+    },
+    "https://zapply.jobs/l/d/workday-blueorigin-blueorigin-R76990?s=gh-internships-2027": {
+      "first_seen": "2026-12-16T20:55:34.661861+00:00",
+      "title": "Summer 2027 Supply Chain Intern - Undergraduate @ **Blue Origin**"
+    },
+    "http://arxiv.org/abs/2612.22573": {
+      "first_seen": "2026-12-16T20:56:16.069508+00:00",
+      "title": "**360\u00b0-JEPA: Latent Prediction Is All You Need `Manipulation`** <details><summary>Abstract</summary>Can plain pretrained visual encoders master $360^\\circ$ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, $360^\\circ$-JEPA adapts unmodified...</details> @ \ud83d\udd2527"
+    },
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaHJscmdjd2c0RjZJeWRqSTlsbUZsbkRWV2hReERjUG5zYTZwREo1ZFdLZTh3TEpQbTFNM2VVN3ZkUzJiYmxVTTJtNmlTVWlzdkdrRlNBN2hoMGh4VU5xVXRkSV9yTDMxdkFPcUlOZy1oYlhjZUVkazRhWF80UHFxeE5yMVgtQ0lMcDJmbWJIa19ESy0wRjVrNA?oc=5": {
+      "first_seen": "2026-12-16T20:56:16.074657+00:00",
+      "title": "Netherlands Varsity Scholarship Opportunities for African Students @ 90"
+    },
+    "https://m.facebook.com/hartfordcourant/posts/pfbid029rX7SGrJ6eS9dxfCQkf4EtwpNsjRmAB2FGuHgaezwJ5jsj7ALnT9QH4fAcek9JNVl": {
+      "first_seen": "2026-12-16T20:56:16.079110+00:00",
+      "title": "A Southbury native has won one of the most prestigious awards in golf literature\u2013 the USGA\u2019s Herbert Warren Wind Award, for his biography of Arnold Palmer."
+    },
+    "https://northcarolinamusichalloffame.org/inductee-item/george-clinton": {
+      "first_seen": "2026-12-16T20:56:16.083290+00:00",
+      "title": "The Godfather of Funk, born in Kannapolis (Brad, Dec. 14, 2026): his Kannapolis story (born on Lowe Avenue in New Town, his father in Cannon Mills' opening room, the Mothership stalling at the Charlotte Coliseum in 1977), his Aug. 11, 2023 visit to G.W. Carver Elementary (Kannapolis City Schools' photos), the NC Music Hall of Fame here in Kannapolis (its 2009 class, with Coltrane, Nina Simone, Monk and James Taylor, and its 2026 Eddie Ray Lifetime Achievement Award; free admission), seven classics with Apple's 30-second previews (two from soundtracks, since One Nation Under a Groove and Uncle Jam Wants You aren't on Apple Music), his newest releases under George Clinton, Parliament or Funkadelic, the Mothership at the Smithsonian's African American history museum, his honors, his NPR Music Tiny Desk Concert (2018, featured) and Parliament Funkadelic live videos, and his shows. Timely on his birthday (July 22), a new release, or a show. Sources: NC Music Hall of Fame and its 2009 class and 2026 announcement, Kannapolis City Schools on Facebook, Oxford American: \"Can We Get to That\", UNC Libraries, NC Miscellany, Rock & Roll Hall of Fame, Smithsonian NMAAHC: The Mothership (its open-access record), Wikipedia), Jam Cruise, his YouTube channel, NPR Music Tiny Desk, Apple Music @ George Clinton (Entertainment: Hometown Music)"
+    },
+    "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland": {
+      "first_seen": "2026-12-16T20:56:28.092985+00:00",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland"
+    },
+    "https://remoteok.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994": {
+      "first_seen": "2026-12-16T20:56:28.098344+00:00",
+      "title": "Talent Acquisition Consultant"
+    },
+    "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-associate-influencer-marketing-factor-us-all-genders-berlin-berlin-367555": {
+      "first_seen": "2026-12-16T20:56:28.102676+00:00",
+      "title": "Senior Associate, Influencer Marketing (Factor US) (all genders)"
+    },
+    "https://zapply.jobs/l/d/workday-nrel-nlr-R14704?s=gh-internships-2027": {
+      "first_seen": "2026-12-16T20:56:28.106828+00:00",
+      "title": "Undergraduate/graduate Intern @ **NREL**"
+    },
+    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTGRONVlUOE9yMDRwNHNKSEFyVTNQaFJCa0hXOEZ5WjNhM1ZfODhZc0g1d3AtOFZvYkQ5T1dVWDMtbktTRU0zRlRpVHpTVjFudXE3LUxWS0JKMmh0ZG1EMGlXR0w5cjd3Q295RmVUZENQSEVrXzZibUctM25ILW5NbGJIRWQtZ3htZ0kyVkRGNjJQRFdSV1pTNVJYX3FBMWF3YUxtczBNZ1RuRUF5dnRMbERmSXRyTjlqTjdIVkRXVUdGcmIzRzRwQjBDZHp0QnRqNDluQzZhMkdQRXQ3T3ZfZTdGSQ?oc=5": {
+      "first_seen": "2026-12-16T20:56:42.615542+00:00",
+      "title": "IsDB Scholarship Program for Undergraduate @ 95"
+    },
+    "https://x.com/hartfordcourant/status/2132954045731962954": {
+      "first_seen": "2026-12-16T20:56:42.623690+00:00",
+      "title": "A Southbury native has won one of the most prestigious awards in golf literature\u2013 the USGA\u2019s Herbert Warren Wind Award, for his biography of Arnold Palmer."
+    },
+    "https://northcarolinamusichalloffame.org/2026-inductees-announced": {
+      "first_seen": "2026-12-16T20:56:42.627941+00:00",
+      "title": "North Carolina Music Hall of Fame @ NC Music Hall of Fame: 2026 Inductees Announced (June 18, 2026)"
+    },
+    "https://careers.amd.com/jobs/93645\">View": {
+      "first_seen": "2026-12-16T20:56:42.632065+00:00",
+      "title": "2027 Masters Thermal Engineering Intern/Co-Op @ AMD"
+    },
+    "https://jobicy.com/jobs/169442-senior-engineering-manager-infrastructure": {
+      "first_seen": "2026-12-16T20:56:42.636263+00:00",
+      "title": "Senior Engineering Manager (Infrastructure)"
+    },
+    "https://remoteok.com/remote-jobs/remote-principal-sales-compensation-consultant-guidewire-1138957": {
+      "first_seen": "2026-12-16T20:57:18.868885+00:00",
+      "title": "Principal Sales Compensation Consultant"
+    },
+    "https://www.arbeitnow.com/jobs/companies/sosafe/head-of-customer-marketing-cologne-473688": {
+      "first_seen": "2026-12-16T20:57:18.874117+00:00",
+      "title": "Head of Customer Marketing"
+    },
+    "https://zapply.jobs/l/d/sr-llnl-3743990017471976?s=gh-internships-2027": {
+      "first_seen": "2026-12-16T20:57:18.878521+00:00",
+      "title": "Extreme Light, Matter, and Fusion Undergraduate Intern - Summer 2027 @ **LLNL**"
+    },
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYjFpRV9FMFVhemxSZE90R29UVWNYNXZMWno0aU0zd3FVa280a3JGVTlwY0w0VVJkeGk1QkM0djBNcnZGN2VLdlJpV1prMDhBSnBRUF9qRkVfcDlYTlJGWGJ2ZVNkS1RZM1VSUWlyVUZwWE55cFE2VG8xMzRZNU9JU0NIWW5SemFfTkE4UFVTTm9xVm1qX3BVQXNoc05ST1QwbWtKNHRoaTJlQ0lTNGR1YXZhUnliSE00T2lQWWVSMDhIN3k5T0ZEbFpPLTk?oc=5": {
+      "first_seen": "2026-12-16T20:57:18.882776+00:00",
+      "title": "University of Bristol Think Big Scholarships 2027 @ 88"
+    },
+    "https://x.com/hartfordcourant/status/2132944821748695216": {
+      "first_seen": "2026-12-16T20:57:18.887062+00:00",
+      "title": "NextGen America, the climate nonprofit founded by former California gubernatorial candidate Tom Steyer, is shutting down at the end of the year due to a lack of funding. Steyer, a billionaire\u2026"
+    },
+    "https://remoteok.com/remote-jobs/remote-account-executive-midmarket-vast-zoom-1138956": {
+      "first_seen": "2026-12-16T20:58:03.300208+00:00",
+      "title": "Account Executive - Midmarket VAST"
+    },
+    "https://www.arbeitnow.com/jobs/companies/sosafe/team-lead-sales-development-sdr-dach-cologne-222158": {
+      "first_seen": "2026-12-16T20:58:03.305568+00:00",
+      "title": "Team Lead Sales Development (SDR) DACH"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZFczNDlDS0tVX1dkd2hjWFRjX183Y0taa3lyR0pDUERvbHZBeFM3a29UWDM3RnNuWlhQWldLMVA1NHdBZllLc2U2dmdBeDNCeHhXR3NTVGc1VmZWd1RISWdUaUFLMlpFMVdyWEVlVklFZS1VaklPY3dMUGtnVG56aXlSOC1JVFZjNGxYU3Y0NTdLWGs2bUI4Snp6TE91RHdqOVB1MkxJMGdYdjlBSDR4NtIBtgFBVV95cUxQYzJOc3kwd0NzYml6dmdjXzlmbnIzQVZWcWdycjBsWWphSndxSU9ubm51Z1lORWU1ejVzUE9KYTE2ZjNueFowQ09iR1FuUmdJMmtXVDVNZmhudGROeHRaZXNWcFE0aTh3SS1qSDlZOWV5WV9XU2FKeWdrMm5lZlZVeUhPTHI1X2x4NGQ5TWtqdnZydjZqNXRZeXYyVEtjUEd6RldmVkw1ektKN2NMUlZuZnZfc09BQQ?oc=5": {
+      "first_seen": "2026-12-16T20:58:03.309950+00:00",
+      "title": "5 Fully Funded Scholarships to Study Abroad in 2027 @ 90"
+    },
+    "https://x.com/hartfordcourant/status/2132654405392441555": {
+      "first_seen": "2026-12-16T20:58:15.272011+00:00",
+      "title": "The Free Your DAF campaign wants donors to protest the SPLC funding freeze. courant.com/2026/12/14/south\u2026 \u2014 Hartford Courant (@hartfordcourant) Dec 15, 2026"
+    },
+    "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals": {
+      "first_seen": "2026-12-16T20:58:15.277666+00:00",
+      "title": "Senior Engineering Manager (Patient New Verticals)"
+    },
+    "https://remoteok.com/remote-jobs/remote-business-development-alliances-kyndryl-1138945": {
+      "first_seen": "2026-12-16T20:58:15.282028+00:00",
+      "title": "Business Development - Alliances"
+    },
+    "https://www.arbeitnow.com/jobs/companies/hhl-leipzig-graduate-school-of-management/personalreferent-leipzig-241476": {
+      "first_seen": "2026-12-16T20:58:15.286456+00:00",
+      "title": "Personalreferent (m/w/d)"
+    },
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vQlkyVGVPOFh0cWE5MC1YQWllanZ4WTNwLVpGSUdscjM3SFdiNmZaWTRYd1ZGajhUN1NLTjZlT2NNaE1fVGlBUW9hU2tJZ0VQNU1wQVl1NDU3LThRdDVvdXBuQy1yTnREWmkyS3otSmw?oc=5": {
+      "first_seen": "2026-12-16T20:58:15.290671+00:00",
+      "title": "Debrecen Full-Time Undergraduate Scholarships for Ethiopians @ 95"
+    },
+    "https://m.facebook.com/hartfordcourant/posts/pfbid03253MQaQ7uY6FkfGUvcz7W3FDnX8ocMVhM3deu9yfCJ9reE6TR4U6mrPyG82wwzrLl": {
+      "first_seen": "2026-12-16T20:58:26.940985+00:00",
+      "title": "Tuition for University of Connecticut will remain flat for the third year, while fees will increase $1,000 for undergraduate students at Storrs."
+    },
+    "https://jobicy.com/jobs/169433-senior-security-engineer-infrastructure": {
+      "first_seen": "2026-12-16T20:58:26.946214+00:00",
+      "title": "Senior Security Engineer (Infrastructure)"
+    },
+    "https://remoteok.com/remote-jobs/remote-manager-channel-sales-united-kingdom-jumpcloud-1138943": {
+      "first_seen": "2026-12-16T20:58:26.950518+00:00",
+      "title": "Manager, Channel Sales - United Kingdom"
+    },
+    "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-analyst-parsdorf-bavaria-192955": {
+      "first_seen": "2026-12-16T20:58:26.954692+00:00",
+      "title": "Data Analyst (m/f/d)"
+    },
+    "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNM3pkbmNYb21tSGpaNkVkQXA2UU1fXzlvV2ZmeTFfMnB1eVhjNVdhRWZXV1ZmcUVzVmhkRWVJMzA4ajBkeWhOLWRoRlppTmJ6Ykt3cEVLOFBBb1B6dEVTUHNyOFlkVTA2dkhwcGZFR2Q3VDVUdkJNaTVVMGtEM3F5aHRWSVlPS2xtNkY0MEtRYjVMZGlDUDdKQzFIVFRQWXRqemtwVkt2bXdrWEJ1dHFXb1NEVWdxVmUzZURYTG5ua0N1OGk4b0FkX2Z4RVJKUGxwRzNXMFNrdVJld2NLNWZFdjl1ZHdCVVRBbkJjbjF5YjEweFNWbXJrcGJoUUlXbWRkNzhUcVhjR3JPUEVYclNfUkZCYVc1Ynd1MFpfSkJFNm9QRHlST0NGZ2FNV1RYV3BXRUNSTDc4T2vSAb4CQVVfeXFMTkxFaGd4eDVucnBEY3Q2S2drYkdlbFdvNDZCdEVlZzdqUkVwM184NG1JQnJTUFR6M0xhbF9ySXZtUjRuVW0xR3ZGMUZSTHlnMm05SXBhZzdrRHBRTmZub3UzTHFqUmJUazA5UkhjaUlmN1FTNEYwbGtUS1J6Ujl5Y20wUi1tcGVhOTBZaFlGSEtwZ3M5Um44cjBCTmlDOUtJQWtaUFZtTldidW5iY2stc0lodGkydFRzaVh2UGZKWm4tY0I2Uzg2Wm8yVFNMTkVUMTBVNEllcWxsZDFaY2FPcllvbnpNaVgzSGhGM3hjTS1QU0lrXzE0UlRhMHRONDlJVGp4bW1nTjE2RzV5UExBb0llbHVUY19aZ0prZ3UxOXczRklvMlZmUnItM1prTW5LUF9RdXNrXzRRa3IxLUt3?oc=5": {
+      "first_seen": "2026-12-16T20:58:26.958995+00:00",
+      "title": "Stipendium Hungaricum & Government Scholarships (South Korea, Hungary, Italy) @ 88"
+    },
+    "https://m.facebook.com/hartfordcourant/posts/pfbid037dkoHkiqikv6Xe7GkmaJ3F2KLaZZskxJJPfaeKD4fgFAAhWBo293h1TcjYvT7ysjl": {
+      "first_seen": "2026-12-16T20:59:08.227886+00:00",
+      "title": "This year\u2019s award for Best Restaurant overall in the state went to The Essex in Old Saybrook."
+    },
+    "https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure": {
+      "first_seen": "2026-12-16T20:59:08.236273+00:00",
+      "title": "Senior Software Engineer - Infrastructure"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-technical-account-manager-paxos-1138942": {
+      "first_seen": "2026-12-16T20:59:08.240833+00:00",
+      "title": "Senior Technical Account Manager"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzSFNGOWhGeUdLZ2tsX2ZDd1VBZm9oeF9qMXUwRDFId0ltOVVjcl9WR2ZKVFRCMGVhQnRTclBuZmNhVTA5OFA5TDJNX1FzZ2drV2F2YnZ6eDlMV21IaDRBRFJGRkVYWmFHWWF3dVVmWExwb2VhRlc3TUVQWQ?oc=5": {
+      "first_seen": "2026-12-16T20:59:08.245098+00:00",
+      "title": "MEXT Scholarship (Japanese Government Undergraduate Scholarship) @ 90"
+    },
+    "https://x.com/hartfordcourant/status/2130392253403128106": {
+      "first_seen": "2026-12-16T20:59:40.426153+00:00",
+      "title": "Republicans in the House and Senate are charting separate paths for funding the government. courant.com/2026/12/08/congr\u2026 \u2014 Hartford Courant (@hartfordcourant) Dec 8, 2026"
+    },
+    "https://jobicy.com/jobs/169406-director-servicing-ai-strategic-projects": {
+      "first_seen": "2026-12-16T20:59:40.432171+00:00",
+      "title": "Director, Servicing AI & Strategic Projects"
+    },
+    "https://remoteok.com/remote-jobs/remote-ai-software-engineer-ensono-1138911": {
+      "first_seen": "2026-12-16T20:59:40.436784+00:00",
+      "title": "AI Software Engineer"
+    },
+    "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/senior-people-operations-specialist-munich-437682": {
+      "first_seen": "2026-12-16T20:59:40.441176+00:00",
+      "title": "Senior People Operations Specialist (m/f/d)"
+    },
+    "https://x.com/hartfordcourant/status/2130075093946519838": {
+      "first_seen": "2026-12-16T20:59:40.445655+00:00",
+      "title": "A Hartford arts group will receive $250,000 in state funding after dealing with racist comments online that attacked their diverse cast in a musical that starts this week. The comments were made on\u2026"
+    },
+    "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering": {
+      "first_seen": "2026-12-16T20:59:51.864176+00:00",
+      "title": "Fin: Director, Solutions Engineering"
+    },
+    "https://jobicy.com/jobs/169455-aws-cloud-engineer": {
+      "first_seen": "2026-12-16T20:59:51.869643+00:00",
+      "title": "AWS Cloud Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-panel-content-manager-m3usa-1139013": {
+      "first_seen": "2026-12-16T20:59:51.874022+00:00",
+      "title": "Panel Content Manager"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ndi-neue-deutsche-infrastruktur-gmbh/senior-product-designer-berlin-397680": {
+      "first_seen": "2026-12-16T20:59:51.878231+00:00",
+      "title": "Senior Product Designer (f/m/d)"
+    },
+    "https://go.vansh.nyc/22F?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-16T20:59:51.882470+00:00",
+      "title": "Software Engineer Intern, Video-on-Demand Algorithm @ TikTok"
+    },
+    "https://zapply.jobs/l/d/workday-statestreet-global-R-801284?s=gh-internships-2027": {
+      "first_seen": "2026-12-16T21:00:25.225380+00:00",
+      "title": "AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027) @ **State Street**"
+    },
+    "http://arxiv.org/abs/2612.25016": {
+      "first_seen": "2026-12-16T21:00:25.231037+00:00",
+      "title": "**IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing** <details><summary>Abstract</summary>Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate...</details> @ \ud83d\udd251"
+    },
+    "https://github.com/nimalp123/FoodConnect": {
+      "first_seen": "2026-12-16T21:00:25.237027+00:00",
+      "title": "FoodConnect \u2197 @ 03"
+    },
+    "https://youtu.be/gQYny-t59G0": {
+      "first_seen": "2026-12-16T21:00:25.241411+00:00",
+      "title": "Afriwork Platform Update & Super Apply Feature @ 85"
+    },
+    "https://x.com/hartfordcourant/status/2133231869621600715": {
+      "first_seen": "2026-12-16T21:00:25.246175+00:00",
+      "title": "Enjoy bonus recommendations accompanying each entry. courant.com/2026/12/16/top-a\u2026 \u2014 Hartford Courant (@hartfordcourant) Dec 16, 2026"
+    },
+    "https://www.sciencedirect.com/science/article/pii/S2772390923000082": {
+      "first_seen": "2026-12-16T21:00:34.994077+00:00",
+      "title": "Link"
+    },
+    "https://github.com/sanan011/sanan011": {
+      "first_seen": "2026-12-16T21:00:34.999328+00:00",
+      "title": "Python @ sanan011"
+    },
+    "https://ghcindia.anitab.org/": {
+      "first_seen": "2026-12-16T21:00:35.003766+00:00",
+      "title": "Jan 20\u201322, 2027 @ Grace Hopper Celebration India (GHCI)"
+    },
+    "https://www.kannapolisnc.gov/kfd": {
+      "first_seen": "2026-12-16T21:00:35.008122+00:00",
+      "title": "KFD web pages: 911 and KFD numbers, free resident programs, after-a-fire forms, the five stations (mapped with the Census geocoder over the city limits, dashed like the other maps; nearest-station finder runs on the device); a Waze card (the trucks' HAAS Alert warnings in Waze when their lights are on, from KFD's Facebook post, with Waze's App Store and Google Play links); the chief's photo from the City org chart @ Kannapolis Fire Department"
+    },
+    "https://github.com/Merdikai/ClinicManagementSystem": {
+      "first_seen": "2026-12-16T21:00:35.012541+00:00",
+      "title": "Enterprise clinic system with Clean Architecture, patient workflows & role-based security @ Clinic Management System"
+    },
+    "https://github.com/vanshb03/Summer2027-Internships": {
+      "first_seen": "2026-12-16T21:01:11.991063+00:00",
+      "title": "Extra summer + off-season + New Grad 2027 @ Vansh & Ouckah"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5153187007?gh_jid=5153187007%22%3EView": {
+      "first_seen": "2026-12-16T21:01:11.996768+00:00",
+      "title": "2027 Mechanical Engineer Intern @ Anduril"
+    },
+    "https://jobicy.com/jobs/169411-senior-software-engineer-38": {
+      "first_seen": "2026-12-16T21:01:12.001312+00:00",
+      "title": "Senior Software Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-lead-customer-value-consultant-germany-tricentis-1139010": {
+      "first_seen": "2026-12-16T21:01:12.005705+00:00",
+      "title": "Lead Customer Value Consultant - Germany"
+    },
+    "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-ki-trainerin-ai-adoption-consultant-berlin-berlin-hamburg-hamburg-munchen-bavaria-484838": {
+      "first_seen": "2026-12-16T21:01:12.010065+00:00",
+      "title": "Senior KI-Trainer:in & AI-Adoption-Consultant (m/w/d)"
+    },
+    "https://go.vansh.nyc/22O?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-16T21:01:20.167501+00:00",
+      "title": "CSR Intern, Health and Wellness Data and Analytics @ The Wonderful Company"
+    },
+    "https://zapply.jobs/l/d/workday-statestreet-global-R-801272?s=gh-internships-2027": {
+      "first_seen": "2026-12-16T21:01:20.173116+00:00",
+      "title": "Software Engineering Intern - Full-time Internship (Jan - June 2027) @ **State Street**"
+    },
+    "http://arxiv.org/abs/2612.25075": {
+      "first_seen": "2026-12-16T21:01:20.177712+00:00",
+      "title": "**Theta: A Foundation Model of Neural Networks** <details><summary>Abstract</summary>Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2...</details> @ \ud83d\udd253"
+    },
+    "https://github.com/nimalp123/mediquery": {
+      "first_seen": "2026-12-16T21:01:20.182092+00:00",
+      "title": "Mediquery \u2197 @ 04"
+    },
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmTllxR1ctbE5Zb2JsZkUxZUZnN1pmT1Y0M2Q1NUFJMDJwd3JQWUtuUUJRTHJMZ3JGQXBCbEM4TlRHcXU0Y29PZ2tqVTlVb192WENYdlROYTBYOXFGcUxaTkpqZHhQYnQ4TTBkejNyZw?oc=5": {
+      "first_seen": "2026-12-16T21:01:20.186529+00:00",
+      "title": "Computer Science Internships Guide for 2027 @ 75"
+    },
+    "https://m.facebook.com/hartfordcourant/posts/pfbid02xxji8utcXUXaAgZqvmEyJUHGbwDX4diYn3F4wuyTNabPiPUk3qjkLyW4iRxbDwi5l": {
+      "first_seen": "2026-12-16T21:01:58.550680+00:00",
+      "title": "In Opinion \\| \u201cSport is a bridge,\u201d she says. \u201cIt\u2019s an entry point to the new chapter of their lives.\u201d"
+    },
+    "https://github.com/sanan011/uni-devops-lab": {
+      "first_seen": "2026-12-16T21:01:58.556026+00:00",
+      "title": "Python @ uni-devops-lab"
+    },
+    "https://www.wecodeharvard.org/": {
+      "first_seen": "2026-12-16T21:01:58.560532+00:00",
+      "title": "Feb 19\u201320, 2027 @ Harvard WECode"
+    },
+    "https://img.mlbstatic.com/milb-images/image/upload/milb/kljjd0xd8n8fto71x49u.pdf": {
+      "first_seen": "2026-12-16T21:01:58.564988+00:00",
+      "title": "Team's 2027 schedule (image PDF): next home game, home stands, month calendars, add-to-calendar; and Team News from the team's MiLB.com news feed (announcements and features with photos, the six newest game recaps; others' notices left out) @ Kannapolis Cannon Ballers"
+    },
+    "https://github.com/Merdikai/TmsApi": {
+      "first_seen": "2026-12-16T21:01:58.569366+00:00",
+      "title": "Enterprise training platform with automated scheduling, course tracking & assessments @ Training Management (TMS)"
+    },
+    "https://jobicy.com/jobs/169448-ontologist-gn-actian-ontology-lab-apag": {
+      "first_seen": "2026-12-16T21:02:09.235989+00:00",
+      "title": "Ontologist [gn] | Actian Ontology Lab APAG"
+    },
+    "https://remoteok.com/remote-jobs/remote-sales-solutions-specialist-adobe-1139005": {
+      "first_seen": "2026-12-16T21:02:09.241309+00:00",
+      "title": "Sales & Solutions Specialist"
+    },
+    "https://www.arbeitnow.com/jobs/companies/artefactlinkedin/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-498438": {
+      "first_seen": "2026-12-16T21:02:09.245841+00:00",
+      "title": "Senior Applied AI Engineer (m/w/d)"
+    },
+    "https://x.com/hartfordcourant/status/2133257042731127265": {
+      "first_seen": "2026-12-16T21:02:09.250326+00:00",
+      "title": "Google faces a growing backlash over its push to embed AI tools into schools. courant.com/2026/12/16/googl\u2026 \u2014 Hartford Courant (@hartfordcourant) Dec 16, 2026"
+    },
+    "https://dl.acm.org/doi/10.1145/3787104": {
+      "first_seen": "2026-12-16T21:02:09.254753+00:00",
+      "title": "Link"
+    },
+    "https://github.com/giovanipaul/ThreatLens": {
+      "first_seen": "2026-12-16T21:02:13.827039+00:00",
+      "title": "ThreatLens"
+    },
+    "https://jobicy.com/jobs/169403-lead-engineer-security": {
+      "first_seen": "2026-12-16T21:02:13.832341+00:00",
+      "title": "Lead Engineer, Security"
+    },
+    "https://remoteok.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992": {
+      "first_seen": "2026-12-16T21:02:13.836794+00:00",
+      "title": "Senior Applied Research Scientist \u00e2\u0080\u0093 Computational Geometry and Meshing"
+    },
+    "https://www.arbeitnow.com/jobs/companies/artefact/senior-applied-ai-engineer-berlin-berlin-hamburg-hamburg-munchen-bavaria-451360": {
+      "first_seen": "2026-12-16T21:02:13.841225+00:00",
+      "title": "Senior Applied AI Engineer (m/w/d)"
+    },
+    "https://x.com/hartfordcourant/status/2133247266236272664": {
+      "first_seen": "2026-12-16T21:02:13.845595+00:00",
+      "title": "Students and faculty are seeing AI cut into people\u2019s interactions with one another on campus. courant.com/2026/12/16/ai-ch\u2026 \u2014 Hartford Courant (@hartfordcourant) Dec 16, 2026"
+    },
+    "https://jobicy.com/jobs/169335-flight-control-law-engineer": {
+      "first_seen": "2026-12-16T21:02:52.770788+00:00",
+      "title": "Flight Control Law Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949": {
+      "first_seen": "2026-12-16T21:02:52.776226+00:00",
+      "title": "Account Executive, Supplier Network - 11996"
+    },
+    "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-customerlake-berlin-munich-388409": {
+      "first_seen": "2026-12-16T21:02:52.780816+00:00",
+      "title": "Solutions Architect, CustomerLake"
+    },
+    "https://x.com/hartfordcourant/status/2133243798004125987": {
+      "first_seen": "2026-12-16T21:02:52.785842+00:00",
+      "title": "The government rejected charging streaming subscribers to fund the BBC. courant.com/2026/12/16/uk-bb\u2026 \u2014 Hartford Courant (@hartfordcourant) Dec 16, 2026"
+    },
+    "https://jobicy.com/jobs/169309-data-platform-product-analytics-engineer": {
+      "first_seen": "2026-12-16T21:02:52.790304+00:00",
+      "title": "Data Platform & Product Analytics Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-marketing-qa-specialist-one-1138946": {
+      "first_seen": "2026-12-16T21:02:59.780032+00:00",
+      "title": "Marketing QA Specialist"
+    },
+    "https://www.arbeitnow.com/jobs/companies/trading212/chief-technology-officer-berlin-75199": {
+      "first_seen": "2026-12-16T21:02:59.785969+00:00",
+      "title": "Chief Technology Officer"
+    },
+    "https://m.facebook.com/hartfordcourant/posts/pfbid02uDjkov9jNsLmEHYjHDQhCCPvUDsZZL3w5AYHBuE4ZndUXsrT59aDbBE43jTKC5PQl": {
+      "first_seen": "2026-12-16T21:02:59.790760+00:00",
+      "title": "In Opinion \\| Also, why do union members pay union dues? Aren\u2019t they supposed to finance strike funds?"
+    },
+    "https://jobicy.com/jobs/169289-enterprise-sales-engineer-4": {
+      "first_seen": "2026-12-16T21:02:59.795264+00:00",
+      "title": "Enterprise Sales Engineer"
+    },
+    "https://www.arbeitnow.com/jobs/companies/abalon-group/lead-developer-fullstack-munich-272080": {
+      "first_seen": "2026-12-16T21:02:59.799916+00:00",
+      "title": "Lead Developer Fullstack (m/w/d)"
     }
   }
 }
