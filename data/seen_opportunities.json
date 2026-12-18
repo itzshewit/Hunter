@@ -6836,6 +6836,374 @@
     "https://www.arbeitnow.com/jobs/companies/moss/head-of-engineering-berlin-487799": {
       "first_seen": "2026-12-17T21:58:41.817244+00:00",
       "title": "Head of Engineering (f/m/d)"
+    },
+    "https://weworkremotely.com/remote-jobs/collibra-senior-customer-support-engineer": {
+      "first_seen": "2026-12-18T04:22:40.794247+00:00",
+      "title": "Collibra: Senior Customer Support Engineer"
+    },
+    "https://www.arbeitnow.com/jobs/companies/upvest/senior-site-reliability-engineer-berlin-454518": {
+      "first_seen": "2026-12-18T04:22:40.800544+00:00",
+      "title": "Senior Site Reliability Engineer (f/m/d)"
+    },
+    "https://xlri.ac.in/": {
+      "first_seen": "2026-12-18T04:22:40.806124+00:00",
+      "title": "Research Assistantship & Policy Lab Internships @ **XLRI Jamshedpur**"
+    },
+    "https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions": {
+      "first_seen": "2026-12-18T04:22:40.811699+00:00",
+      "title": "PhD in Data Analytics and Decision Sciences (42nd cycle, TEF scholarship): FEDiscovery \u2013 Federated Agentic Knowledge and Experimentation for Biodiscovery @ 9"
+    },
+    "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192": {
+      "first_seen": "2026-12-18T04:22:40.817176+00:00",
+      "title": "Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics @ Pfizer"
+    },
+    "https://docs.ironflow.sh/": {
+      "first_seen": "2026-12-18T04:22:46.169037+00:00",
+      "title": "Hyperliquid trades, liquidations, candles, funding and wallet data, plus SQL; no key to start @ Ironflow"
+    },
+    "https://csjobs.ca/companies/canada-life": {
+      "first_seen": "2026-12-18T04:22:46.175883+00:00",
+      "title": "\ud83d\udd25 Canada Life + Lime Connect DevOps & Technology Summer Internship & Scholarship Award @ **[Canada Life](https://csjobs.ca/companies/canada-life?utm_source=github&utm_medium=readme)**"
+    },
+    "https://zapply.jobs/l/d/oracle-honeywell-159306?s=gh-new-grad-jobs-2027": {
+      "first_seen": "2026-12-18T04:22:46.181683+00:00",
+      "title": "Full Stack Software Engineer Co-op - Masters (Atlanta, GA) @ **Honeywell**"
+    },
+    "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/senior-computational-physicist-stellarator-optimization-munich-413603": {
+      "first_seen": "2026-12-18T04:22:46.187246+00:00",
+      "title": "Senior Computational Physicist, Stellarator Optimization"
+    },
+    "https://www.mdi.ac.in/": {
+      "first_seen": "2026-12-18T04:22:46.192762+00:00",
+      "title": "Research Assistantship & Policy Lab Internships @ **MDI Gurgaon**"
+    },
+    "https://jhonygiraldo.github.io/assets/pdf/PhD-Position-SIGMA-Graph-Summarization.pdf": {
+      "first_seen": "2026-12-18T04:23:10.330585+00:00",
+      "title": "Fully Funded PhD in Graph Signal Processing and Graph Machine Learning (SIGMA: Signal-aware Graph Summarization with GNN Guarantees) @ 8"
+    },
+    "https://careers.pnnl.gov/jobs/12133?icims=1&lang=en-us": {
+      "first_seen": "2026-12-18T04:23:10.338023+00:00",
+      "title": "Post Bachelors Research Associate Intern - Embedded Systems Engineer @ Pacific Northwest National Laboratory"
+    },
+    "https://marginpad.io/free-crypto-api": {
+      "first_seen": "2026-12-18T04:23:10.344149+00:00",
+      "title": "Crypto futures prices, candles, funding, open interest, long/short and liquidations, 9 exchanges @ MarginPad"
+    },
+    "https://csjobs.ca/companies/mastercard": {
+      "first_seen": "2026-12-18T04:23:10.349248+00:00",
+      "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada @ **[Mastercard](https://csjobs.ca/companies/mastercard?utm_source=github&utm_medium=readme)**"
+    },
+    "https://zapply.jobs/l/d/oracle-honeywell-159357?s=gh-new-grad-jobs-2027": {
+      "first_seen": "2026-12-18T04:23:10.354369+00:00",
+      "title": "User Experience Design Intern (Bachelor's) @ **Honeywell**"
+    },
+    "https://www.arbeitnow.com/jobs/companies/gauder-gmbh/founders-associate-fluent-german-english-berlin-423280": {
+      "first_seen": "2026-12-18T04:23:16.397479+00:00",
+      "title": "Founders Associate - Fluent German & English (m/f/d)"
+    },
+    "https://www.isb.edu/": {
+      "first_seen": "2026-12-18T04:23:16.404619+00:00",
+      "title": "ISB Research Fellowship & Pre-Doctoral RA @ **ISB Hyderabad**"
+    },
+    "https://cphaihub.com/jobs/7060-phd-fellowship-in-causality-and-machine-learning-for": {
+      "first_seen": "2026-12-18T04:23:16.410971+00:00",
+      "title": "PhD fellowship in causality and machine learning for treatment decisions (Pioneer Centre for AI + SMARTBiomed) @ 7"
+    },
+    "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614": {
+      "first_seen": "2026-12-18T04:23:16.416820+00:00",
+      "title": "Data Science Intern - Edge AI / Model Optimization - Master's/PhD @ Bloom Energy"
+    },
+    "https://optimistfi.com/perps/data": {
+      "first_seen": "2026-12-18T04:23:16.422779+00:00",
+      "title": "Funding, open interest, prices and leverage caps for perps on 40+ venues, in one schema @ OptimistFi Perps"
+    },
+    "https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25385?s=gh-new-grad-jobs-2027": {
+      "first_seen": "2026-12-18T04:23:23.049366+00:00",
+      "title": "Electrical Engineering Intern (Masters) @ **Bloom Energy**"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/wppproduction/transition-director-london-161250": {
+      "first_seen": "2026-12-18T04:23:23.056799+00:00",
+      "title": "Transition Director"
+    },
+    "https://prsindia.org/lamp": {
+      "first_seen": "2026-12-18T04:23:23.062720+00:00",
+      "title": "LAMP Fellowship (Legislative Assistant to MP) @ **PRS Legislative Research**"
+    },
+    "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso": {
+      "first_seen": "2026-12-18T04:23:23.068279+00:00",
+      "title": "PhD, Politecnico di Torino, 42nd cycle, third admission session (themed scholarships incl. AI / data science / GeoAI) @ 7"
+    },
+    "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972": {
+      "first_seen": "2026-12-18T04:23:27.250609+00:00",
+      "title": "AI Application Developer Undergraduate Intern @ Pfizer"
+    },
+    "https://docs.shumi.ai/api-reference/introduction": {
+      "first_seen": "2026-12-18T04:23:27.258017+00:00",
+      "title": "Crypto market data: prices, trends, funding rates, sentiment, narratives and market regime @ Shumi"
+    },
+    "https://zapply.jobs/l/d/workday-mastercard-corporatecareers-R-295604?s=gh-new-grad-jobs-2027": {
+      "first_seen": "2026-12-18T04:23:27.263746+00:00",
+      "title": "Product Development Manager - Digital Assets & Money Movement @ **Mastercard**"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/nmcareers/server-infrastructure-engineer-unannounced-project-london-497517": {
+      "first_seen": "2026-12-18T04:23:27.269542+00:00",
+      "title": "Server & Infrastructure Engineer - Unannounced Project"
+    },
+    "https://lfx.linuxfoundation.org/tools/mentorship": {
+      "first_seen": "2026-12-18T04:23:35.303455+00:00",
+      "title": "LFX Mentorship Program @ **Linux Foundation**"
+    },
+    "https://www.egu.eu/jobs/8871/phd-scholarship-modelling-of-peatland-surface-displacements-from-insar-observations": {
+      "first_seen": "2026-12-18T04:23:35.313832+00:00",
+      "title": "PhD Scholarship: Modelling of peatland surface displacements from InSAR observations @ 5"
+    },
+    "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Undergraduate---Graduate-Research-Assistant---VR-AR-Developer--Staff-Wage-Student-Wage-_R0089451": {
+      "first_seen": "2026-12-18T04:23:35.319832+00:00",
+      "title": "Undergraduate / Graduate Research Assistant Intern - VR/AR Developer @ University of Virginia"
+    },
+    "https://swiftedge.uk/developers": {
+      "first_seen": "2026-12-18T04:23:35.325487+00:00",
+      "title": "Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets @ Swiftedge"
+    },
+    "https://csjobs.ca/companies/3m": {
+      "first_seen": "2026-12-18T04:23:35.331113+00:00",
+      "title": "Internship - 2027 Undergraduate Process Engineer Intern @ **[3M](https://csjobs.ca/companies/3m?utm_source=github&utm_medium=readme)**"
+    },
+    "https://zapply.jobs/l/d/workday-mastercard-corporatecareers-R-296692?s=gh-new-grad-jobs-2027": {
+      "first_seen": "2026-12-18T04:23:40.499422+00:00",
+      "title": "Specialist, Product Development & Management, Payment Optimization @ **Mastercard**"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/riverlane/verification-senior-verification-engineer-cambridge-425500": {
+      "first_seen": "2026-12-18T04:23:40.507360+00:00",
+      "title": "Verification / Senior Verification Engineer"
+    },
+    "https://www.codeforgovtech.in/": {
+      "first_seen": "2026-12-18T04:23:40.513279+00:00",
+      "title": "Code for GovTech Dedicated Mentoring Program @ **C4GT (Code for GovTech)**"
+    },
+    "https://ellis.eu/research/jobs/2026-12-31-phd-in-online-learning-and-computational-game-theory": {
+      "first_seen": "2026-12-18T04:23:40.518945+00:00",
+      "title": "PhD in Online Learning and Computational Game Theory (FIS3 Starting Grant) @ 3"
+    },
+    "https://jobs.smartrecruiters.com/Solidigm/744000164654760": {
+      "first_seen": "2026-12-18T04:23:40.524616+00:00",
+      "title": "Competitive Intelligence Undergraduate Intern @ Solidigm"
+    },
+    "https://mcp-x402.onrender.com/": {
+      "first_seen": "2026-12-18T04:23:45.755118+00:00",
+      "title": "Model Context Protocol server with web search, social search & LLM chat paid via x402 @ ScriptMasterLabs MCP"
+    },
+    "https://csjobs.ca/companies/honeywell-international": {
+      "first_seen": "2026-12-18T04:23:45.761940+00:00",
+      "title": "Intern Bachelors AI @ **[Honeywell International](https://csjobs.ca/companies/honeywell-international?utm_source=github&utm_medium=readme)**"
+    },
+    "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603669?s=gh-new-grad-jobs-2027": {
+      "first_seen": "2026-12-18T04:23:45.767996+00:00",
+      "title": "Scrum Master \u2013 Digital Marketing Strategy @ **ICF**"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/riverlane/senior-product-marketing-manager-hardware-cambridge-208979": {
+      "first_seen": "2026-12-18T04:23:45.775163+00:00",
+      "title": "Senior Product Marketing Manager \u2013 Hardware"
+    },
+    "https://amazonmlsummerschoolindia.splashthat.com/": {
+      "first_seen": "2026-12-18T04:23:45.781072+00:00",
+      "title": "Amazon ML Summer School @ **Amazon India**"
+    },
+    "https://apply.workable.com/falcomm/j/64D0E86EFE/apply": {
+      "first_seen": "2026-12-18T04:23:50.974077+00:00",
+      "title": "AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration @ Falcomm"
+    },
+    "https://github.com/cmccandless/license-api/blob/master/README.md": {
+      "first_seen": "2026-12-18T04:23:50.980674+00:00",
+      "title": "Unofficial REST API for choosealicense.com @ License-API"
+    },
+    "https://csjobs.ca/companies/charles-river-associates": {
+      "first_seen": "2026-12-18T04:23:50.986425+00:00",
+      "title": "(2027 Bachelor's/Master's graduates) Cyber & Forensic Technology Consulting Analyst/Associate @ **[Charles River Associates](https://csjobs.ca/companies/charles-river-associates?utm_source=github&utm_medium=readme)**"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/riverlane/senior-product-manager-software-cambridge-314518": {
+      "first_seen": "2026-12-18T04:23:50.992115+00:00",
+      "title": "Senior Product Manager, Software"
+    },
+    "https://jobicy.com/jobs/153232-senior-integration-engineer": {
+      "first_seen": "2026-12-18T04:23:58.252570+00:00",
+      "title": "Senior Integration Engineer"
+    },
+    "https://remoteok.com/remote-jobs/remote-agentic-growth-conversion-specialist-remote-decile-group-1139067": {
+      "first_seen": "2026-12-18T04:23:58.259586+00:00",
+      "title": "Agentic Growth & Conversion Specialist (Remote)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-software-engineer-ai-platform-engineering-86472": {
+      "first_seen": "2026-12-18T04:23:58.265038+00:00",
+      "title": "Senior Software Engineer, AI Platform Engineering (m/f/d)"
+    },
+    "https://go.vansh.nyc/23X?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-18T04:23:58.270304+00:00",
+      "title": "Quantitative Research Intern @ \u21b3"
+    },
+    "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132329?s=gh-internships-2027": {
+      "first_seen": "2026-12-18T04:23:58.275491+00:00",
+      "title": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) @ **Genentech**"
+    },
+    "https:///docs/audio/celluloid86-16-feels-reel.wav": {
+      "first_seen": "2026-12-18T04:24:08.142111+00:00",
+      "title": "77.25 s @ celluloid86-16-feels-reel.wav"
+    },
+    "https://internship.mea.gov.in/": {
+      "first_seen": "2026-12-18T04:24:08.148786+00:00",
+      "title": "MEA Internship Programme @ **Ministry of External Affairs (MEA)**"
+    },
+    "https://www.academictransfer.com/en/jobs/365229/two-phd-positions-in-ai-for-science-at-the-university-of-amsterdam": {
+      "first_seen": "2026-12-18T04:24:08.154357+00:00",
+      "title": "Two PhD positions in AI for Science (EVELYN, Horizon Europe): pos. 1 multimodal foundation models for scientific tasks @ 9"
+    },
+    "https://www.usajobs.gov/job/885839500": {
+      "first_seen": "2026-12-18T04:24:08.159737+00:00",
+      "title": "[IT Specialist](https://www.usajobs.gov:443/job/885839500) @ IT Specialist"
+    },
+    "https://github.com/nurasik14/overworld-hyprland": {
+      "first_seen": "2026-12-18T04:24:08.165106+00:00",
+      "title": "Minecraft as a Linux desktop: hotbar workspaces, creative-inventory launcher, advancement toasts, real weather and day/night @ overworld-hyprland <img src=\"https://img.shields.io/github/stars/nurasik14/overworld-hyprland?style=flat-square&color=f0b35a&labelColor=191c21&label=stars\" alt=\"stars\">"
+    },
+    "https://job-boards.greenhouse.io/planetlabs/jobs/8458174": {
+      "first_seen": "2026-12-18T04:24:12.438124+00:00",
+      "title": "Electrical Engineer Intern @ Planet Labs"
+    },
+    "https://god.gw.postman.com/run-collection/10131015-0760d25e-b802-412e-b0e4-26e5ca3b9ffa?action=collection%2Ffork&collection-url=entityId%3D10131015-0760d25e-b802-412e-b0e4-26e5ca3b9ffa%26entityType%3Dcollection%26workspaceId%3D2b7498b6-6d91-4fa8-817f-608441fe42a8&source=rip_markdown": {
+      "first_seen": "2026-12-18T04:24:12.444931+00:00",
+      "title": "Global Phone Number Validation & Lookup JSON API @ [Numverify](https://numverify.com/?utmsource=Github&utmmedium=Referral&utmcampaign=Public-apis-repo-Best-sellers )"
+    },
+    "https://csjobs.ca/companies/perseus-group-constellation-software": {
+      "first_seen": "2026-12-18T04:24:12.450569+00:00",
+      "title": "\ud83d\udd25 Co-op Technical Writer @ **[Perseus Group, Constellation Software](https://csjobs.ca/companies/perseus-group-constellation-software?utm_source=github&utm_medium=readme)**"
+    },
+    "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132620?s=gh-new-grad-healthcare-jobs-2027": {
+      "first_seen": "2026-12-18T04:24:12.456195+00:00",
+      "title": "2027 Fall Intern - Pharma Technical Development - Cell Therapy Analytical Development... @ **Genentech**"
+    },
+    "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739": {
+      "first_seen": "2026-12-18T04:24:52.567699+00:00",
+      "title": "Senior AI Engineer \u2013 Agentic AI & Business Automation (m/f/d)"
+    },
+    "https://go.vansh.nyc/247?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-18T04:24:52.574302+00:00",
+      "title": "Analytics Data Product Intern @ Roblox"
+    },
+    "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360923?s=gh-internships-2027": {
+      "first_seen": "2026-12-18T04:24:52.579889+00:00",
+      "title": "Internship - EXE Factory Quality Engineer @ **ASML**"
+    },
+    "https:///docs/audio/01-amber-aperture.wav": {
+      "first_seen": "2026-12-18T04:25:03.318714+00:00",
+      "title": "8.00 s @ 01-amber-aperture.wav"
+    },
+    "https://www.sebi.gov.in/": {
+      "first_seen": "2026-12-18T04:25:03.325489+00:00",
+      "title": "SEBI Internship Programme @ **SEBI (Securities & Exchange Board of India)**"
+    },
+    "https://phd.pages.ista.ac.at/apply": {
+      "first_seen": "2026-12-18T04:25:03.331357+00:00",
+      "title": "ISTA PhD Program 2027 (one annual call; Computer Science and Data Science & Scientific Computing tracks; choose up to 3 groups) @ 8"
+    },
+    "https://www.usajobs.gov/job/885843100": {
+      "first_seen": "2026-12-18T04:25:03.337125+00:00",
+      "title": "[IT Specialist](https://www.usajobs.gov:443/job/885843100) @ IT Specialist"
+    },
+    "https://github.com/nurasik14/claimmap": {
+      "first_seen": "2026-12-18T04:25:03.342663+00:00",
+      "title": "One-day hackathon build: maps every claim in a pitch deck, fact-checks it, and flags live-pitch contradictions (median 4.1 s, local Whisper) @ claimmap"
+    },
+    "https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?fr=false&nl=1&nl=1": {
+      "first_seen": "2026-12-18T04:25:45.752527+00:00",
+      "title": "Marketing Data Intern @ Barracuda Networks"
+    },
+    "https://fixer.io/": {
+      "first_seen": "2026-12-18T04:25:45.759586+00:00",
+      "title": "Fixer is a simple and lightweight API for current and historical foreign exchange (forex) rates. @ Fixer"
+    },
+    "https://zapply.jobs/l/d/workday-elevancehealth-ant-JR213412?s=gh-new-grad-healthcare-jobs-2027": {
+      "first_seen": "2026-12-18T04:25:45.765136+00:00",
+      "title": "Registered Nurse (PRN) - Paragon Infusion Centers @ **Elevance Health**"
+    },
+    "https://remoteok.com/remote-jobs/remote-strategic-account-executive-france-gitlab-1139070": {
+      "first_seen": "2026-12-18T04:26:18.710543+00:00",
+      "title": "Strategic Account Executive, France"
+    },
+    "https://www.arbeitnow.com/jobs/companies/ninjaone/enterprise-solutions-engineer-channel-french-berlin-437501": {
+      "first_seen": "2026-12-18T04:26:18.718037+00:00",
+      "title": "Enterprise Solutions Engineer, Channel - French"
+    },
+    "https://www.kth.se/lediga-jobb/982870?l=en": {
+      "first_seen": "2026-12-18T04:26:18.723893+00:00",
+      "title": "Doctoral student in probabilistic machine learning for fluid mechanics"
+    },
+    "https://www.arbeitnow.com/jobs/companies/peec-ai/sales-manager-enterprise-berlin-277844": {
+      "first_seen": "2026-12-18T04:26:18.729346+00:00",
+      "title": "Sales Manager - Enterprise"
+    },
+    "https://www.kth.se/lediga-jobb/992477?l=en": {
+      "first_seen": "2026-12-18T04:26:18.734720+00:00",
+      "title": "Doctoral student (licentiate) in AI and Multi-Sensor Railway Monitoring"
+    },
+    "https://www.arbeitnow.com/jobs/companies/kuro-technology/gtm-manager-berlin-172232": {
+      "first_seen": "2026-12-18T04:26:28.243459+00:00",
+      "title": "GTM Manager"
+    },
+    "https://www.kth.se/lediga-jobb/991843?l=en": {
+      "first_seen": "2026-12-18T04:26:28.250272+00:00",
+      "title": "Doctoral student (licentiate) in AI-Driven Sustainable Spatial Planning"
+    },
+    "https://www.arbeitnow.com/jobs/companies/kuro-technology/founding-key-account-manager-berlin-290160": {
+      "first_seen": "2026-12-18T04:26:28.255891+00:00",
+      "title": "Founding Key Account Manager"
+    },
+    "https://www.arbeitnow.com/jobs/companies/quince/senior-category-manager-home-eu-441586": {
+      "first_seen": "2026-12-18T04:26:28.261278+00:00",
+      "title": "Senior Category Manager, Home EU"
+    },
+    "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-27639": {
+      "first_seen": "2026-12-18T04:26:28.266542+00:00",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-123453": {
+      "first_seen": "2026-12-18T04:26:35.622702+00:00",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/mechanical-engineer-equipment-engineering-munich-14760": {
+      "first_seen": "2026-12-18T04:26:35.629396+00:00",
+      "title": "Mechanical Engineer - Equipment Engineering"
+    },
+    "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839": {
+      "first_seen": "2026-12-18T04:26:35.635062+00:00",
+      "title": "DevOps Engineer (m/f/d) \u2013 Cloud & Kubernetes"
+    },
+    "https://www.arbeitnow.com/jobs/companies/deutscher-bauservice-gmbh/windparkplaner-molbergen-153853": {
+      "first_seen": "2026-12-18T04:26:35.640400+00:00",
+      "title": "Windparkplaner (m/w/d)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/deutscher-bauservice-gmbh/projektmanager-im-bereich-windenergie-planung-und-bau-molbergen-130347": {
+      "first_seen": "2026-12-18T04:26:35.645839+00:00",
+      "title": "Projektmanager (m/w/d) im Bereich Windenergie Planung und Bau"
+    },
+    "https://www.arbeitnow.com/jobs/companies/deutscher-bauservice-gmbh/projektmanager-windenergie-mit-dem-schwerpunkt-genehmigungsverfahren-molbergen-491606": {
+      "first_seen": "2026-12-18T04:26:40.314302+00:00",
+      "title": "Projektmanager (m/w/d) Windenergie mit dem Schwerpunkt Genehmigungsverfahren"
+    },
+    "https://www.arbeitnow.com/jobs/companies/klimainvest-green-concepts/werkstudentin-administration-okostrom-hamburg-345624": {
+      "first_seen": "2026-12-18T04:26:40.321761+00:00",
+      "title": "Werkstudent:in Administration \u00d6kostrom (m/w/d)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/pahle-gmbh/e-commerce-operations-manager-gross-gerau-43320": {
+      "first_seen": "2026-12-18T04:26:40.327510+00:00",
+      "title": "E-Commerce & Operations Manager"
+    },
+    "https://www.arbeitnow.com/jobs/companies/smartly/senior-engineering-manager-ad-performance-recommendation-berlin-91124": {
+      "first_seen": "2026-12-18T04:26:40.333011+00:00",
+      "title": "Senior Engineering Manager, Ad Performance Recommendation"
+    },
+    "https://www.arbeitnow.com/jobs/companies/smartly/senior-software-engineer-ai-platform-berlin-294830": {
+      "first_seen": "2026-12-18T04:26:40.338378+00:00",
+      "title": "Senior Software Engineer - AI Platform"
     }
   }
 }
