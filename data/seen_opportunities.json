@@ -22232,6 +22232,406 @@
     "https://jobicy.com/jobs/173511-senior-security-engineer-2": {
       "first_seen": "2026-12-31T05:26:56.981291+00:00",
       "title": "Senior Security Engineer"
+    },
+    "https://weworkremotely.com/remote-jobs/maven-clinic-vp-consultant-relations": {
+      "first_seen": "2026-12-31T14:02:39.350969+00:00",
+      "title": "Maven Clinic: VP, Consultant Relations"
+    },
+    "https://jobicy.com/jobs/173774-web-integrations-support-engineer-2": {
+      "first_seen": "2026-12-31T14:02:39.365983+00:00",
+      "title": "Web Integrations Support Engineer"
+    },
+    "https://www.arbeitnow.com/jobs/companies/teampicnic/junior-talent-acquisition-specialist-hamburg-hamburg-453029": {
+      "first_seen": "2026-12-31T14:02:39.379693+00:00",
+      "title": "(Junior) Talent Acquisition Specialist (m/w/d)"
+    },
+    "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028": {
+      "first_seen": "2026-12-31T14:02:39.393021+00:00",
+      "title": "GREAT Scholarships 2027-2028 to Study\u00a0in the UK (up to \u00a310,000)"
+    },
+    "https://rishika1099.substack.com/p/data-science-hiding-behind-my-portfolio": {
+      "first_seen": "2026-12-31T14:02:39.406621+00:00",
+      "title": "A look at the embeddings, retrieval, knowledge graph, and GitHub Actions behind my website, plus how they power my chatbot and recruiter page. @ My Portfolio Has a Chatbot, and It Refuses to Believe I Won a Turing Award"
+    },
+    "https://www.cloudflare.com/startups": {
+      "first_seen": "2026-12-31T14:02:43.595912+00:00",
+      "title": "Cloudflare for Startups, Tier 3 @ Cloudflare"
+    },
+    "https://wiskc.org/": {
+      "first_seen": "2026-12-31T14:02:43.611782+00:00",
+      "title": "Women in Security \u2013 Kansas City (WiS-KC)"
+    },
+    "https://drive.google.com/file/d/176L5UW__530VS7SLzsm2PRCoFWfLDyx_/view?usp=drivesdk": {
+      "first_seen": "2026-12-31T14:02:43.626175+00:00",
+      "title": "MTN Ghana Foundation @ MTN Bright Scholarship"
+    },
+    "https://www.opentoworkremote.com/view/1523091": {
+      "first_seen": "2026-12-31T14:02:43.640083+00:00",
+      "title": "[Scrum Master (Remote Opportunity)](https://www.opentoworkremote.com/view/1523091?utm_source=github.com&ref=github.com&) @ :office:  Mind Computing"
+    },
+    "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d": {
+      "first_seen": "2026-12-31T14:02:43.654050+00:00",
+      "title": "Clover Health: Senior Software Engineer (R&D)"
+    },
+    "https://jobicy.com/jobs/173720-credit-model-validation-manager-machine-learning-npv-models-2": {
+      "first_seen": "2026-12-31T14:02:48.113051+00:00",
+      "title": "Credit Model Validation Manager (Machine Learning & NPV Models)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/senior-site-reliability-engineer-sre-berlin-267781": {
+      "first_seen": "2026-12-31T14:02:48.129406+00:00",
+      "title": "Senior Site Reliability Engineer (SRE) m/f/x"
+    },
+    "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027": {
+      "first_seen": "2026-12-31T14:02:48.143388+00:00",
+      "title": "SEARCA Travel Grant Program 2027"
+    },
+    "https://cloud.google.com/startup": {
+      "first_seen": "2026-12-31T14:02:48.158085+00:00",
+      "title": "Google for Startups Cloud Program @ Google Cloud"
+    },
+    "https://ude.my/UC-de33927c-e0e6-479b-804a-b88dffb679f5": {
+      "first_seen": "2026-12-31T14:02:48.171977+00:00",
+      "title": "> @ Linux Shell Scripting & VI Editor Mastery Course"
+    },
+    "https://www.opentoworkremote.com/view/1521905": {
+      "first_seen": "2026-12-31T14:02:53.342491+00:00",
+      "title": "[Scrum Master](https://www.opentoworkremote.com/view/1521905?utm_source=github.com&ref=github.com&) @ :office:  Version 1"
+    },
+    "https://weworkremotely.com/remote-jobs/think-academy-us-early-childhood-math-teacher": {
+      "first_seen": "2026-12-31T14:02:53.357746+00:00",
+      "title": "Think Academy US: Early Childhood Math Teacher"
+    },
+    "https://jobicy.com/jobs/173713-solutions-architect-pre-sales-kansai-region-2": {
+      "first_seen": "2026-12-31T14:02:53.371694+00:00",
+      "title": "Solutions Architect (Pre-sales) - Kansai Region"
+    },
+    "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-site-reliability-engineer-sre-berlin-368399": {
+      "first_seen": "2026-12-31T14:02:53.385536+00:00",
+      "title": "Senior Site Reliability Engineer (SRE) m/f/x"
+    },
+    "https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027": {
+      "first_seen": "2026-12-31T14:02:53.399366+00:00",
+      "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)"
+    },
+    "https://posthog.com/startups": {
+      "first_seen": "2026-12-31T14:02:57.357493+00:00",
+      "title": "PostHog for Startups @ PostHog"
+    },
+    "https://www.opentoworkremote.com/view/1510889": {
+      "first_seen": "2026-12-31T14:02:57.373237+00:00",
+      "title": "[Executive Assistant](https://www.opentoworkremote.com/view/1510889?utm_source=github.com&ref=github.com&) @ :office:  UnitedMasters"
+    },
+    "https://weworkremotely.com/remote-jobs/warner-music-group-senior-software-engineer-financial-operations-engineering": {
+      "first_seen": "2026-12-31T14:02:57.386970+00:00",
+      "title": "Warner Music Group: Senior Software Engineer,  Financial Operations Engineering"
+    },
+    "https://www.arbeitnow.com/jobs/companies/patronus/head-of-product-management-german-speaking-berlin-189598": {
+      "first_seen": "2026-12-31T14:02:57.400386+00:00",
+      "title": "Head of Product Management (f/m/x) - German-speaking"
+    },
+    "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027": {
+      "first_seen": "2026-12-31T14:02:57.413913+00:00",
+      "title": "FutureHouse Millennium Fellowship Program\u00a02027 ($250,000 stipend)"
+    },
+    "https://www.linuxfoundation.org/about/lift-scholarships": {
+      "first_seen": "2026-12-31T14:03:03.226863+00:00",
+      "title": "LiFT scholarships @ Linux Foundation"
+    },
+    "https://www.opentoworkremote.com/view/1521356": {
+      "first_seen": "2026-12-31T14:03:03.246854+00:00",
+      "title": "[Senior Contracts Strategist (Pre-Award)](https://www.opentoworkremote.com/view/1521356?utm_source=github.com&ref=github.com&) @ :office:  Onebrief"
+    },
+    "https://www.arbeitnow.com/jobs/companies/flip-gmbh/praktikum-strategy-und-ma-stuttgart-306128": {
+      "first_seen": "2026-12-31T14:03:03.260548+00:00",
+      "title": "Praktikum Strategy und M&A (m/w/d)"
+    },
+    "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027": {
+      "first_seen": "2026-12-31T14:03:03.274316+00:00",
+      "title": "Docusign Customer Awards 2027"
+    },
+    "https://training.linuxfoundation.org/about/scholarships": {
+      "first_seen": "2026-12-31T14:03:03.288118+00:00",
+      "title": "Linux Foundation training scholarships @ Linux Foundation"
+    },
+    "https://www.opentoworkremote.com/view/1520633": {
+      "first_seen": "2026-12-31T14:03:07.452040+00:00",
+      "title": "[Marketing Compliance Associate](https://www.opentoworkremote.com/view/1520633?utm_source=github.com&ref=github.com&) @ :office:  Decentralized Masters"
+    },
+    "https://www.arbeitnow.com/jobs/companies/flip-gmbh/internship-strategy-ma-stuttgart-351347": {
+      "first_seen": "2026-12-31T14:03:07.648591+00:00",
+      "title": "Internship Strategy M&A (m/f/d)"
+    },
+    "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028": {
+      "first_seen": "2026-12-31T14:03:07.664012+00:00",
+      "title": "SRCD U.S. Policy Fellowship Program 2027-2028"
+    },
+    "https://www.cncf.io/scholarships": {
+      "first_seen": "2026-12-31T14:03:07.677599+00:00",
+      "title": "CNCF scholarships @ CNCF"
+    },
+    "https://www.arbeitnow.com/jobs/companies/yoummday/senior-data-engineer-berlin-499360": {
+      "first_seen": "2026-12-31T14:03:07.690972+00:00",
+      "title": "(Senior) Data Engineer (m/f/d)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-319089": {
+      "first_seen": "2026-12-31T14:03:11.934186+00:00",
+      "title": "Praktikant*in Brand & Product Marketing (m/w/d)"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/carwow/sales-consultant-winnersh-435632": {
+      "first_seen": "2026-12-31T14:03:11.949240+00:00",
+      "title": "Sales Consultant"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/carwow/sales-consultant-bournemouth-347715": {
+      "first_seen": "2026-12-31T14:03:11.962959+00:00",
+      "title": "Sales Consultant"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/sophos/senior-director-pricing-operations-united-kingdom-210019": {
+      "first_seen": "2026-12-31T14:03:11.976708+00:00",
+      "title": "Senior Director, Pricing Operations"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/janestreet/technical-product-manager-london-148699": {
+      "first_seen": "2026-12-31T14:03:11.990625+00:00",
+      "title": "Technical Product Manager"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/janestreet/market-data-specialist-metadata-london-42418": {
+      "first_seen": "2026-12-31T14:03:16.364581+00:00",
+      "title": "Market Data Specialist, Metadata"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/janestreet/linux-engineering-manager-london-230555": {
+      "first_seen": "2026-12-31T14:03:16.380091+00:00",
+      "title": "Linux Engineering Manager"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/airwallex/senior-manager-scheme-economics-london-484226": {
+      "first_seen": "2026-12-31T14:03:16.394032+00:00",
+      "title": "Senior Manager, Scheme Economics"
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/emburse/senior-marketing-manager-london-178342": {
+      "first_seen": "2026-12-31T14:03:16.407703+00:00",
+      "title": "Senior Marketing Manager"
+    },
+    "https://www.arbeitnow.fr/jobs/companies/jobgether/associate-manager-influencer-marketing-france-287345": {
+      "first_seen": "2026-12-31T14:03:16.421420+00:00",
+      "title": "Associate Manager, Influencer Marketing"
+    },
+    "https://www.arbeitnow.fr/jobs/companies/pigment/talent-acquisition-manager-gtm-france-439556": {
+      "first_seen": "2026-12-31T14:03:19.860849+00:00",
+      "title": "Talent Acquisition Manager GTM"
+    },
+    "https://www.arbeitnow.fr/jobs/companies/pigment/solution-consultant-supply-chain-paris-466152": {
+      "first_seen": "2026-12-31T14:03:19.876917+00:00",
+      "title": "Solution Consultant, Supply Chain - Paris"
+    },
+    "https://www.arbeitnow.fr/jobs/companies/pigment/solution-consultant-paris-397174": {
+      "first_seen": "2026-12-31T14:03:19.891425+00:00",
+      "title": "Solution Consultant - Paris"
+    },
+    "https://www.arbeitnow.fr/jobs/companies/pigment/senior-customer-success-operations-manager-paris-184488": {
+      "first_seen": "2026-12-31T14:03:19.905840+00:00",
+      "title": "Senior Customer Success Operations Manager"
+    },
+    "https://www.arbeitnow.fr/jobs/companies/pigment/engineering-manager-backend-france-223065": {
+      "first_seen": "2026-12-31T14:03:19.920028+00:00",
+      "title": "Engineering Manager - Backend"
+    },
+    "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible": {
+      "first_seen": "2026-12-31T14:03:24.840394+00:00",
+      "title": "Smartsheet: Sr. Software Engineer II, AI Experience (Remote Eligible)"
+    },
+    "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2": {
+      "first_seen": "2026-12-31T14:03:24.855624+00:00",
+      "title": "Staff Software Engineer, Tech Lead - NetBox Core"
+    },
+    "https://remoteok.com/remote-jobs/remote-sales-engineering-director-emerging-markets-zscaler-1139589": {
+      "first_seen": "2026-12-31T14:03:24.869385+00:00",
+      "title": "Sales Engineering Director - Emerging Markets"
+    },
+    "https://www.arbeitnow.com/jobs/companies/celonis/senior-value-engineer-growth-scale-accounts-munich-350737": {
+      "first_seen": "2026-12-31T14:03:24.882901+00:00",
+      "title": "Senior Value Engineer - Growth & Scale Accounts"
+    },
+    "https://go.vansh.nyc/2dD?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-31T14:03:24.896355+00:00",
+      "title": "Data Products Intern @ Sweetwater"
+    },
+    "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260": {
+      "first_seen": "2026-12-31T14:03:29.859047+00:00",
+      "title": "Embedded Software Engineer Intern - Fall 2027 @ **Skydio**"
+    },
+    "https://github.com/rishika1099/Athlete-Training-Assistant": {
+      "first_seen": "2026-12-31T14:03:29.875639+00:00",
+      "title": "Helps sports coaches ask questions about their athletes' training data and pick exercises that fit each athlete's fatigue, sleep and injuries; 48 of 50 benchmark questions answered correctly. Combines Just Ask Coach and Prescribed Motion, listed below @ Athlete-Training-Assistant"
+    },
+    "https:///lessons/10-logic-gates/README.md": {
+      "first_seen": "2026-12-31T14:03:29.889791+00:00",
+      "title": "Logic Gates @ 10"
+    },
+    "https://nexttechcareer.com/opportunities/databricks-ai-forward-deployed-engineer-new-grad": {
+      "first_seen": "2026-12-31T14:03:29.903447+00:00",
+      "title": "Databricks @ Databricks"
+    },
+    "https://www.phdfind.com/en/projects/3737": {
+      "first_seen": "2026-12-31T14:03:29.917242+00:00",
+      "title": "HyNOISE](https://www.phdfind.com/en/projects/3737?utmsource=github&utmmedium=openphdsrepo) \ud83d\udcc4 @ [Experimental Hydrogen-Flame Acoustics PhD \\"
+    },
+    "https://github.com/Athish2002": {
+      "first_seen": "2026-12-31T14:03:50.941311+00:00",
+      "title": "Athish R S @ Maintainer"
+    },
+    "https://www.womentech.net/events/engineering-sustainability-using-data-protect-resources-global-scale": {
+      "first_seen": "2026-12-31T14:03:50.956073+00:00",
+      "title": "\u00b7 Engineering for Sustainability: Using Data to Protect Resources at Global Scale @ Jan 07 2027"
+    },
+    "https://github.com/Mickekofi/EyeTubeBot": {
+      "first_seen": "2026-12-31T14:03:50.969552+00:00",
+      "title": "15 @ Python"
+    },
+    "https://theluckyhue.com`/": {
+      "first_seen": "2026-12-31T14:03:50.983070+00:00",
+      "title": "Canonical origin for canonical URLs, Open Graph, sitemap.xml, robots.txt @ NEXTPUBLICSITEURL"
+    },
+    "https://bostonscientific.eightfold.ai/careers/job/563602814257339": {
+      "first_seen": "2026-12-31T14:03:50.996720+00:00",
+      "title": "[Quality Design Assurance Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602814257339?utm_source=zapply) @ Boston Scientific"
+    },
+    "https://www.opentoworkremote.com/view/1523088": {
+      "first_seen": "2026-12-31T14:03:55.752512+00:00",
+      "title": "[Onboarding & Implementation Specialist](https://www.opentoworkremote.com/view/1523088?utm_source=github.com&ref=github.com&) @ :office:  Hiver"
+    },
+    "https://github.com/yahia486/sentinellite": {
+      "first_seen": "2026-12-31T14:03:55.767590+00:00",
+      "title": "A small SOC tool that finds login attacks and possible break-ins in logs, with an alert workflow and a dashboard @ SentinelLite"
+    },
+    "https://weworkremotely.com/remote-jobs/bybit-vip-relationship-manager-korea": {
+      "first_seen": "2026-12-31T14:03:55.781681+00:00",
+      "title": "Bybit: VIP Relationship Manager, Korea"
+    },
+    "https://jobicy.com/jobs/173686-ai-application-engineer-apj-2": {
+      "first_seen": "2026-12-31T14:03:55.795266+00:00",
+      "title": "AI Application Engineer, APJ"
+    },
+    "https://www.arbeitnow.com/jobs/companies/celonis/senior-presales-and-solution-engineer-cpg-retail-munich-210194": {
+      "first_seen": "2026-12-31T14:03:55.809136+00:00",
+      "title": "Senior Presales and Solution Engineer - CPG/Retail"
+    },
+    "https://go.vansh.nyc/2dy?s=y%22%3E%3Cimg": {
+      "first_seen": "2026-12-31T14:04:00.297837+00:00",
+      "title": "Software Development Intern @ Qualitest"
+    },
+    "https://zotecpartners.applytojob.com/apply/EGGe30UqYo/Software-Engineer-Intern-Summer-2027": {
+      "first_seen": "2026-12-31T14:04:00.312666+00:00",
+      "title": "Software Engineer Intern - Summer 2027 @ **Zotec Partners**"
+    },
+    "https://github.com/rishika1099/Hey-Swiftie-Cluster-Emotion-Verse": {
+      "first_seen": "2026-12-31T14:04:00.326952+00:00",
+      "title": "AI diary that converts journal entries into personalized verses and music recommendations using DistilRoBERTa emotion classification, K-Means clustering, lyric embeddings, and RAG @ Hey-Swiftie-Cluster-Emotion-Verse"
+    },
+    "https:///lessons/11-flip-flop-counter/README.md": {
+      "first_seen": "2026-12-31T14:04:00.340491+00:00",
+      "title": "Flip-Flop Counter @ 11"
+    },
+    "https://nexttechcareer.com/opportunities/stripe-staff-software-engineer-network-primitives": {
+      "first_seen": "2026-12-31T14:04:00.354023+00:00",
+      "title": "Stripe @ Stripe"
+    },
+    "https://www.phdfind.com/en/projects/3707": {
+      "first_seen": "2026-12-31T14:04:25.969306+00:00",
+      "title": "HyNOISE](https://www.phdfind.com/en/projects/3707?utmsource=github&utmmedium=openphdsrepo) \ud83d\udcc4 @ [Computational Hydrogen-Flame DNS PhD \\"
+    },
+    "https:///docs/screenshots/mongodb-developer-cert.png": {
+      "first_seen": "2026-12-31T14:04:25.984785+00:00",
+      "title": "MongoDB certification exam @ MongoDB"
+    },
+    "https://www.womentech.net/events/careers-in-tech-stories-and-possibilities": {
+      "first_seen": "2026-12-31T14:04:25.998933+00:00",
+      "title": "\u00b7 Careers in Tech: Stories and Possibilities @ Jan 27 2027"
+    },
+    "https://github.com/Mickekofi/pigtune": {
+      "first_seen": "2026-12-31T14:04:26.012647+00:00",
+      "title": "6 @ Python"
+    },
+    "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004": {
+      "first_seen": "2026-12-31T14:04:26.026014+00:00",
+      "title": "[IT Data Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004?utm_source=Simplify&ref=Simplify) @ Dalio Family Office"
+    },
+    "https://weworkremotely.com/remote-jobs/ruvixx-sea-engagement-specialist-compliance-software-anti-piracy-initiatives": {
+      "first_seen": "2026-12-31T14:04:30.358441+00:00",
+      "title": "Ruvixx: SEA - Engagement Specialist \u2013 Compliance & Software Anti-Piracy Initiatives"
+    },
+    "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2": {
+      "first_seen": "2026-12-31T14:04:30.374211+00:00",
+      "title": "Security Engineer (Pre-Sales) DFW Area"
+    },
+    "https://www.arbeitnow.com/jobs/companies/everfield/product-manager-hellotess-munich-418725": {
+      "first_seen": "2026-12-31T14:04:30.388010+00:00",
+      "title": "Product Manager (m/w/d) \u2013 helloTESS!"
+    },
+    "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-4": {
+      "first_seen": "2026-12-31T14:04:30.403914+00:00",
+      "title": "Twilio: Machine Learning Engineer 4"
+    },
+    "https://jobicy.com/jobs/173773-staff-site-reliability-engineer-3": {
+      "first_seen": "2026-12-31T14:04:30.417571+00:00",
+      "title": "Staff Site Reliability Engineer"
+    },
+    "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141735": {
+      "first_seen": "2026-12-31T14:04:35.592551+00:00",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)"
+    },
+    "https://weworkremotely.com/remote-jobs/affirm-analytics-manager-full-stack": {
+      "first_seen": "2026-12-31T14:04:35.610013+00:00",
+      "title": "Affirm: Analytics Manager, Full Stack"
+    },
+    "https://jobicy.com/jobs/173497-senior-fullstack-data-analyst-growth-intelligence": {
+      "first_seen": "2026-12-31T14:04:35.624249+00:00",
+      "title": "Senior Fullstack Data Analyst (Growth Intelligence)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/chief-of-staff-to-cmo-berlin-9579": {
+      "first_seen": "2026-12-31T14:04:35.638306+00:00",
+      "title": "Chief of Staff to CMO (m/w/d)"
+    },
+    "https://weworkremotely.com/remote-jobs/snowflake-rvp-solution-engineering-southwest": {
+      "first_seen": "2026-12-31T14:04:35.651749+00:00",
+      "title": "Snowflake: RVP, Solution Engineering - Southwest"
+    },
+    "https://jobicy.com/jobs/173496-senior-data-engineer-growth-intelligence": {
+      "first_seen": "2026-12-31T14:04:40.811538+00:00",
+      "title": "Senior Data Engineer (Growth Intelligence)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-e-commerce-manager-berlin-391922": {
+      "first_seen": "2026-12-31T14:04:40.826978+00:00",
+      "title": "(Senior) E-Commerce Manager (m/w/d)"
+    },
+    "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible": {
+      "first_seen": "2026-12-31T14:04:40.841115+00:00",
+      "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/mischok-gmbh/allrounder-augsburg-460676": {
+      "first_seen": "2026-12-31T14:04:40.854994+00:00",
+      "title": "Allrounder (m/w/d)"
+    },
+    "https://jobicy.com/jobs/173465-research-staff-llms-2": {
+      "first_seen": "2026-12-31T14:04:40.868538+00:00",
+      "title": "Research Staff, LLMs"
+    },
+    "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-securities-custody-operations-30417": {
+      "first_seen": "2026-12-31T14:04:44.581304+00:00",
+      "title": "(Senior) Consultant* \u2013 Securities & Custody Operations"
+    },
+    "https://www.arbeitnow.com/jobs/companies/capco/senior-consultant-securities-custody-operations-200768": {
+      "first_seen": "2026-12-31T14:04:44.597973+00:00",
+      "title": "(Senior) Consultant* \u2013 Securities & Custody Operations"
+    },
+    "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-474828": {
+      "first_seen": "2026-12-31T14:04:44.611631+00:00",
+      "title": "Senior Data Scientist - Research EU/UK (m/f/x)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-265738": {
+      "first_seen": "2026-12-31T14:04:44.625439+00:00",
+      "title": "Senior Cloud Developer (m/w/d)"
+    },
+    "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-395545": {
+      "first_seen": "2026-12-31T14:04:44.639153+00:00",
+      "title": "Senior Network Engineer (m/w/d)"
     }
   }
 }
